@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Cached Data Viewer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "secondary": "#C1272D","background-light": "#F9FAFB",
+                        "background-dark": "#111827",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1F2937",
+                        "neutral-900": "#111827",
+                        "neutral-500": "#6B7280",
+                        "success-subtle": "#ECFDF5",
+                        "success-text": "#047857",
+                        "warning-subtle": "#FFFBEB",
+                        "warning-text": "#B45309",
+                        "info-subtle": "#EFF6FF",
+                        "info-text": "#1D4ED8",
+                        "neutral-subtle": "#F3F4F6",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "cairo": ["Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '4.5': '1.125rem', // 18px
+                    },
+                    boxShadow: {
+                        'card': '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-neutral-900 font-display antialiased h-screen flex flex-col overflow-hidden">
+<header class="bg-surface-light px-4 py-3 shadow-sm z-10 flex items-center justify-between border-b border-gray-100 flex-shrink-0">
+<div class="flex items-center gap-3">
+<button class="text-neutral-500 p-1 hover:bg-neutral-100 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div>
+<h1 class="text-lg font-bold text-neutral-900 font-cairo">Offline Data</h1>
+<p class="text-xs text-neutral-500">Cached Data Viewer</p>
+</div>
+</div>
+<button class="text-primary font-medium text-sm hover:text-primary-dark p-2">
+            Settings
+        </button>
+</header>
+<main class="flex-grow overflow-y-auto px-4 py-6 space-y-6">
+<section class="bg-surface-light rounded-xl p-4 shadow-card">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-base font-semibold text-neutral-900">Storage Usage</h2>
+<span class="text-sm font-medium text-neutral-500">2.4 GB / 64 GB</span>
+</div>
+<div class="w-full h-4 bg-gray-100 rounded-full overflow-hidden flex mb-4">
+<div class="h-full bg-primary" style="width: 45%"></div>
+<div class="h-full bg-amber-400" style="width: 25%"></div>
+<div class="h-full bg-blue-500" style="width: 15%"></div>
+<div class="h-full bg-gray-300" style="width: 15%"></div>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-5">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<span class="text-xs text-neutral-600">Routes (1.1 GB)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-amber-400"></div>
+<span class="text-xs text-neutral-600">Maps (600 MB)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-blue-500"></div>
+<span class="text-xs text-neutral-600">Photos (360 MB)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-gray-300"></div>
+<span class="text-xs text-neutral-600">Other (340 MB)</span>
+</div>
+</div>
+<button class="w-full py-2.5 border border-red-200 text-red-600 text-sm font-medium rounded-lg hover:bg-red-50 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-base">delete</span>
+                Clear Cache
+            </button>
+</section>
+<section>
+<h2 class="text-base font-bold text-neutral-900 mb-3 px-1 font-cairo">Available Data</h2>
+<div class="space-y-3">
+<div class="bg-success-subtle border border-success-text/10 rounded-xl p-4 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="p-1.5 bg-white rounded-md text-success-text shadow-sm">
+<span class="material-symbols-outlined text-xl">route</span>
+</span>
+<h3 class="font-semibold text-neutral-900">Today's Route</h3>
+</div>
+<span class="px-2 py-0.5 bg-white text-success-text text-xs font-medium rounded-full border border-success-text/20">Synced</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-xs text-neutral-600 mt-3">
+<div>
+<span class="text-neutral-400 block mb-0.5">Items</span>
+<span class="font-medium text-neutral-900">42 Stops</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Size</span>
+<span class="font-medium text-neutral-900">12 MB</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Updated</span>
+<span class="font-medium text-neutral-900">10:05 AM</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Expires</span>
+<span class="font-medium text-neutral-900">24h</span>
+</div>
+</div>
+</div>
+<div class="bg-warning-subtle border border-warning-text/10 rounded-xl p-4 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="p-1.5 bg-white rounded-md text-warning-text shadow-sm">
+<span class="material-symbols-outlined text-xl">map</span>
+</span>
+<h3 class="font-semibold text-neutral-900">Offline Maps</h3>
+</div>
+<span class="px-2 py-0.5 bg-white text-warning-text text-xs font-medium rounded-full border border-warning-text/20">Update Avail.</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-xs text-neutral-600 mt-3">
+<div>
+<span class="text-neutral-400 block mb-0.5">Region</span>
+<span class="font-medium text-neutral-900">Casablanca-Settat</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Size</span>
+<span class="font-medium text-neutral-900">600 MB</span>
+</div>
+<div class="col-span-2">
+<button class="mt-1 w-full text-xs bg-white text-neutral-800 border border-neutral-200 py-1.5 rounded-md font-medium shadow-sm">
+                                Download Update (45 MB)
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-info-subtle border border-info-text/10 rounded-xl p-4 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="p-1.5 bg-white rounded-md text-info-text shadow-sm">
+<span class="material-symbols-outlined text-xl">person</span>
+</span>
+<h3 class="font-semibold text-neutral-900">Customer Info</h3>
+</div>
+<span class="px-2 py-0.5 bg-white text-info-text text-xs font-medium rounded-full border border-info-text/20">Partial</span>
+</div>
+<div class="grid grid-cols-2 gap-y-2 text-xs text-neutral-600 mt-3">
+<div>
+<span class="text-neutral-400 block mb-0.5">Records</span>
+<span class="font-medium text-neutral-900">156 Profiles</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Size</span>
+<span class="font-medium text-neutral-900">8.4 MB</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Last Sync</span>
+<span class="font-medium text-neutral-900">Yesterday</span>
+</div>
+<div>
+<span class="text-neutral-400 block mb-0.5">Security</span>
+<span class="font-medium text-neutral-900">Encrypted</span>
+</div>
+</div>
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-4 shadow-card">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="p-1.5 bg-neutral-100 rounded-md text-neutral-600">
+<span class="material-symbols-outlined text-xl">perm_media</span>
+</span>
+<h3 class="font-semibold text-neutral-900">Media Library</h3>
+</div>
+<span class="px-2 py-0.5 bg-neutral-100 text-neutral-600 text-xs font-medium rounded-full border border-neutral-200">Manual</span>
+</div>
+<div class="flex justify-between items-center text-xs text-neutral-600 mt-2 mb-3">
+<span>360 MB used</span>
+<span class="text-neutral-400">12 Files</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-2 px-3 bg-primary text-white text-xs font-medium rounded-lg hover:bg-primary-dark shadow-sm">
+                            Manage
+                        </button>
+<button class="py-2 px-3 bg-neutral-50 text-neutral-700 border border-neutral-200 text-xs font-medium rounded-lg hover:bg-neutral-100">
+                            Details
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<div class="pt-2 pb-safe">
+<button class="w-full bg-primary text-white py-3.5 rounded-xl font-bold shadow-lg shadow-primary/30 flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">cloud_sync</span>
+                Sync All Data Now
+            </button>
+<p class="text-center text-xs text-neutral-400 mt-3 pb-4">
+                Last full sync: Today, 08:30 AM
+            </p>
+</div>
+</main>
+
+</body></html>

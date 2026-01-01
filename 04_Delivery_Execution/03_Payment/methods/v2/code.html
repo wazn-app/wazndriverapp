@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Payment Method</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "green-50": "#f0fdf4",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(844px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0">
+<button class="flex items-center justify-center w-10 h-10 -ml-2 rounded-full text-neutral-600 hover:bg-neutral-100 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900">Payment Method</h1>
+<div class="w-10"></div> 
+</header>
+<main class="flex-grow overflow-y-auto pb-32 no-scrollbar px-4 pt-6">
+<div class="bg-surface-white rounded-xl shadow-card mb-8 overflow-hidden">
+<div class="bg-primary/5 border-b border-primary/10 px-4 py-3 flex justify-between items-center">
+<span class="text-xs font-bold text-primary uppercase tracking-wider">Order #ORD-5678</span>
+<span class="text-xs font-medium text-neutral-500 bg-white px-2 py-0.5 rounded border border-neutral-200">COD</span>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-1">
+<h2 class="text-lg font-bold text-neutral-900">Mohamed Amine</h2>
+<div class="text-xl font-bold text-primary">340.00 <span class="text-sm font-semibold">MAD</span></div>
+</div>
+<p class="text-sm text-neutral-500">Total amount to collect</p>
+</div>
+</div>
+<h2 class="text-sm font-bold text-neutral-600 mb-4 uppercase tracking-wide px-1">Select Payment Method</h2>
+<form class="space-y-3">
+<label class="relative block cursor-pointer group">
+<input class="peer sr-only" name="payment" type="radio"/>
+<div class="flex items-center p-3 h-[80px] rounded-xl border border-neutral-200 bg-surface-white shadow-sm transition-all peer-checked:bg-green-50 peer-checked:border-primary peer-checked:shadow-md">
+<div class="w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0 text-neutral-600 mr-3 peer-checked:bg-primary/10 peer-checked:text-primary transition-colors">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-center mb-0.5">
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark">Cash on Delivery</span>
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark mr-2">340.00</span>
+</div>
+<p class="text-xs text-neutral-500 truncate peer-checked:text-primary/70">Collect cash from customer</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-neutral-300 flex items-center justify-center peer-checked:border-primary peer-checked:bg-primary transition-all">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100 transform scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+</div>
+</label>
+<label class="relative block cursor-pointer group">
+<input class="peer sr-only" name="payment" type="radio"/>
+<div class="flex items-center p-3 h-[80px] rounded-xl border border-neutral-200 bg-surface-white shadow-sm transition-all peer-checked:bg-green-50 peer-checked:border-primary peer-checked:shadow-md">
+<div class="w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0 text-neutral-600 mr-3 peer-checked:bg-primary/10 peer-checked:text-primary transition-colors">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-center mb-0.5">
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark">Card on Delivery</span>
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark mr-2">340.00</span>
+</div>
+<p class="text-xs text-neutral-500 truncate peer-checked:text-primary/70">MPOS Terminal required</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-neutral-300 flex items-center justify-center peer-checked:border-primary peer-checked:bg-primary transition-all">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100 transform scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+</div>
+</label>
+<label class="relative block cursor-pointer group">
+<input class="peer sr-only" name="payment" type="radio"/>
+<div class="flex items-center p-3 h-[80px] rounded-xl border border-neutral-200 bg-surface-white shadow-sm transition-all peer-checked:bg-green-50 peer-checked:border-primary peer-checked:shadow-md">
+<div class="w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0 text-neutral-600 mr-3 peer-checked:bg-primary/10 peer-checked:text-primary transition-colors">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-center mb-0.5">
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark">Mobile Money</span>
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark mr-2">340.00</span>
+</div>
+<p class="text-xs text-neutral-500 truncate peer-checked:text-primary/70">Orange / Inwi Money</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-neutral-300 flex items-center justify-center peer-checked:border-primary peer-checked:bg-primary transition-all">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100 transform scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+</div>
+</label>
+<label class="relative block cursor-pointer group">
+<input checked="" class="peer sr-only" name="payment" type="radio"/>
+<div class="flex items-center p-3 h-[80px] rounded-xl border border-neutral-200 bg-surface-white shadow-sm transition-all peer-checked:bg-green-50 peer-checked:border-primary peer-checked:shadow-md">
+<div class="w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0 text-neutral-600 mr-3 peer-checked:bg-white peer-checked:text-primary transition-colors">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-center mb-0.5">
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark">Already Paid</span>
+<span class="font-bold text-neutral-900 peer-checked:text-primary-dark mr-2">0.00</span>
+</div>
+<p class="text-xs text-neutral-500 truncate peer-checked:text-primary/70">No collection needed</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-neutral-300 flex items-center justify-center peer-checked:border-primary peer-checked:bg-primary transition-all">
+<div class="w-2 h-2 rounded-full bg-white opacity-0 peer-checked:opacity-100 transform scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+</div>
+</label>
+</form>
+<div class="mt-6 p-4 bg-orange-50 rounded-lg border border-orange-100 flex items-start gap-3">
+<span class="material-symbols-outlined text-warning text-xl mt-0.5">warning</span>
+<div class="text-sm text-neutral-700">
+<span class="font-bold block text-neutral-900 mb-0.5">Irreversible Action</span>
+                Payment method cannot be changed once you proceed. Please verify with customer.
+            </div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-surface-white border-t border-neutral-200 z-30 pb-8">
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-bold h-[64px] rounded-xl shadow-float flex items-center justify-center gap-2 transition-transform active:scale-95 text-lg">
+<span>Continue</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+
+</body></html>

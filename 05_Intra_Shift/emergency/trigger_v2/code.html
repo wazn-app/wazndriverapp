@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Emergency SOS</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "secondary-dark": "#A01B20",
+                        "secondary-light": "#FEE2E2",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "warning-dark": "#D97706",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(193, 39, 45, 0.25)',
+                    },
+                    animation: {
+                        'ripple': 'ripple 2s cubic-bezier(0, 0.2, 0.8, 1) infinite',
+                    },
+                    keyframes: {
+                        ripple: {
+                            '0%': { transform: 'scale(1)', opacity: '0.8' },
+                            '100%': { transform: 'scale(2.2)', opacity: '0' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }@keyframes fillProgress {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .hold-to-cancel:active .progress-bar {
+            animation: fillProgress 3s linear forwards;
+        }
+    </style>
+<style>
+        body {
+          min-height: max(800px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-white h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-secondary px-4 pt-14 pb-4 shadow-md z-20 flex justify-center items-center relative">
+<div class="flex items-center gap-2 text-white animate-pulse">
+<span class="material-symbols-outlined">warning</span>
+<span class="text-sm font-bold tracking-widest uppercase">SOS Mode Active</span>
+</div>
+</header>
+<main class="flex-grow overflow-y-auto pb-32 no-scrollbar px-6 pt-8 flex flex-col items-center">
+<div class="relative w-[120px] h-[120px] flex items-center justify-center mb-6 mt-4">
+<div class="absolute inset-0 bg-secondary rounded-full animate-ripple opacity-30"></div>
+<div class="absolute inset-0 bg-secondary rounded-full animate-ripple opacity-30 animation-delay-500" style="animation-delay: 1s;"></div>
+<div class="relative w-[80px] h-[80px] bg-secondary rounded-full flex items-center justify-center shadow-float z-10 border-4 border-white ring-4 ring-secondary/10">
+<span class="material-symbols-outlined text-[40px] text-white">e911_emergency</span>
+</div>
+</div>
+<h1 class="text-[28px] font-bold text-secondary text-center leading-tight mb-2">Emergency Activated</h1>
+<div class="flex items-center justify-center gap-2 mb-8 bg-neutral-50 px-4 py-2 rounded-full border border-neutral-200">
+<span class="material-symbols-outlined text-neutral-500 text-[20px]">share_location</span>
+<p class="text-sm font-semibold text-neutral-700">Your Location Shared</p>
+</div>
+<div class="flex flex-col items-center mb-8 w-full">
+<span class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1">Emergency Timer</span>
+<div class="font-mono text-4xl font-bold text-neutral-900 tabular-nums tracking-tight">00:03:42</div>
+</div>
+<div class="w-full bg-neutral-50 rounded-xl border border-neutral-100 p-1 mb-8 shadow-sm">
+<div class="px-4 py-3 border-b border-neutral-100 flex justify-between items-center">
+<h3 class="text-xs font-bold text-neutral-500 uppercase tracking-wide">Notified Contacts</h3>
+<span class="text-xs text-secondary font-bold bg-secondary-light px-2 py-0.5 rounded text-secondary-dark">Live Updates</span>
+</div>
+<div class="divide-y divide-neutral-100">
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-white border border-neutral-100 flex items-center justify-center text-neutral-600 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</div>
+<span class="font-semibold text-neutral-900 text-sm">Dispatcher</span>
+</div>
+<span class="material-symbols-outlined text-success text-[20px]">check_circle</span>
+</div>
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-white border border-neutral-100 flex items-center justify-center text-neutral-600 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">supervisor_account</span>
+</div>
+<span class="font-semibold text-neutral-900 text-sm">Supervisor</span>
+</div>
+<span class="material-symbols-outlined text-success text-[20px]">check_circle</span>
+</div>
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-white border border-neutral-100 flex items-center justify-center text-neutral-600 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">person_alert</span>
+</div>
+<span class="font-semibold text-neutral-900 text-sm">Emergency Contact</span>
+</div>
+<span class="material-symbols-outlined text-success text-[20px]">check_circle</span>
+</div>
+</div>
+</div>
+<div class="w-full space-y-3">
+<h3 class="text-xs font-bold text-neutral-400 uppercase tracking-wide mb-2 pl-1">Quick Actions</h3>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex flex-col items-center justify-center gap-2 bg-secondary hover:bg-secondary-dark text-white rounded-xl py-5 px-2 shadow-float transition-all active:scale-95 active:shadow-none">
+<span class="material-symbols-outlined text-[32px]">local_police</span>
+<span class="font-bold text-sm">Call Police</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-secondary hover:bg-secondary-dark text-white rounded-xl py-5 px-2 shadow-float transition-all active:scale-95 active:shadow-none">
+<span class="material-symbols-outlined text-[32px]">ambulance</span>
+<span class="font-bold text-sm">Call Ambulance</span>
+</button>
+</div>
+<button class="w-full flex items-center justify-center gap-2 bg-warning hover:bg-warning-dark text-white font-bold text-base rounded-xl py-4 shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined">support_agent</span>
+                Call Dispatcher
+            </button>
+</div>
+</main>
+<footer class="bg-surface-white px-6 pt-4 pb-10 border-t border-neutral-200 fixed bottom-0 w-full z-30 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<button class="hold-to-cancel w-full h-[48px] rounded-full border border-neutral-300 text-neutral-400 font-bold text-sm uppercase tracking-wider relative overflow-hidden group select-none touch-none active:border-secondary active:text-secondary transition-colors">
+<div class="progress-bar absolute top-0 left-0 h-full bg-secondary/10 w-0 z-0"></div>
+<span class="relative z-10 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">close</span>
+<span>Cancel Emergency (Hold 3s)</span>
+</span>
+</button>
+</footer>
+
+</body></html>

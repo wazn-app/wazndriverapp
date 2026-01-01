@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Navigate to Depot</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-hover": "#004d28",
+                        "secondary": "#E8F5E9",
+                        "neutral-50": "#FAFAFA",
+                        "neutral-100": "#F5F5F5",
+                        "neutral-200": "#E5E5E5",
+                        "neutral-500": "#737373",
+                        "neutral-900": "#171717",
+                        "blue-500": "#3B82F6",
+                        "blue-50": "#EFF6FF",
+                        "warning-50": "#FFFBEB",
+                        "warning-700": "#B45309",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        'map-w': '320px',
+                        'map-h': '200px',
+                    },
+                    boxShadow: {
+                        'subtle': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 text-neutral-900 font-display antialiased h-screen flex flex-col overflow-hidden">
+<header class="flex flex-col items-center pt-6 pb-4 px-4 bg-white border-b border-neutral-200 shrink-0">
+<div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mb-3 text-2xl shadow-sm">
+            🏢
+        </div>
+<h1 class="text-[20px] font-bold text-neutral-900 leading-tight">
+            Navigate to Settlement Depot
+        </h1>
+<p class="text-sm text-neutral-500 mt-1">End of shift settlement</p>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pb-4">
+<div class="mt-4 relative w-full h-[200px] bg-neutral-200 rounded-xl overflow-hidden shadow-subtle group cursor-pointer">
+<div class="absolute inset-0 bg-[#E5E5E5] flex items-center justify-center overflow-hidden">
+<div class="absolute w-[200%] h-4 bg-white rotate-45 top-1/2 -left-1/4 border-y border-neutral-300"></div>
+<div class="absolute w-[200%] h-4 bg-white -rotate-12 top-1/3 -left-1/4 border-y border-neutral-300"></div>
+<div class="absolute w-[60%] h-1.5 bg-blue-500 rounded-full rotate-45 top-[45%] left-[20%] shadow-lg z-10"></div>
+<span class="material-symbols-outlined text-blue-500 absolute top-[30%] right-[30%] z-20 drop-shadow-md text-3xl">location_on</span>
+<span class="material-symbols-outlined text-neutral-700 absolute bottom-[35%] left-[25%] z-20 drop-shadow-md">navigation</span>
+</div>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+<div class="bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-500 text-sm">map</span>
+<span class="text-xs font-semibold text-neutral-900">Tap to preview route</span>
+</div>
+</div>
+</div>
+<div class="mt-4 bg-white p-4 rounded-xl border border-neutral-200 shadow-subtle grid grid-cols-3 gap-4 divide-x divide-neutral-100">
+<div class="flex flex-col items-center">
+<span class="text-xs text-neutral-500 font-medium uppercase tracking-wide">Distance</span>
+<span class="text-lg font-bold text-neutral-900 mt-0.5">4.2 km</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-xs text-neutral-500 font-medium uppercase tracking-wide">Time</span>
+<span class="text-lg font-bold text-primary mt-0.5">12 min</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-xs text-neutral-500 font-medium uppercase tracking-wide">Traffic</span>
+<span class="text-sm font-bold text-green-600 mt-1.5 bg-green-50 px-2 py-0.5 rounded-full">Light</span>
+</div>
+</div>
+<div class="mt-6 space-y-4">
+<h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wide">Depot Information</h2>
+<div class="bg-white rounded-xl border border-neutral-200 shadow-subtle overflow-hidden">
+<div class="p-4 border-b border-neutral-100 flex gap-3 items-start">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-neutral-600 text-lg">location_city</span>
+</div>
+<div>
+<p class="text-sm font-bold text-neutral-900">Wazn Central Depot #4</p>
+<p class="text-sm text-neutral-500 mt-0.5">123 Avenue Al Massira, Casablanca</p>
+</div>
+</div>
+<div class="p-4 border-b border-neutral-100 flex gap-3 items-center justify-between">
+<div class="flex gap-3 items-center">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-neutral-600 text-lg">call</span>
+</div>
+<div>
+<p class="text-sm font-medium text-neutral-900">+212 522-123456</p>
+<p class="text-xs text-neutral-500">Depot Manager</p>
+</div>
+</div>
+<button aria-label="Call Depot" class="bg-secondary hover:bg-green-100 text-primary p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined text-xl block">call</span>
+</button>
+</div>
+<div class="p-4 flex gap-3 items-start">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-neutral-600 text-lg">schedule</span>
+</div>
+<div>
+<p class="text-sm font-medium text-neutral-900">Settlement Hours</p>
+<p class="text-sm text-neutral-500 mt-0.5">08:00 AM - 08:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 mb-20 p-4 bg-warning-50 border border-warning-700/20 rounded-xl flex gap-3 items-start">
+<span class="material-symbols-outlined text-warning-700 shrink-0">warning</span>
+<p class="text-sm text-warning-700 font-medium leading-relaxed">
+                Please ensure all undelivered packages and collected cash are ready for handover upon arrival.
+            </p>
+</div>
+</main>
+<footer class="bg-white border-t border-neutral-200 p-4 pb-8 shrink-0 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] z-30">
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-primary-hover text-white font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/30 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">navigation</span>
+<span>Start Navigation</span>
+</button>
+<button class="w-full bg-transparent hover:bg-neutral-50 text-neutral-500 font-semibold py-3 px-4 rounded-xl transition-colors border border-transparent hover:border-neutral-200">
+                I'm Already Here
+            </button>
+</div>
+</footer>
+
+</body></html>

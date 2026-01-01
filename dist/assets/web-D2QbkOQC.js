@@ -1,0 +1,2 @@
+import{W as o}from"./index-JV7bkZi3.js";import"./react-vendor-D8a7mEMM.js";import"./navigation-vendor-BmKj8J7N.js";import"./redux-vendor-DPGOtw5Q.js";class n extends o{constructor(){super(),this._lastWindow=null}async open(o){this._lastWindow=window.open(o.url,o.windowName||"_blank")}async close(){return new Promise((o,n)=>{null!=this._lastWindow?(this._lastWindow.close(),this._lastWindow=null,o()):n("No active window to close!")})}}const s=new n;export{s as Browser,n as BrowserWeb};
+//# sourceMappingURL=web-D2QbkOQC.js.map

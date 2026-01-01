@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver OTP Verification</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "secondary": "#C8102E","amber-morocco": "#FFBF00",
+                        "neutral-50": "#F9FAFB",
+                        "neutral-100": "#F3F4F6",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "neutral-500": "#6B7280",
+                        "neutral-600": "#4B5563",
+                        "neutral-900": "#111827",
+                        "success": "#059669",
+                        "error": "#DC2626"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "arabic": ["Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '4.5': '1.125rem',
+                        '18': '4.5rem',
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 h-screen w-full flex flex-col font-display antialiased text-neutral-900 overflow-hidden">
+<header class="bg-white px-4 py-3 flex items-center shadow-sm z-10 sticky top-0">
+<button class="p-2 -ml-2 text-neutral-600 hover:text-neutral-900 rounded-full hover:bg-neutral-100">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="ml-2 flex flex-col">
+<h1 class="text-sm font-semibold text-neutral-900">Delivery Attempt</h1>
+<div class="flex items-center gap-1 text-xs text-neutral-500">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Step 1 of 3
+            </div>
+</div>
+<div class="ml-auto">
+<button class="text-xs font-medium text-neutral-500 hover:text-primary">Help</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col px-6 py-6 overflow-y-auto">
+<div class="bg-white rounded-xl p-4 shadow-soft mb-8 border border-neutral-100">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h2 class="text-lg font-bold text-neutral-900">Youssef Amrani</h2>
+<p class="text-sm text-neutral-500 font-medium">#ORD-8923-MC</p>
+</div>
+<div class="bg-neutral-100 px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-neutral-600 text-[16px]">payments</span>
+<span class="text-sm font-bold text-neutral-900">145.00 MAD</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-sm text-neutral-600 bg-neutral-50 p-2 rounded-lg">
+<span class="material-symbols-outlined text-neutral-500 text-[18px]">location_on</span>
+<span class="truncate">12 Ave des FAR, Casablanca</span>
+</div>
+</div>
+<div class="flex flex-col items-center w-full max-w-sm mx-auto">
+<div class="mb-6 text-center">
+<h3 class="text-xl font-bold text-neutral-900 mb-2">Enter Customer OTP</h3>
+<p class="text-neutral-500 text-sm">Ask the customer for the 6-digit code sent to +212 6**-**89</p>
+</div>
+<div class="flex gap-2 mb-6 w-full justify-center">
+<input autofocus="" class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-2 border-primary ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel" value="4"/>
+<input class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-2 border-primary ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel" value="8"/>
+<input class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-2 border-primary ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel" value="1"/>
+<input class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-neutral-200 ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel"/>
+<input class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-neutral-200 ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel"/>
+<input class="w-12 h-14 sm:w-[56px] sm:h-[56px] text-center text-2xl font-bold rounded-lg border-neutral-200 ring-0 focus:ring-2 focus:ring-primary/20 focus:border-primary bg-white transition-all shadow-sm caret-primary" maxlength="1" type="tel"/>
+</div>
+<div class="flex flex-col items-center gap-3 mb-8 w-full">
+<div class="flex items-center gap-2 text-amber-600 font-medium bg-amber-50 px-3 py-1.5 rounded-full text-sm border border-amber-100">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+<span>01:45</span>
+</div>
+<button class="text-neutral-400 font-medium text-sm flex items-center gap-1 cursor-not-allowed" disabled="">
+                    Resend Code
+                    <span class="text-xs">(Wait 45s)</span>
+</button>
+</div>
+</div>
+<div class="flex-grow"></div>
+<div class="flex flex-col items-center gap-4 mt-6">
+<button class="w-full bg-primary hover:bg-primary-dark active:bg-primary-dark text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all transform active:scale-[0.98]">
+<span>Verify Delivery</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="text-neutral-500 font-medium text-sm py-2 hover:text-neutral-700 underline decoration-neutral-300 underline-offset-4">
+                Skip Verification (COD under 200 MAD)
+            </button>
+</div>
+</main>
+<div class="h-6 w-full bg-neutral-50"></div>
+
+</body></html>

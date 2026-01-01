@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Denomination Breakdown</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-hover": "#004d28",
+                        "primary-light": "#e6f0ea",
+                        "background-light": "#f5f5f5",
+                        "background-surface": "#ffffff",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4b5563",
+                        "neutral-500": "#6b7280",
+                        "neutral-300": "#d1d5db",
+                        "neutral-100": "#f3f4f6",
+                        "morocco-red": "#c1272d",
+                        "morocco-red-bg": "#fef2f2",
+                        "morocco-amber": "#d97706",
+                        "morocco-amber-bg": "#fffbeb",
+                        "note-200": "#e0f2fe", // blue-50
+                        "note-100": "#fef3c7", // amber-100
+                        "note-50": "#dcfce7",  // green-100
+                        "note-20": "#f3e8ff",  // purple-100
+                        "note-10": "#fae8ff",  // fuchsia-100
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        'safe-top': 'env(safe-area-inset-top)',
+                        'safe-bottom': 'env(safe-area-inset-bottom)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }body {
+            -webkit-overflow-scrolling: touch;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-neutral-900 font-display antialiased h-screen flex flex-col overflow-hidden">
+<header class="bg-background-surface pt-safe-top sticky top-0 z-20 shadow-sm border-b border-neutral-100">
+<div class="h-14 flex items-center px-4 relative">
+<button class="p-2 -ml-2 rounded-full hover:bg-neutral-100 text-neutral-900">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900 ml-2">Denomination Breakdown</h1>
+</div>
+<div class="bg-primary/5 border-t border-primary/10 px-4 py-3 flex justify-between items-center">
+<span class="text-sm font-medium text-neutral-600">Total Counted</span>
+<span class="text-xl font-bold text-primary">2,450.00 MAD</span>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar pb-32">
+<div class="px-4 py-6 space-y-6">
+<section>
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-3">Notes</h2>
+<div class="space-y-3">
+<div class="bg-background-surface rounded-xl p-3 border border-neutral-200 shadow-sm flex items-center gap-3">
+<div class="w-16 h-10 bg-sky-100 text-sky-800 rounded flex items-center justify-center font-bold text-sm shrink-0 border border-sky-200">
+                            200
+                        </div>
+<div class="flex-1 flex flex-col justify-center">
+<span class="text-xs text-neutral-500 font-medium">MAD</span>
+<span class="font-bold text-neutral-900">1,600</span>
+</div>
+<div class="flex items-center bg-neutral-100 rounded-lg p-1 gap-3">
+<button class="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-neutral-600 hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-6 text-center font-semibold tabular-nums">8</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded shadow-sm hover:bg-primary-hover active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<div class="bg-background-surface rounded-xl p-3 border border-neutral-200 shadow-sm flex items-center gap-3">
+<div class="w-16 h-10 bg-amber-100 text-amber-800 rounded flex items-center justify-center font-bold text-sm shrink-0 border border-amber-200">
+                            100
+                        </div>
+<div class="flex-1 flex flex-col justify-center">
+<span class="text-xs text-neutral-500 font-medium">MAD</span>
+<span class="font-bold text-neutral-900">500</span>
+</div>
+<div class="flex items-center bg-neutral-100 rounded-lg p-1 gap-3">
+<button class="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-neutral-600 hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-6 text-center font-semibold tabular-nums">5</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded shadow-sm hover:bg-primary-hover active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<div class="bg-background-surface rounded-xl p-3 border border-neutral-200 shadow-sm flex items-center gap-3">
+<div class="w-16 h-10 bg-emerald-100 text-emerald-800 rounded flex items-center justify-center font-bold text-sm shrink-0 border border-emerald-200">
+                            50
+                        </div>
+<div class="flex-1 flex flex-col justify-center">
+<span class="text-xs text-neutral-500 font-medium">MAD</span>
+<span class="font-bold text-neutral-900">250</span>
+</div>
+<div class="flex items-center bg-neutral-100 rounded-lg p-1 gap-3">
+<button class="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-neutral-600 hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-6 text-center font-semibold tabular-nums">5</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded shadow-sm hover:bg-primary-hover active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<div class="bg-background-surface rounded-xl p-3 border border-neutral-200 shadow-sm flex items-center gap-3">
+<div class="w-16 h-10 bg-violet-100 text-violet-800 rounded flex items-center justify-center font-bold text-sm shrink-0 border border-violet-200">
+                            20
+                        </div>
+<div class="flex-1 flex flex-col justify-center">
+<span class="text-xs text-neutral-500 font-medium">MAD</span>
+<span class="font-bold text-neutral-900">80</span>
+</div>
+<div class="flex items-center bg-neutral-100 rounded-lg p-1 gap-3">
+<button class="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-neutral-600 hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-6 text-center font-semibold tabular-nums">4</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded shadow-sm hover:bg-primary-hover active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<div class="bg-background-surface rounded-xl p-3 border border-neutral-200 shadow-sm flex items-center gap-3">
+<div class="w-16 h-10 bg-orange-100 text-orange-800 rounded flex items-center justify-center font-bold text-sm shrink-0 border border-orange-200">
+                            10
+                        </div>
+<div class="flex-1 flex flex-col justify-center">
+<span class="text-xs text-neutral-500 font-medium">MAD</span>
+<span class="font-bold text-neutral-900">20</span>
+</div>
+<div class="flex items-center bg-neutral-100 rounded-lg p-1 gap-3">
+<button class="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-neutral-600 hover:text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<span class="w-6 text-center font-semibold tabular-nums">2</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded shadow-sm hover:bg-primary-hover active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<div class="pt-2">
+<button class="flex items-center w-full justify-between p-3 bg-neutral-100 rounded-lg text-neutral-600 hover:bg-neutral-200 transition-colors">
+<span class="font-medium text-sm">Show Coins</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</main>
+<footer class="bg-background-surface border-t border-neutral-200 pb-safe-bottom shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] z-20">
+<div class="bg-morocco-amber-bg px-4 py-3 flex justify-between items-center border-b border-morocco-amber/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-morocco-amber" style="font-size: 20px;">warning</span>
+<span class="text-sm font-medium text-morocco-amber">Variance detected</span>
+</div>
+<div class="text-right">
+<span class="text-xs text-neutral-500 block">Expected: 2,500 MAD</span>
+<span class="text-sm font-bold text-morocco-red">-50.00 MAD</span>
+</div>
+</div>
+<div class="p-4 grid grid-cols-3 gap-3">
+<button class="col-span-1 py-3 px-4 rounded-xl border border-neutral-200 text-neutral-600 font-semibold text-sm hover:bg-neutral-50 active:bg-neutral-100 transition-colors">
+                Reset
+            </button>
+<button class="col-span-2 py-3 px-4 rounded-xl bg-primary text-white font-semibold text-sm hover:bg-primary-hover shadow-md shadow-primary/20 active:scale-[0.98] transition-all flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">save</span>
+                Save Breakdown
+            </button>
+</div>
+</footer>
+
+</body></html>

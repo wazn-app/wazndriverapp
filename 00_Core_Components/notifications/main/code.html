@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Notification Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white shadow-sm z-20 flex flex-col border-b border-neutral-200 sticky top-0">
+<div class="px-4 pt-12 pb-4 flex justify-between items-center">
+<button class="flex items-center text-neutral-900 hover:text-primary transition-colors">
+<span class="material-symbols-outlined -ml-2 text-2xl">arrow_back_ios_new</span>
+<span class="text-sm font-medium ml-1">Back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900">Notifications</h1>
+<button class="text-primary text-sm font-semibold hover:text-primary-dark transition-colors">
+                Mark all read
+            </button>
+</div>
+<div class="px-4 pb-4 overflow-x-auto no-scrollbar">
+<div class="flex gap-3 min-w-max">
+<button class="px-4 py-2 rounded-full bg-primary text-white text-sm font-semibold shadow-sm border border-primary transition-all">
+                    All (24)
+                </button>
+<button class="px-4 py-2 rounded-full bg-surface-white text-neutral-600 text-sm font-medium border border-neutral-200 hover:border-neutral-300 transition-all">
+                    New <span class="ml-1 bg-secondary/10 text-secondary px-1.5 py-0.5 rounded text-xs font-bold">3</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-white text-neutral-600 text-sm font-medium border border-neutral-200 hover:border-neutral-300 transition-all">
+                    System (18)
+                </button>
+<button class="px-4 py-2 rounded-full bg-surface-white text-neutral-600 text-sm font-medium border border-neutral-200 hover:border-neutral-300 transition-all">
+                    Messages (6)
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-grow overflow-y-auto pb-8 no-scrollbar px-4 pt-6">
+<div class="mb-6">
+<h2 class="text-sm font-semibold text-neutral-500 mb-3 uppercase tracking-wider pl-1">Today</h2>
+<div class="bg-red-50 p-4 rounded-xl shadow-card mb-3 border-l-4 border-secondary relative overflow-hidden group active:scale-[0.99] transition-transform">
+<div class="absolute top-3 right-3 w-2 h-2 rounded-full bg-secondary"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center flex-shrink-0 text-secondary shadow-sm">
+<span class="material-symbols-outlined text-xl">warning</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1 pr-4">
+<h3 class="text-neutral-900 font-bold text-sm">Action Required: Verify ID</h3>
+<span class="text-xs font-medium text-secondary whitespace-nowrap">2 min ago</span>
+</div>
+<p class="text-sm text-neutral-900 font-medium leading-snug">Your identification document needs to be updated to continue accepting high-value COD orders.</p>
+</div>
+</div>
+</div>
+<div class="bg-blue-50 p-4 rounded-xl shadow-card mb-3 border border-blue-100 relative group active:scale-[0.99] transition-transform">
+<div class="absolute top-3 right-3 w-2 h-2 rounded-full bg-blue-500"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center flex-shrink-0 text-blue-600 shadow-sm">
+<span class="material-symbols-outlined text-xl">chat</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1 pr-4">
+<h3 class="text-neutral-900 font-bold text-sm">Dispatcher: Karim</h3>
+<span class="text-xs text-neutral-500 whitespace-nowrap">14 min ago</span>
+</div>
+<p class="text-sm text-neutral-700 leading-snug">Customer at Apt 4 says the doorbell is broken, please call when you arrive.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-100 active:scale-[0.99] transition-transform">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-xl">package_2</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-neutral-900 font-semibold text-sm">Delivery Completed</h3>
+<span class="text-xs text-neutral-400 whitespace-nowrap">10:42 AM</span>
+</div>
+<p class="text-sm text-neutral-500 leading-snug">Order #8932 delivered to Mohamed Amine. 340.00 MAD collected.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-100 active:scale-[0.99] transition-transform">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-neutral-100 flex items-center justify-center flex-shrink-0 text-neutral-500">
+<span class="material-symbols-outlined text-xl">info</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-neutral-900 font-semibold text-sm">Route Optimized</h3>
+<span class="text-xs text-neutral-400 whitespace-nowrap">09:15 AM</span>
+</div>
+<p class="text-sm text-neutral-500 leading-snug">Your route has been updated due to traffic conditions in Maarif.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h2 class="text-sm font-semibold text-neutral-500 mb-3 uppercase tracking-wider pl-1">Yesterday</h2>
+<div class="bg-green-50 p-4 rounded-xl shadow-card mb-3 border border-green-100 active:scale-[0.99] transition-transform">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center flex-shrink-0 text-yellow-500 shadow-sm">
+<span class="material-symbols-outlined text-xl">emoji_events</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-primary font-bold text-sm">Week Warrior Badge</h3>
+<span class="text-xs text-neutral-400 whitespace-nowrap">Yesterday</span>
+</div>
+<p class="text-sm text-neutral-700 leading-snug">Congratulations! You completed 50 deliveries this week with a 5-star rating.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-100 active:scale-[0.99] transition-transform">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-xl">verified_user</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-neutral-900 font-semibold text-sm">Cash Deposit Verified</h3>
+<span class="text-xs text-neutral-400 whitespace-nowrap">Yesterday</span>
+</div>
+<p class="text-sm text-neutral-500 leading-snug">Your deposit of 1,200.00 MAD at Wafacash Agency #42 has been confirmed.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-100 active:scale-[0.99] transition-transform">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-xl">package_2</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-neutral-900 font-semibold text-sm">Delivery Completed</h3>
+<span class="text-xs text-neutral-400 whitespace-nowrap">Yesterday</span>
+</div>
+<p class="text-sm text-neutral-500 leading-snug">Order #8920 delivered to Youssef Idrissi.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+</body></html>

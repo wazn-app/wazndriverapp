@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Dispatcher Chat</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-100": "#F5F5F5",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: 100dvh;background-color: #ffffff;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-14 pb-4 border-b border-neutral-100 sticky top-0 z-20 flex items-center gap-3 shadow-sm">
+<button class="text-neutral-900 p-2 -ml-2 rounded-full hover:bg-neutral-50 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="text-lg font-bold text-neutral-900 leading-tight">Dispatcher Chat</h1>
+<div class="flex items-center gap-1.5 mt-0.5">
+<div class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-success opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-success"></span>
+</div>
+<span class="text-xs text-neutral-500 font-medium">Online • Operations Team</span>
+</div>
+</div>
+</header>
+<main class="flex-grow overflow-y-auto px-4 py-6 pb-48 scroll-smooth no-scrollbar bg-white" id="messages">
+<div class="flex justify-center mb-8">
+<span class="text-[11px] font-semibold text-neutral-500 bg-neutral-100 px-3 py-1 rounded-full uppercase tracking-wide">Today</span>
+</div>
+<div class="flex flex-col items-start mb-6 group">
+<div class="max-w-[85%] flex gap-2">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-primary font-bold text-[10px] self-end mb-1">
+                OP
+            </div>
+<div class="flex flex-col gap-1">
+<div class="bg-neutral-100 p-3.5 rounded-2xl rounded-bl-none text-neutral-800 text-sm leading-relaxed shadow-sm">
+                    Hello Mohamed, are you still on track for the delivery at Imm 12, Rue des FAR?
+                </div>
+<span class="text-[10px] text-neutral-400 font-medium ml-1">10:42 AM</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end mb-6 group">
+<div class="max-w-[85%] flex flex-col items-end gap-1">
+<div class="bg-green-100 p-3.5 rounded-2xl rounded-br-none text-neutral-900 text-sm leading-relaxed border border-green-200/40 shadow-sm">
+                Yes, I'm just parking the bike now.
+            </div>
+<div class="flex items-center gap-1 mr-1">
+<span class="text-[10px] text-neutral-400 font-medium">10:43 AM</span>
+<span class="material-symbols-outlined text-[16px] text-primary">done_all</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end mb-6 group">
+<div class="max-w-[85%] flex flex-col items-end gap-1">
+<div class="bg-green-100 p-3.5 rounded-2xl rounded-br-none text-neutral-900 text-sm leading-relaxed border border-green-200/40 shadow-sm">
+                The traffic was heavy near the center.
+            </div>
+<div class="flex items-center gap-1 mr-1">
+<span class="text-[10px] text-neutral-400 font-medium">10:43 AM</span>
+<span class="material-symbols-outlined text-[16px] text-primary">done_all</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-start mb-6 group">
+<div class="max-w-[85%] flex gap-2">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-primary font-bold text-[10px] self-end mb-1">
+                OP
+            </div>
+<div class="flex flex-col gap-1">
+<div class="bg-neutral-100 p-3.5 rounded-2xl rounded-bl-none text-neutral-800 text-sm leading-relaxed shadow-sm">
+                    Understood. Please confirm the COD amount when you collect it. Customer reported they might pay via app but our system says Cash.
+                </div>
+<span class="text-[10px] text-neutral-400 font-medium ml-1">10:44 AM</span>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 w-full bg-surface-white border-t border-neutral-100 z-30 pb-8 pt-2 shadow-[0_-4px_20px_rgba(0,0,0,0.03)]">
+<div class="px-4 py-2 mb-1 flex gap-2 overflow-x-auto no-scrollbar w-full mask-linear-fade">
+<button class="flex-shrink-0 bg-surface-white hover:bg-neutral-50 active:bg-neutral-100 text-neutral-700 hover:text-primary font-medium border border-neutral-200 hover:border-primary/30 px-4 py-1.5 rounded-full text-sm transition-all shadow-sm">
+            OK
+        </button>
+<button class="flex-shrink-0 bg-surface-white hover:bg-neutral-50 active:bg-neutral-100 text-neutral-700 hover:text-primary font-medium border border-neutral-200 hover:border-primary/30 px-4 py-1.5 rounded-full text-sm transition-all shadow-sm">
+            On my way
+        </button>
+<button class="flex-shrink-0 bg-surface-white hover:bg-neutral-50 active:bg-neutral-100 text-neutral-700 hover:text-primary font-medium border border-neutral-200 hover:border-primary/30 px-4 py-1.5 rounded-full text-sm transition-all shadow-sm">
+            Call
+        </button>
+<button class="flex-shrink-0 bg-surface-white hover:bg-neutral-50 active:bg-neutral-100 text-neutral-700 hover:text-primary font-medium border border-neutral-200 hover:border-primary/30 px-4 py-1.5 rounded-full text-sm transition-all shadow-sm">
+            Can't talk
+        </button>
+<button class="flex-shrink-0 bg-surface-white hover:bg-neutral-50 active:bg-neutral-100 text-neutral-700 hover:text-primary font-medium border border-neutral-200 hover:border-primary/30 px-4 py-1.5 rounded-full text-sm transition-all shadow-sm">
+            Traffic
+        </button>
+</div>
+<div class="px-4 flex items-center gap-3 pt-1">
+<button class="text-neutral-400 hover:text-neutral-600 p-2 rounded-full hover:bg-neutral-50 transition-colors flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">attach_file</span>
+</button>
+<div class="flex-grow bg-neutral-100 rounded-[24px] flex items-center px-4 py-3 border border-transparent focus-within:border-primary/30 focus-within:bg-white focus-within:shadow-sm transition-all">
+<input class="bg-transparent border-none w-full text-sm p-0 text-neutral-900 placeholder-neutral-500 focus:ring-0 leading-5" placeholder="Type message..." type="text"/>
+</div>
+<button class="bg-primary hover:bg-primary-dark active:bg-primary-dark text-white rounded-full h-12 w-12 shadow-md hover:shadow-lg transition-all flex items-center justify-center flex-shrink-0 active:scale-95">
+<span class="material-symbols-outlined text-[22px] ml-0.5">send</span>
+</button>
+</div>
+</div>
+
+</body></html>

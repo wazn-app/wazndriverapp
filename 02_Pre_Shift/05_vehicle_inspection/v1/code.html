@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Vehicle Check-In</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-100": "#F3F4F6",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #006233;
+            margin-top: -10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            background: #E5E7EB;
+            border-radius: 2px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex items-center border-b border-neutral-200 sticky top-0">
+<button class="p-2 -ml-2 text-neutral-600 hover:text-neutral-900 rounded-full hover:bg-neutral-100 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-grow text-center text-lg font-bold text-neutral-900 pr-8">Vehicle Check-In</h1>
+</header>
+<main class="flex-grow overflow-y-auto pb-32 px-4 pt-6 no-scrollbar">
+<div class="bg-blue-50 border border-blue-100 rounded-xl p-4 mb-6 flex items-start gap-3 shadow-sm">
+<div class="bg-blue-100 p-2.5 rounded-lg text-blue-600 flex-shrink-0">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-bold text-blue-900 text-sm mb-1">Vehicle Inspection</h3>
+<div class="text-xs text-blue-800 space-y-1">
+<p class="flex justify-between"><span>Type:</span> <span class="font-semibold">Renault Kangoo Van</span></p>
+<p class="flex justify-between"><span>License:</span> <span class="font-semibold">12345-A-6</span></p>
+<p class="flex justify-between"><span>Last Checked:</span> <span class="font-semibold">Yesterday, 6:00 PM</span></p>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3 ml-1">Exterior Condition</h3>
+<div class="bg-surface-white rounded-xl border border-neutral-200 shadow-card overflow-hidden">
+<label class="flex items-center p-4 border-b border-neutral-100 cursor-pointer hover:bg-neutral-50 transition-colors">
+<input checked="" class="w-5 h-5 text-primary rounded border-neutral-300 focus:ring-primary" type="checkbox"/>
+<span class="ml-3 text-neutral-700 font-medium text-sm">No visible body damage</span>
+</label>
+<label class="flex items-center p-4 border-b border-neutral-100 cursor-pointer hover:bg-neutral-50 transition-colors">
+<input checked="" class="w-5 h-5 text-primary rounded border-neutral-300 focus:ring-primary" type="checkbox"/>
+<span class="ml-3 text-neutral-700 font-medium text-sm">Lights &amp; Signals working</span>
+</label>
+<label class="flex items-center p-4 border-b border-neutral-100 cursor-pointer hover:bg-neutral-50 transition-colors">
+<input checked="" class="w-5 h-5 text-primary rounded border-neutral-300 focus:ring-primary" type="checkbox"/>
+<span class="ml-3 text-neutral-700 font-medium text-sm">Mirrors intact</span>
+</label>
+<div class="p-3 bg-neutral-50 flex justify-end">
+<button class="text-xs font-bold text-secondary flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-sm">report_problem</span>
+                        Report damage
+                    </button>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3 ml-1">Fuel Level</h3>
+<div class="bg-surface-white rounded-xl border border-neutral-200 shadow-card p-5">
+<div class="flex justify-between items-center mb-6">
+<span class="text-neutral-600 font-medium text-sm">Current Level</span>
+<span class="text-3xl font-bold text-secondary">20%</span>
+</div>
+<div class="relative w-full h-6 flex items-center">
+<input class="w-full h-2 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-primary z-10 relative" max="100" min="0" type="range" value="20"/>
+<div class="absolute left-[25%] top-1/2 -translate-y-1/2 h-3 w-0.5 bg-neutral-400 z-0"></div>
+</div>
+<div class="flex justify-between text-xs text-neutral-400 mt-2 font-medium px-1">
+<span>E</span>
+<span class="text-secondary font-bold">Low</span>
+<span>1/2</span>
+<span>F</span>
+</div>
+<div class="mt-4 flex items-start gap-2 text-secondary bg-red-50 p-3 rounded-lg border border-red-100 animate-pulse">
+<span class="material-symbols-outlined text-lg mt-0.5">warning</span>
+<div>
+<p class="text-xs font-bold">Fuel Level Low</p>
+<p class="text-[10px] leading-tight mt-0.5">Fuel is below 25%. You must refuel before starting the route.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3 ml-1">Maintenance Issues</h3>
+<div class="bg-surface-white rounded-xl border border-neutral-200 shadow-card overflow-hidden">
+<label class="flex items-center p-4 border-b border-neutral-100 cursor-pointer hover:bg-neutral-50 transition-colors">
+<input class="w-5 h-5 text-neutral-300 rounded border-neutral-300 focus:ring-primary" type="checkbox"/>
+<span class="ml-3 text-neutral-700 font-medium text-sm">Check Engine Light</span>
+</label>
+<label class="flex items-center p-4 cursor-pointer hover:bg-neutral-50 transition-colors">
+<input class="w-5 h-5 text-neutral-300 rounded border-neutral-300 focus:ring-primary" type="checkbox"/>
+<span class="ml-3 text-neutral-700 font-medium text-sm">Low Tire Pressure</span>
+</label>
+</div>
+</div>
+<div class="mb-6">
+<div class="flex justify-between items-baseline mb-3 ml-1">
+<h3 class="text-sm font-bold text-neutral-900 uppercase tracking-wide">Photos</h3>
+<span class="text-xs text-neutral-500 font-normal">Optional</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="aspect-[4/3] bg-neutral-50 border-2 border-dashed border-neutral-300 rounded-xl flex flex-col items-center justify-center text-neutral-400 hover:bg-primary-light hover:border-primary hover:text-primary transition-all group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">add_a_photo</span>
+<span class="text-xs font-bold">Front</span>
+</button>
+<button class="aspect-[4/3] bg-neutral-50 border-2 border-dashed border-neutral-300 rounded-xl flex flex-col items-center justify-center text-neutral-400 hover:bg-primary-light hover:border-primary hover:text-primary transition-all group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">add_a_photo</span>
+<span class="text-xs font-bold">Back</span>
+</button>
+<button class="aspect-[4/3] bg-neutral-50 border-2 border-dashed border-neutral-300 rounded-xl flex flex-col items-center justify-center text-neutral-400 hover:bg-primary-light hover:border-primary hover:text-primary transition-all group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">add_a_photo</span>
+<span class="text-xs font-bold">Left</span>
+</button>
+<button class="aspect-[4/3] bg-neutral-50 border-2 border-dashed border-neutral-300 rounded-xl flex flex-col items-center justify-center text-neutral-400 hover:bg-primary-light hover:border-primary hover:text-primary transition-all group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">add_a_photo</span>
+<span class="text-xs font-bold">Right</span>
+</button>
+</div>
+</div>
+<div class="mb-8">
+<h3 class="text-sm font-bold text-neutral-900 uppercase tracking-wide mb-3 ml-1">Additional Notes</h3>
+<textarea class="w-full rounded-xl border border-neutral-300 text-neutral-900 placeholder:text-neutral-400 focus:border-primary focus:ring-primary p-4 h-32 resize-none shadow-sm text-sm" placeholder="Any scratches, weird noises, or other observations..."></textarea>
+</div>
+</main>
+<div class="bg-surface-white border-t border-neutral-200 p-4 fixed bottom-0 left-0 right-0 z-40 pb-8 safe-area-bottom shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<button class="w-full h-16 bg-primary hover:bg-primary-dark text-white font-bold rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-3 text-lg transition-transform active:scale-[0.98]">
+<span>Complete Check-In</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+
+</body></html>

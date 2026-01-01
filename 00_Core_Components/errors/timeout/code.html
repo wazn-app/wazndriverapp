@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Connection Timeout</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(600px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-white h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative p-6">
+<div class="flex-grow flex flex-col items-center justify-center w-full max-w-sm mx-auto">
+<span class="material-symbols-outlined text-warning text-[80px] mb-6 leading-none select-none">public</span>
+<h1 class="text-[20px] font-bold text-neutral-900 mb-3 text-center leading-tight">Connection Timeout</h1>
+<p class="text-neutral-600 text-center mb-8 leading-relaxed">
+            The request took too long. Don't worry, your data has been saved locally on your device.
+        </p>
+<div class="w-full bg-blue-50 border border-blue-100 rounded-xl p-4 flex gap-3 items-start shadow-sm">
+<span class="material-symbols-outlined text-blue-600 text-xl shrink-0 mt-0.5">sync</span>
+<p class="text-sm text-blue-800 leading-snug font-medium">
+                Data will automatically sync with the server when the connection returns.
+            </p>
+</div>
+</div>
+<div class="w-full flex flex-col gap-3 pb-8 max-w-sm mx-auto">
+<button class="w-full h-[56px] bg-primary hover:bg-primary-dark active:bg-primary-dark/90 text-white font-bold text-base rounded-xl flex items-center justify-center gap-2 shadow-float transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">refresh</span>
+<span>Retry Now</span>
+</button>
+<button class="w-full h-[48px] bg-transparent hover:bg-neutral-50 active:bg-neutral-100 text-neutral-600 hover:text-neutral-900 font-semibold text-base rounded-xl flex items-center justify-center transition-colors">
+            Continue Offline
+        </button>
+</div>
+
+</body></html>

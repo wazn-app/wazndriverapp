@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Delivery Details</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132", // Morocco Green
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E5F2EA",
+                        "secondary": "#C1272D", // Morocco Red for alerts/status
+                        "secondary-light": "#FBE9EA",
+                        "neutral-50": "#F9FAFB",
+                        "neutral-100": "#F3F4F6",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "neutral-500": "#6B7280",
+                        "neutral-600": "#4B5563",
+                        "neutral-700": "#374151",
+                        "neutral-900": "#111827",
+                        "warning-bg": "#FEF3C7",
+                        "warning-text": "#92400E",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '4.5': '1.125rem', // 18px
+                        'safe-bottom': 'env(safe-area-inset-bottom)',
+                    },
+                    boxShadow: {
+                        'card': '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)',
+                        'modal-top': '0 -4px 6px -1px rgba(0, 0, 0, 0.1), 0 -2px 4px -1px rgba(0, 0, 0, 0.06)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black/50 h-screen w-full flex flex-col justify-end font-body antialiased overflow-hidden">
+<div class="w-full h-[95vh] bg-neutral-50 rounded-t-3xl flex flex-col shadow-modal-top animate-slide-up relative overflow-hidden">
+<div class="flex items-center justify-between px-5 py-4 bg-white border-b border-neutral-200 shrink-0 sticky top-0 z-20 rounded-t-3xl">
+<h1 class="text-xl font-bold text-neutral-900 font-display">Delivery Details</h1>
+<button aria-label="Close" class="p-2 -mr-2 text-neutral-500 hover:text-neutral-700 active:bg-neutral-100 rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto pb-32 hide-scrollbar">
+<div class="p-4 space-y-4">
+<div class="bg-white rounded-xl shadow-card p-4 border border-neutral-100">
+<div class="flex items-center justify-between mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide">Delivery Window</h2>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                            On Time
+                        </span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">schedule</span>
+<div>
+<p class="text-lg font-bold text-neutral-900">10:00 AM - 12:00 PM</p>
+<p class="text-sm text-neutral-500">Expected arrival: 10:45 AM</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-card p-4 border border-neutral-100">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide mb-3">Customer</h2>
+<div class="flex items-start justify-between">
+<div>
+<p class="text-lg font-bold text-neutral-900 mb-1">Ahmed Benali</p>
+<p class="text-sm text-neutral-600">+212 6•• •• •• 45</p>
+</div>
+<div class="flex gap-2">
+<button aria-label="Call Customer" class="flex items-center justify-center w-10 h-10 rounded-full bg-primary-light text-primary active:bg-green-200 transition-colors">
+<span class="material-symbols-outlined text-xl">call</span>
+</button>
+<button aria-label="Message Customer" class="flex items-center justify-center w-10 h-10 rounded-full bg-neutral-100 text-neutral-600 active:bg-neutral-200 transition-colors">
+<span class="material-symbols-outlined text-xl">sms</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-card overflow-hidden border border-neutral-100">
+<div class="p-4 pb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide mb-3">Delivery Address</h2>
+<div class="flex gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary mt-0.5">location_on</span>
+<div>
+<p class="font-medium text-neutral-900 leading-snug">123 Boulevard Mohammed V,<br/>Apartment 4B</p>
+<p class="text-xs text-neutral-500 mt-1 font-mono">33.5731° N, 7.5898° W</p>
+</div>
+</div>
+<div class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded-r mb-3">
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-orange-500 text-sm mt-0.5">info</span>
+<p class="text-sm text-orange-900 italic">"Doorbell is broken, please knock loudly."</p>
+</div>
+</div>
+</div>
+<div class="h-32 bg-neutral-200 relative w-full">
+<img alt="Map Location" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7DDc0BVLJlaQZL5LYyTEg_EGIw8ype102HZQ76A29uZ2eYAZUqjs6sDtfmaJ7Re7uIHHLsRH_vPz7bPK9uVUSYhuG_EZtTCBImASRVkiCzELCUBz1FWXOqbOQNhJuvyTl21gjU_GuT3mkyPms0QcVeYYLgfAqJM5jvD3cJkkkquoy990n74yij_ej4_K2UsVAxDD5nQRHIJQJ8pU4fN9MMBJIqlXG4qKbF-jjTF_d_PRk0o4s4-xE82v0ZnTXeaHxvmbdwKfIvbc"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-sm">near_me</span>
+<span class="text-xs font-bold text-neutral-800">2.4 km away</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-card p-4 border border-neutral-100">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide mb-3">Package Information</h2>
+<div class="flex justify-between items-start mb-3">
+<div>
+<p class="text-xs text-neutral-500">Order ID</p>
+<p class="font-mono font-medium text-neutral-900">#WZ-88294</p>
+</div>
+<div class="text-right">
+<p class="text-xs text-neutral-500">Type</p>
+<p class="font-medium text-neutral-900">Electronics</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 py-3 border-t border-dashed border-neutral-200">
+<div>
+<p class="text-xs text-neutral-500">Weight</p>
+<p class="font-medium text-neutral-900">2.5 kg</p>
+</div>
+<div>
+<p class="text-xs text-neutral-500">Dimensions</p>
+<p class="font-medium text-neutral-900">30x20x15 cm</p>
+</div>
+</div>
+<div class="mt-2 bg-secondary-light rounded-lg p-2.5 flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-lg">broken_image</span>
+<span class="text-sm font-bold uppercase tracking-wider">Fragile - Handle with care</span>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-card p-4 border border-neutral-100">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide mb-3">Payment</h2>
+<div class="flex flex-col items-center py-2">
+<span class="text-xs bg-neutral-100 text-neutral-600 px-2 py-1 rounded mb-2 font-medium">Cash on Delivery</span>
+<p class="text-4xl font-bold text-primary tracking-tight font-display">245.00 DH</p>
+<p class="text-xs text-neutral-400 mt-1">Includes delivery fee</p>
+</div>
+<div class="mt-3 text-center">
+<p class="text-xs text-neutral-500 bg-neutral-50 p-2 rounded border border-neutral-100 inline-block">
+<span class="material-symbols-outlined align-middle text-sm mr-1">calculate</span>
+                            Prepare change for 300 DH (55 DH)
+                         </p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-white border-t border-neutral-200 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] shadow-lg z-30">
+<div class="flex gap-3">
+<button class="flex-1 bg-neutral-100 hover:bg-neutral-200 text-neutral-900 font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-colors active:scale-[0.98] transform">
+<span class="material-symbols-outlined">navigation</span>
+                    Navigate
+                </button>
+<button class="flex-[2] bg-primary hover:bg-primary-dark text-white font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/30 transition-all active:scale-[0.98] transform">
+<span class="material-symbols-outlined">local_shipping</span>
+                    Start Delivery
+                </button>
+</div>
+</div>
+</div>
+
+</body></html>

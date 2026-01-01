@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Session Expired - WAZN DRIVER</title>
+<!-- Google Fonts: Inter and Cairo -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f2319",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '4.5': '1.125rem',
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem", 
+                        "lg": "1rem", 
+                        "xl": "1.5rem", 
+                        "2xl": "1.75rem", // Extra large radius for the modal card
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'modal': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+        /* Custom styles for icon stacking */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark h-screen overflow-hidden antialiased">
+<!-- Background App Simulation (Blurred to indicate inactivity) -->
+<!-- This section represents the app state behind the modal -->
+<div aria-hidden="true" class="absolute inset-0 flex flex-col pointer-events-none select-none blur-[2px] opacity-80">
+<!-- App Header -->
+<div class="h-16 bg-white dark:bg-[#1a1a1a] shadow-sm flex items-center justify-between px-4 z-10 border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex flex-col">
+<div class="h-3 w-24 bg-gray-200 dark:bg-gray-700 rounded mb-1"></div>
+<div class="h-2 w-16 bg-gray-100 dark:bg-gray-800 rounded"></div>
+</div>
+</div>
+<div class="w-8 h-8 bg-gray-100 dark:bg-gray-800 rounded-lg"></div>
+</div>
+<!-- Map Area -->
+<div class="relative flex-1 bg-gray-200 dark:bg-gray-900 w-full">
+<div class="absolute inset-0 bg-cover bg-center opacity-60 grayscale" data-alt="Blurred background map showing city streets of Casablanca" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCs05bFT1ArGiDe7bZ1Vo3Sw5kmY-dBjutnAEOW0cwIkjRBRHo4XLQpxnU9G7BPOYYmrgotpV7NItFdnMT3M873bppsVSkyGU7KRS0rUf0bK0RKE9huZHUm7s7tFZRtQ2K1Kuu12HfA4HFmp6L2uIZteGIRjpzSVGYzSdIrgNVqJFACw4dfMGcWdyQOaTpINTwI9fW_RsW50FnICb9DPJTPTF4ffJl6ch6JQAEFb4_N-hCljhg3I57a-gJMVh7SxOxuEsASewPTT8E');"></div>
+<!-- Floating Route Card at Bottom -->
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-white dark:bg-[#1a1a1a] rounded-t-xl h-48 border-t border-gray-100 dark:border-gray-800">
+<div class="w-12 h-1 bg-gray-300 dark:bg-gray-700 rounded-full mx-auto mb-6"></div>
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-green-100 dark:bg-green-900/20"></div>
+<div class="space-y-2 flex-1">
+<div class="h-4 w-3/4 bg-gray-200 dark:bg-gray-700 rounded"></div>
+<div class="h-3 w-1/2 bg-gray-100 dark:bg-gray-800 rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dark Scrim Overlay -->
+<!-- bg-black/60 creates the rgba(0,0,0,0.6) requested look -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-[1px]">
+<!-- Modal Card -->
+<!-- Max-width 360px, Large Radius (rounded-2xl), White Background -->
+<div class="relative w-full max-w-[360px] bg-white dark:bg-[#1e1e1e] rounded-2xl shadow-modal flex flex-col items-center p-6 text-center animate-in fade-in zoom-in duration-300">
+<!-- Icon Illustration -->
+<!-- 80px Amber Clock + X Icon -->
+<div class="relative mb-5 mt-2">
+<!-- Main Amber Clock Icon -->
+<span class="material-symbols-outlined text-warning text-[80px] leading-none select-none icon-filled" style="font-size: 80px;">
+                    schedule
+                </span>
+<!-- "X" Badge overlay -->
+<div class="absolute -bottom-1 -right-1 bg-white dark:bg-[#1e1e1e] rounded-full p-[3px] border-2 border-white dark:border-[#1e1e1e] shadow-sm">
+<div class="bg-red-500 rounded-full flex items-center justify-center w-6 h-6">
+<span class="material-symbols-outlined text-white text-[18px] font-bold">
+                            close
+                        </span>
+</div>
+</div>
+</div>
+<!-- Content Group -->
+<div class="flex flex-col items-center gap-2 mb-6 w-full">
+<!-- Title: 20px Bold -->
+<h1 class="text-[#101815] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">
+                    Session Expired
+                </h1>
+<!-- Body: 14px, Line Height 1.5 -->
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-relaxed max-w-[280px]">
+                    For your security, your session has timed out due to inactivity. Please log in again to continue managing your route.
+                </p>
+</div>
+<!-- Info Banner (Subtle) -->
+<!-- Pending events indication -->
+<div class="w-full bg-background-light dark:bg-white/5 border border-gray-100 dark:border-white/5 rounded-lg p-3 flex items-start gap-3 mb-6 text-left">
+<span class="material-symbols-outlined text-primary dark:text-emerald-500 text-[20px] shrink-0 mt-0.5">
+                    cloud_done
+                </span>
+<div class="flex flex-col">
+<p class="text-xs font-medium text-gray-700 dark:text-gray-300">
+                        Local Data Secured
+                    </p>
+<p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight">
+                        Any offline data has been saved.
+                    </p>
+</div>
+</div>
+<!-- Primary Action Button -->
+<!-- 56px height (h-14), Primary Color, Full Width -->
+<button class="w-full h-14 bg-primary hover:bg-primary-dark active:scale-[0.98] transition-all cursor-pointer rounded-xl flex items-center justify-center shadow-sm" type="button">
+<span class="text-white text-[16px] font-bold tracking-wide">Log In Again</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Delivery Attempt Stepper</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#e6f0ea",
+                        "neutral-50": "#f9fafb",
+                        "neutral-100": "#f5f5f5",
+                        "neutral-200": "#e5e5e5",
+                        "neutral-300": "#d4d4d4",
+                        "neutral-500": "#737373",
+                        "neutral-900": "#171717",
+                        "danger": "#ef4444",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "cairo": ["Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '4.5': '1.125rem',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        body {padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+        }.hide-scrollbar::-webkit-scrollbar {
+          display: none;
+        }
+        .hide-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 text-neutral-900 h-screen w-full flex flex-col font-display antialiased overflow-hidden">
+<header class="flex items-center px-4 py-3 bg-white border-b border-neutral-200 shadow-sm shrink-0 z-20">
+<button aria-label="Go back" class="p-2 -ml-2 rounded-full hover:bg-neutral-100 active:bg-neutral-200 transition-colors">
+<span class="material-symbols-outlined text-neutral-900">arrow_back</span>
+</button>
+<h1 class="ml-2 text-lg font-bold text-neutral-900 font-cairo">Delivery Attempt</h1>
+</header>
+<div class="bg-white border-b border-neutral-200 pt-6 pb-4 px-6 shrink-0 z-10">
+<div class="flex items-center justify-between w-full relative">
+<div class="absolute top-3 left-0 w-full h-0.5 bg-neutral-200 -z-10"></div>
+<div class="absolute top-3 left-0 w-[33%] h-0.5 bg-primary -z-10 transition-all duration-300"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center text-xs font-bold ring-4 ring-white">
+                    1
+                </div>
+<span class="text-[10px] font-semibold text-primary uppercase tracking-wide">Verify</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-neutral-200 text-neutral-500 flex items-center justify-center text-xs font-bold ring-4 ring-white">
+                    2
+                </div>
+<span class="text-[10px] font-medium text-neutral-500 uppercase tracking-wide">Capture</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-neutral-200 text-neutral-500 flex items-center justify-center text-xs font-bold ring-4 ring-white">
+                    3
+                </div>
+<span class="text-[10px] font-medium text-neutral-500 uppercase tracking-wide">Pay</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-neutral-200 text-neutral-500 flex items-center justify-center text-xs font-bold ring-4 ring-white">
+                    4
+                </div>
+<span class="text-[10px] font-medium text-neutral-500 uppercase tracking-wide">Complete</span>
+</div>
+</div>
+</div>
+<main class="flex-grow overflow-y-auto bg-neutral-50 p-6 flex flex-col gap-6">
+<div class="flex flex-col items-center justify-center h-full text-center p-8 border-2 border-dashed border-neutral-300 rounded-xl bg-white/50">
+<span class="material-symbols-outlined text-neutral-400 text-4xl mb-3">inventory_2</span>
+<h3 class="text-neutral-900 font-medium mb-1">Step Content Area</h3>
+<p class="text-sm text-neutral-500 max-w-[240px]">This area will be populated by verification details, camera capture, or payment inputs.</p>
+</div>
+</main>
+<div class="bg-white border-t border-neutral-200 p-4 pb-8 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] shrink-0">
+<div class="flex flex-col gap-3 w-full max-w-md mx-auto">
+<button class="w-full bg-primary disabled:bg-neutral-300 disabled:text-neutral-500 disabled:cursor-not-allowed text-white font-semibold py-3.5 px-4 rounded-lg shadow-sm active:bg-primary-dark transition-all flex items-center justify-center gap-2" disabled="">
+<span>Next Step</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="w-full bg-transparent text-danger font-medium py-3 px-4 rounded-lg hover:bg-red-50 active:bg-red-100 transition-colors">
+                Cancel Delivery
+            </button>
+</div>
+</div>
+
+</body></html>

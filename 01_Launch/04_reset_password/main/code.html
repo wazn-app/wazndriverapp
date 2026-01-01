@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reset Password - WAZN DRIVER</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f2319",
+                        "neutral-50": "#F9FAFA", // Light grey for boxes
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "cairo": ["Cairo", "sans-serif"], // Included for potential RTL/Arabic context mentioned
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1.5rem", "full": "9999px"},
+                    spacing: {
+                        '4px': '4px',
+                        '8px': '8px',
+                        '16px': '16px',
+                        '24px': '24px',
+                        '48px': '48px',
+                        '56px': '56px',
+                        '60px': '60px',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center p-4">
+<!-- Main Container / Card -->
+<div class="relative w-full max-w-md bg-white dark:bg-[#1a2e25] rounded-lg shadow-sm border border-gray-100 dark:border-[#2a4035] overflow-hidden flex flex-col p-6 sm:p-8">
+<!-- Header Section -->
+<div class="flex flex-col items-center text-center mb-8">
+<!-- Icon -->
+<div class="relative flex items-center justify-center w-[60px] h-[60px] rounded-full bg-primary/10 text-primary mb-4">
+<span class="material-symbols-outlined text-[32px]">vpn_key</span>
+<!-- Checkmark Badge overlay -->
+<div class="absolute bottom-0 right-0 bg-primary text-white rounded-full p-[2px] border-2 border-white dark:border-[#1a2e25] flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px] font-bold">check</span>
+</div>
+</div>
+<!-- Title -->
+<h1 class="text-[#101815] dark:text-white text-[20px] font-bold leading-tight mb-2">Set New Password</h1>
+<!-- Subtitle -->
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-relaxed max-w-[280px]">
+                Your new password must be different from previously used passwords.
+            </p>
+</div>
+<!-- Form Section -->
+<div class="flex flex-col gap-6">
+<!-- Input: New Password -->
+<div class="flex flex-col gap-2">
+<label class="text-[#101815] dark:text-gray-200 text-sm font-medium">New Password</label>
+<div class="relative flex items-center w-full">
+<input class="w-full h-[48px] rounded-lg border border-[#dae7e1] dark:border-[#2a4035] bg-white dark:bg-[#132a20] px-4 pr-12 text-[#101815] dark:text-white placeholder:text-[#5e8d76]/70 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all text-base" placeholder="••••••••" type="password" value="Password12"/>
+<button class="absolute right-0 top-0 h-full px-3 flex items-center justify-center text-[#5e8d76] hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">visibility_off</span>
+</button>
+</div>
+<!-- Password Strength Meter -->
+<div class="flex flex-col gap-1 mt-1">
+<div class="flex w-full h-[4px] bg-gray-100 dark:bg-white/10 rounded-full overflow-hidden">
+<!-- Strength level: Medium (Amber) example -->
+<div class="w-2/3 h-full bg-amber-500 rounded-full"></div>
+</div>
+<div class="flex justify-between items-center px-1">
+<span class="text-[11px] font-medium text-amber-600">Medium strength</span>
+</div>
+</div>
+</div>
+<!-- Input: Confirm Password -->
+<div class="flex flex-col gap-2">
+<label class="text-[#101815] dark:text-gray-200 text-sm font-medium">Confirm Password</label>
+<div class="relative flex items-center w-full">
+<input class="w-full h-[48px] rounded-lg border border-[#dae7e1] dark:border-[#2a4035] bg-white dark:bg-[#132a20] px-4 pr-12 text-[#101815] dark:text-white placeholder:text-[#5e8d76]/70 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all text-base" placeholder="••••••••" type="password" value="Password12"/>
+<button class="absolute right-0 top-0 h-full px-3 flex items-center justify-center text-[#5e8d76] hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Requirements List -->
+<div class="bg-neutral-50 dark:bg-white/5 rounded-lg p-4">
+<p class="text-xs font-semibold text-gray-700 dark:text-gray-300 mb-3">Password must contain:</p>
+<ul class="flex flex-col gap-2">
+<!-- Requirement Met -->
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-xs text-gray-600 dark:text-gray-400">At least 8 characters</span>
+</li>
+<!-- Requirement Met -->
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-xs text-gray-600 dark:text-gray-400">At least 1 number</span>
+</li>
+<!-- Requirement Unmet -->
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-gray-300 dark:text-gray-600">radio_button_unchecked</span>
+<span class="text-xs text-gray-500 dark:text-gray-500">At least 1 special character</span>
+</li>
+</ul>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[56px] bg-primary hover:bg-[#004d28] text-white font-bold rounded-lg shadow-sm transition-all flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed mt-2">
+                Reset Password
+            </button>
+</div>
+</div>
+</body></html>

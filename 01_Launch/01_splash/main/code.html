@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Splash Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2319",
+                        "neutral-900": "#171717",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                    spacing: {
+                        '120': '120px',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark h-screen w-full flex flex-col items-center justify-center relative overflow-hidden font-display antialiased">
+<!-- Main Content Wrapper -->
+<div class="flex flex-col items-center justify-center flex-grow w-full max-w-md px-6">
+<!-- Logo Container: 120x120px -->
+<!-- Using a constructed logo to ensure high quality and color matching -->
+<div aria-label="Wazn Driver Logo" class="w-[120px] h-[120px] bg-primary rounded-2xl flex items-center justify-center shadow-lg transform transition-all duration-500 ease-out hover:scale-105">
+<span class="material-symbols-outlined text-white text-[64px]">
+                local_shipping
+            </span>
+</div>
+<!-- App Title: 24px Bold, Neutral-900 -->
+<h1 class="mt-8 text-2xl font-bold tracking-tight text-neutral-900 dark:text-white">
+            Wazn Driver
+        </h1>
+</div>
+<!-- Spinner: Positioned near bottom with significant spacing -->
+<div class="absolute bottom-16 w-full flex justify-center pb-safe">
+<!-- 24px Green Circular Spinner -->
+<div aria-label="loading" class="h-6 w-6 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" role="status">
+<span class="sr-only">Loading...</span>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Conflict Resolution</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "background-light": "#f8f9fa",
+                        "surface-white": "#ffffff",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-500": "#6B7280",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-100": "#F3F4F6",
+                        "warning": "#F59E0B",
+                        "warning-bg": "#FFFBEB",
+                        "error": "#EF4444",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "cairo": ["Cairo", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'modal': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+                        'card': '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes pulse-amber {
+            0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+        .animate-pulse-amber {
+            animation: pulse-amber 2s infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-800 h-screen w-full flex flex-col items-center justify-center font-display antialiased relative overflow-hidden">
+<div class="absolute inset-0 bg-black/60 backdrop-blur-sm z-0"></div>
+<main class="relative z-10 w-full max-w-sm px-4">
+<div class="bg-surface-white rounded-2xl shadow-modal overflow-hidden flex flex-col animate-fade-in-up">
+<div class="p-6 pb-2 text-center flex flex-col items-center">
+<div class="w-14 h-14 rounded-full bg-warning-bg flex items-center justify-center text-warning mb-4 animate-pulse-amber border border-warning/20">
+<span class="material-symbols-outlined text-[32px]">sync_problem</span>
+</div>
+<h1 class="text-[20px] font-bold text-neutral-900 leading-tight mb-2">Sync Conflict Detected</h1>
+<p class="text-sm text-neutral-600 text-center leading-relaxed">
+                    This delivery was updated on the server while you were offline.
+                </p>
+</div>
+<div class="px-5 py-4">
+<div class="bg-neutral-100 rounded-lg p-3 mb-4 border border-neutral-200">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-semibold text-neutral-500 uppercase tracking-wide">Order Details</span>
+<span class="text-sm font-bold text-neutral-900">#ORD-5678</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-2">
+<div class="bg-white border border-neutral-200 rounded-xl p-3 shadow-sm relative overflow-hidden group hover:border-neutral-300 transition-colors">
+<div class="absolute top-0 left-0 w-1 h-full bg-neutral-400"></div>
+<h3 class="text-xs font-bold text-neutral-900 mb-2 pl-2">Your Version</h3>
+<div class="pl-2 space-y-2">
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">STATUS</p>
+<p class="text-xs font-semibold text-primary">Completed</p>
+</div>
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">TIME</p>
+<p class="text-xs text-neutral-700">14:32 PM</p>
+</div>
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">GPS</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px] text-neutral-400">location_on</span>
+<p class="text-[10px] text-neutral-600 truncate">Casablanca...</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 bg-neutral-100 rounded text-[9px] text-neutral-500 font-medium">Offline</div>
+</div>
+<div class="bg-white border border-primary/30 ring-1 ring-primary/10 rounded-xl p-3 shadow-sm relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+<div class="flex items-center justify-between pl-2 mb-2">
+<h3 class="text-xs font-bold text-neutral-900">Server Version</h3>
+</div>
+<div class="pl-2 space-y-2">
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">STATUS</p>
+<p class="text-xs font-semibold text-warning">Cancelled</p>
+</div>
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">TIME</p>
+<p class="text-xs text-neutral-700">14:35 PM</p>
+</div>
+<div>
+<p class="text-[10px] text-neutral-500 font-medium">UPDATED BY</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px] text-neutral-400">support_agent</span>
+<p class="text-[10px] text-neutral-600">Dispatcher</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 bg-primary/10 rounded text-[9px] text-primary font-bold">Latest</div>
+</div>
+</div>
+</div>
+<div class="px-6 pb-6 pt-2 flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3.5 px-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-lg">cloud_download</span>
+                    Keep Server Version
+                </button>
+<button class="group w-full flex flex-col items-center justify-center py-2 px-4 rounded-lg hover:bg-neutral-50 transition-colors">
+<span class="text-sm font-medium text-neutral-600 group-hover:text-neutral-900 underline decoration-neutral-300 underline-offset-4">Keep My Version</span>
+<span class="text-[10px] text-error mt-0.5 font-medium flex items-center gap-1 opacity-80 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[10px]">warning</span>
+                        This will overwrite server data
+                    </span>
+</button>
+<div class="mt-2 pt-4 border-t border-neutral-100 text-center">
+<a class="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">headset_mic</span>
+                        Contact Support for help
+                    </a>
+</div>
+</div>
+</div>
+</main>
+<div class="absolute bottom-8 left-4 right-4 z-20 animate-[slide-up_0.5s_ease-out]">
+<div class="bg-neutral-900/90 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-xl flex items-center justify-between border border-white/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400">check_circle</span>
+<div class="flex flex-col">
+<span class="text-sm font-semibold">2 other conflicts resolved</span>
+<span class="text-xs text-neutral-400">Timestamps merged automatically</span>
+</div>
+</div>
+<button class="text-xs font-bold text-green-400 hover:text-green-300 px-2 py-1">DISMISS</button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Device Registration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Cairo:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "background-light": "#f5f8f7",
+                        "background-dark": "#0f2319",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#162e23",
+                        "warning-bg": "#fff8e6",
+                        "warning-text": "#b45309",
+                        "error-bg": "#fef2f2",
+                        "error-text": "#991b1b",
+                        "neutral-50": "#f9fafb",
+                        "neutral-100": "#f3f4f6",
+                        "neutral-600": "#4b5563",
+                        "neutral-900": "#111827",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center p-4">
+<!-- Main Card Container -->
+<div class="relative w-full max-w-[400px] h-full max-h-[90vh] flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl shadow-lg overflow-hidden border border-neutral-100 dark:border-[#2a4a3b]">
+<!-- Header: Close Button -->
+<div class="flex items-center justify-end p-4">
+<button aria-label="Close" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-neutral-100 dark:hover:bg-[#2a4a3b] text-neutral-900 dark:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-6 pb-6">
+<div class="flex flex-col items-center text-center">
+<!-- Hero Icon -->
+<div class="w-20 h-20 rounded-full bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-amber-600 dark:text-amber-400 text-[40px]">phonelink_setup</span>
+</div>
+<!-- Headline -->
+<h1 class="text-neutral-900 dark:text-white text-2xl font-bold font-display leading-tight mb-3">
+                    Register this device
+                </h1>
+<!-- Body Text -->
+<p class="text-neutral-600 dark:text-gray-300 text-base font-normal leading-normal max-w-[320px] mb-8">
+                    To ensure security and compliance, please register this device to your driver profile.
+                </p>
+<!-- Conditional Warning Banner -->
+<div class="w-full mb-6 p-4 rounded-lg bg-red-50 dark:bg-red-900/20 border border-red-100 dark:border-red-800/30 flex flex-col gap-2 items-start text-left">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-red-700 dark:text-red-400 text-xl">warning</span>
+<h3 class="text-red-800 dark:text-red-300 text-sm font-bold">Device Already Registered</h3>
+</div>
+<p class="text-red-700 dark:text-red-400 text-sm leading-relaxed pl-7">
+                        Warning: Another device is currently active on this profile. Registering this one will deauthorize the previous device.
+                    </p>
+</div>
+<!-- Device Information Card -->
+<div class="w-full bg-neutral-50 dark:bg-[#1c362b] rounded-lg p-5 border border-neutral-100 dark:border-[#2a4a3b]">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary dark:text-green-400">perm_device_information</span>
+<span class="text-sm font-bold text-neutral-900 dark:text-white uppercase tracking-wider">Device Information</span>
+</div>
+<div class="space-y-4">
+<!-- Row 1: Model -->
+<div class="flex justify-between items-center border-b border-neutral-200 dark:border-[#2a4a3b] pb-3 last:border-0 last:pb-0">
+<span class="text-sm font-medium text-neutral-600 dark:text-gray-400">Model</span>
+<span class="text-sm font-semibold text-neutral-900 dark:text-white">iPhone 14 Pro</span>
+</div>
+<!-- Row 2: Device ID -->
+<div class="flex justify-between items-center border-b border-neutral-200 dark:border-[#2a4a3b] pb-3 last:border-0 last:pb-0">
+<span class="text-sm font-medium text-neutral-600 dark:text-gray-400">Device ID</span>
+<span class="text-xs font-mono font-medium bg-neutral-200 dark:bg-[#0f2319] px-2 py-1 rounded text-neutral-900 dark:text-gray-200 tracking-wider">
+                                A1B2-C3D4-E5F6
+                            </span>
+</div>
+<!-- Row 3: OS -->
+<div class="flex justify-between items-center border-b border-neutral-200 dark:border-[#2a4a3b] pb-3 last:border-0 last:pb-0">
+<span class="text-sm font-medium text-neutral-600 dark:text-gray-400">OS Version</span>
+<span class="text-sm font-semibold text-neutral-900 dark:text-white">iOS 17.2</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="p-4 border-t border-neutral-100 dark:border-[#2a4a3b] bg-surface-light dark:bg-surface-dark">
+<button class="w-full h-14 bg-primary hover:bg-primary-dark active:scale-[0.98] transition-all rounded-lg flex items-center justify-center gap-2 shadow-md">
+<span class="text-white text-base font-bold font-display">Register &amp; Continue</span>
+<span class="material-symbols-outlined text-white text-xl">arrow_forward</span>
+</button>
+<p class="text-center text-xs text-neutral-400 dark:text-gray-500 mt-3">
+                Action is secure and logged for enforcement purposes.
+            </p>
+</div>
+</div>
+</body></html>

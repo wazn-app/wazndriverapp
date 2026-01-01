@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - App Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "neutral-50": "#F9FAFB",
+                        "neutral-100": "#F3F4F6",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "neutral-500": "#6B7280",
+                        "neutral-900": "#111827",
+                        "danger": "#DC2626",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '12': '3rem',},
+                    boxShadow: {
+                        'header': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }.toggle-checkbox:checked {
+            right: 0;
+            border-color: #006233;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #006233;
+        }::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 h-screen w-full flex flex-col font-sans antialiased text-neutral-900 overflow-hidden">
+<header class="bg-white shadow-header px-4 h-14 flex items-center justify-between sticky top-0 z-10 shrink-0 safe-top pt-safe-top">
+<button class="flex items-center text-primary active:opacity-70 -ml-2 p-2 rounded-full hover:bg-neutral-50 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+<span class="ml-1 text-base font-medium hidden sm:inline">Back</span>
+</button>
+<h1 class="text-lg font-bold absolute left-1/2 -translate-x-1/2">Settings</h1>
+<div class="w-8"></div> 
+</header>
+<main class="flex-1 overflow-y-auto pb-8">
+<div class="max-w-md mx-auto w-full">
+<div class="mt-6 px-4 mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide px-2">Preferences</h2>
+</div>
+<div class="bg-white border-y border-neutral-200 sm:border-x sm:rounded-xl overflow-hidden mx-0 sm:mx-4">
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<div class="flex items-center gap-3">
+<span class="text-base font-medium text-neutral-900">Language</span>
+</div>
+<div class="flex items-center gap-1 text-neutral-500">
+<span class="text-sm">English</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<div class="flex items-center gap-3">
+<span class="text-base font-medium text-neutral-900">Theme</span>
+</div>
+<div class="flex items-center gap-1 text-neutral-500">
+<span class="text-sm">System Default</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<div class="flex items-center gap-3">
+<span class="text-base font-medium text-neutral-900">Navigation App</span>
+</div>
+<div class="flex items-center gap-1 text-neutral-500">
+<span class="text-sm">Google Maps</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</div>
+</button>
+</div>
+<div class="mt-8 px-4 mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide px-2">Notifications</h2>
+</div>
+<div class="bg-white border-y border-neutral-200 sm:border-x sm:rounded-xl overflow-hidden mx-0 sm:mx-4">
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Push Notifications</span>
+<div class="relative inline-block w-12 h-7 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-7 h-7 rounded-full bg-white border-4 appearance-none cursor-pointer transition-all duration-300 ease-in-out border-neutral-200 top-0 left-0 outline-none focus:ring-0 checked:translate-x-5 z-10" id="push-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-7 rounded-full bg-neutral-200 cursor-pointer transition-colors duration-300 ease-in-out peer-checked:bg-primary" for="push-toggle"></label>
+<div class="absolute inset-0 bg-primary rounded-full transition-colors duration-300 ease-in-out opacity-0 peer-checked:opacity-100 -z-0"></div>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Sound</span>
+<div class="relative inline-block w-12 h-7 align-middle select-none">
+<input checked="" class="peer sr-only" id="sound-toggle" name="toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-primary/20 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Vibration</span>
+<div class="relative inline-block w-12 h-7 align-middle select-none">
+<input class="peer sr-only" id="vibration-toggle" name="toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-primary/20 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 px-4 mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide px-2">Privacy &amp; Security</h2>
+</div>
+<div class="bg-white border-y border-neutral-200 sm:border-x sm:rounded-xl overflow-hidden mx-0 sm:mx-4">
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0 opacity-70 cursor-not-allowed">
+<div class="flex flex-col justify-center">
+<span class="text-base font-medium text-neutral-900">Location Services</span>
+<span class="text-[10px] uppercase font-bold text-neutral-500">Required</span>
+</div>
+<div class="relative inline-block w-12 h-7 align-middle select-none pointer-events-none grayscale">
+<input checked="" class="peer sr-only" disabled="" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-300 rounded-full after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all translate-x-0 after:translate-x-full bg-primary/60"></div>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0 opacity-70 cursor-not-allowed">
+<div class="flex flex-col justify-center">
+<span class="text-base font-medium text-neutral-900">Camera Access</span>
+<span class="text-[10px] uppercase font-bold text-neutral-500">Required</span>
+</div>
+<div class="relative inline-block w-12 h-7 align-middle select-none pointer-events-none grayscale">
+<input checked="" class="peer sr-only" disabled="" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-300 rounded-full after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all translate-x-0 after:translate-x-full bg-primary/60"></div>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Biometric Login</span>
+<div class="relative inline-block w-12 h-7 align-middle select-none">
+<input class="peer sr-only" id="bio-toggle" name="toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-primary/20 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 px-4 mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide px-2">Data &amp; Storage</h2>
+</div>
+<div class="bg-white border-y border-neutral-200 sm:border-x sm:rounded-xl overflow-hidden mx-0 sm:mx-4">
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<div class="flex flex-col justify-center">
+<span class="text-base font-medium text-neutral-900">Cache Size</span>
+<span class="text-xs text-neutral-500">124 MB used</span>
+</div>
+<button class="text-sm font-semibold text-primary px-3 py-1.5 rounded-lg hover:bg-neutral-50 active:bg-neutral-100 transition-colors">
+                        Clear Cache
+                    </button>
+</div>
+<div class="flex items-center justify-between px-4 h-12 border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Auto-Sync Photos</span>
+<div class="relative inline-block w-12 h-7 align-middle select-none">
+<input checked="" class="peer sr-only" id="sync-toggle" name="toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-neutral-200 rounded-full peer peer-focus:ring-4 peer-focus:ring-primary/20 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 px-4 mb-2">
+<h2 class="text-sm font-semibold text-neutral-500 uppercase tracking-wide px-2">About</h2>
+</div>
+<div class="bg-white border-y border-neutral-200 sm:border-x sm:rounded-xl overflow-hidden mx-0 sm:mx-4 mb-10">
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">App Version</span>
+<div class="flex items-center gap-1 text-neutral-500">
+<span class="text-sm">v2.4.1 (Build 402)</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Terms of Service</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between px-4 h-12 bg-white active:bg-neutral-50 group border-b border-neutral-100 last:border-0">
+<span class="text-base font-medium text-neutral-900">Privacy Policy</span>
+<span class="material-symbols-outlined text-neutral-400">chevron_right</span>
+</button>
+</div>
+<div class="flex justify-center mb-8">
+<p class="text-xs text-neutral-400">Wazn Driver © 2024</p>
+</div>
+</div>
+</main>
+
+</body></html>

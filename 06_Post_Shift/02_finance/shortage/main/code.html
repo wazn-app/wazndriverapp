@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cash Shortage Declaration</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "danger": "#DC2626",
+                        "danger-light": "#FEF2F2",
+                        "danger-border": "#FECACA",
+                        "neutral-50": "#F9FAFB",
+                        "neutral-100": "#F3F4F6",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-500": "#6B7280",
+                        "neutral-600": "#4B5563",
+                        "neutral-900": "#111827",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "mono": ["Roboto Mono", "monospace"],
+                    },
+                    spacing: {
+                        'safe-bottom': 'env(safe-area-inset-bottom)',
+                    },
+                    boxShadow: {
+                        'card': '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }input, select, textarea {
+            font-size: 16px !important;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 h-screen w-full flex flex-col font-display antialiased text-neutral-900 overflow-hidden">
+<header class="bg-white border-b border-neutral-200 px-4 py-3 flex items-center justify-between shadow-sm shrink-0 z-10 pt-safe-top">
+<button class="p-2 rounded-full hover:bg-neutral-100 text-neutral-600">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="font-bold text-[18px]">Report Issue</div>
+<div class="w-10"></div> 
+</header>
+<main class="flex-grow overflow-y-auto no-scrollbar pb-32">
+<div class="px-4 py-6 max-w-md mx-auto space-y-6">
+<div class="text-center space-y-2">
+<div class="mx-auto bg-danger-light w-16 h-16 rounded-full flex items-center justify-center mb-3 border border-danger-border">
+<span class="material-symbols-outlined text-danger text-[32px]">warning</span>
+</div>
+<h1 class="text-[20px] font-bold text-neutral-900">Report Cash Shortage</h1>
+</div>
+<div class="bg-danger-light border border-danger-border rounded-lg p-4 flex items-start space-x-3">
+<span class="material-symbols-outlined text-danger text-[20px] mt-0.5">info</span>
+<div class="text-sm text-neutral-700 space-y-1">
+<p class="font-semibold text-danger">Strict Enforcement Notice</p>
+<ul class="list-disc pl-4 space-y-1 text-xs leading-relaxed text-neutral-600">
+<li>Shortage will be deducted from your earnings immediately.</li>
+<li>This incident counts as a strike on your record.</li>
+<li>Repeated shortages will trigger an internal investigation.</li>
+</ul>
+</div>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-neutral-700">
+                    Issue Type <span class="text-danger">*</span>
+</label>
+<div class="space-y-2">
+<label class="flex items-center p-3 border border-neutral-200 rounded-lg bg-white active:bg-neutral-50 touch-manipulation cursor-pointer">
+<input checked="" class="w-5 h-5 text-primary border-neutral-300 focus:ring-primary" name="issue_type" type="radio"/>
+<span class="ml-3 text-sm font-medium text-neutral-900">Cash lost / stolen</span>
+</label>
+<label class="flex items-center p-3 border border-neutral-200 rounded-lg bg-white active:bg-neutral-50 touch-manipulation cursor-pointer">
+<input class="w-5 h-5 text-primary border-neutral-300 focus:ring-primary" name="issue_type" type="radio"/>
+<span class="ml-3 text-sm font-medium text-neutral-900">Counting error at delivery</span>
+</label>
+<label class="flex items-center p-3 border border-neutral-200 rounded-lg bg-white active:bg-neutral-50 touch-manipulation cursor-pointer">
+<input class="w-5 h-5 text-primary border-neutral-300 focus:ring-primary" name="issue_type" type="radio"/>
+<span class="ml-3 text-sm font-medium text-neutral-900">Customer underpayment</span>
+</label>
+</div>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-neutral-700">
+                    Amount Missing (MAD) <span class="text-danger">*</span>
+</label>
+<div class="relative">
+<input class="block w-full py-4 pl-4 pr-12 text-2xl font-mono font-bold text-danger bg-white border border-neutral-300 rounded-lg focus:ring-danger focus:border-danger placeholder-neutral-300" placeholder="0.00" type="number"/>
+<div class="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none">
+<span class="text-neutral-500 font-medium">DH</span>
+</div>
+</div>
+<p class="text-xs text-neutral-500">Enter the exact amount missing from your cash box.</p>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-neutral-700">
+                    When did this occur? <span class="text-neutral-500 font-normal">(Optional)</span>
+</label>
+<select class="block w-full border-neutral-300 rounded-lg shadow-sm focus:border-primary focus:ring-primary py-3">
+<option>Today - Morning Shift</option>
+<option>Today - Afternoon Shift</option>
+<option>Yesterday</option>
+<option>Previous Week</option>
+</select>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-neutral-700">
+                    Description <span class="text-danger">*</span>
+</label>
+<textarea class="block w-full border-neutral-300 rounded-lg shadow-sm focus:border-primary focus:ring-primary text-sm p-3 min-h-[120px]" placeholder="Please describe exactly how the cash was lost. Minimum 50 characters required." rows="4"></textarea>
+<div class="flex justify-end">
+<span class="text-xs text-neutral-400">0/50</span>
+</div>
+</div>
+<div>
+<button class="w-full flex items-center justify-center px-4 py-3 border border-dashed border-neutral-400 rounded-lg text-sm font-medium text-neutral-600 bg-neutral-50 hover:bg-neutral-100 transition-colors" type="button">
+<span class="material-symbols-outlined mr-2 text-[20px]">add_a_photo</span>
+                    Add Proof Photo (Optional)
+                </button>
+</div>
+<div class="pt-2">
+<label class="flex items-start space-x-3">
+<input class="w-5 h-5 rounded border-neutral-300 text-danger focus:ring-danger mt-0.5" type="checkbox"/>
+<span class="text-sm text-neutral-700 leading-snug">
+                        I understand that this shortage will be deducted from my next payout and false reporting is grounds for immediate termination. <span class="text-danger">*</span>
+</span>
+</label>
+</div>
+</div>
+</main>
+<footer class="bg-white border-t border-neutral-200 px-4 py-4 fixed bottom-0 left-0 right-0 pb-safe-bottom z-20">
+<div class="max-w-md mx-auto grid grid-cols-2 gap-3">
+<button class="w-full px-4 py-3.5 border border-neutral-300 rounded-lg text-sm font-semibold text-neutral-700 bg-white hover:bg-neutral-50 transition-colors">
+                Cancel
+            </button>
+<button class="w-full px-4 py-3.5 border border-transparent rounded-lg text-sm font-semibold text-white bg-danger hover:bg-red-700 shadow-sm transition-colors flex items-center justify-center" onclick="document.getElementById('confirmationModal').classList.remove('hidden')">
+                Submit Report
+            </button>
+</div>
+</footer>
+<div aria-labelledby="modal-title" aria-modal="true" class="hidden fixed inset-0 z-50 overflow-y-auto" id="confirmationModal" role="dialog">
+<div class="flex items-end justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+<div aria-hidden="true" class="fixed inset-0 bg-neutral-900 bg-opacity-75 transition-opacity" onclick="document.getElementById('confirmationModal').classList.add('hidden')"></div>
+<span aria-hidden="true" class="hidden sm:inline-block sm:align-middle sm:h-screen">​</span>
+<div class="relative inline-block align-bottom bg-white rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-sm w-full">
+<div class="bg-white px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+<div class="sm:flex sm:items-start">
+<div class="mx-auto flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-full bg-danger-light sm:mx-0 sm:h-10 sm:w-10">
+<span class="material-symbols-outlined text-danger">priority_high</span>
+</div>
+<div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left">
+<h3 class="text-lg leading-6 font-medium text-neutral-900" id="modal-title">Confirm Report</h3>
+<div class="mt-2">
+<p class="text-sm text-neutral-500">
+                                    Are you sure you want to submit this cash shortage report? This action cannot be undone and will affect your driver score immediately.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-neutral-50 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse gap-2">
+<button class="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-4 py-2 bg-danger text-base font-medium text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-danger sm:ml-3 sm:w-auto sm:text-sm" type="button">
+                        Confirm Submission
+                    </button>
+<button class="mt-3 w-full inline-flex justify-center rounded-lg border border-neutral-300 shadow-sm px-4 py-2 bg-white text-base font-medium text-neutral-700 hover:bg-neutral-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary sm:mt-0 sm:ml-3 sm:w-auto sm:text-sm" onclick="document.getElementById('confirmationModal').classList.add('hidden')" type="button">
+                        Go Back
+                    </button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

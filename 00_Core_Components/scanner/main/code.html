@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver QR Scanner</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "neutral-900": "#171717",
+                        "neutral-50": "#fafafa",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+            background-color: #000;
+        }@keyframes scan-pulse {
+            0% { opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { opacity: 0.7; }
+        }
+        .animate-scan-pulse {
+            animation: scan-pulse 2s infinite ease-in-out;
+        }.camera-overlay {
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .clear-spot {
+            background: transparent;
+            box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.6);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-screen w-full flex flex-col relative overflow-hidden font-display antialiased text-white">
+<div class="absolute inset-0 z-0 bg-neutral-900">
+<div class="w-full h-full bg-cover bg-center opacity-40" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCGjOiclWUskEjC1MzcXvVSY3gdIVaJqaN20f_4vmGWe7cMC_vyuin0Cf52WrpKBg_xg4UeAP2PM7cwD3dLr5vi2ploWzokWbZlhTrkmnnFG6xFH2L1jeQbF_H7cC14t7CmDaBK1nxz2lrPiJqzLrlbgHJbrijOQzY4SGnjMdhrvwSNquzArwPVyuqQZTrXNOFpS6k5XdD-N4y2dZ8Qt7Mkl9VJPzH_6KtOuuecTuZxTS_H0v4Rci1xWESh4nXlWjG_gcNC_-Z7pVs'); filter: grayscale(50%);"></div>
+</div>
+<div class="absolute inset-0 z-10 flex items-center justify-center">
+<div class="w-[250px] h-[250px] clear-spot rounded-lg relative">
+<div class="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-primary rounded-tl-lg animate-scan-pulse"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-primary rounded-tr-lg animate-scan-pulse"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-primary rounded-bl-lg animate-scan-pulse"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-primary rounded-br-lg animate-scan-pulse"></div>
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-primary/80 w-full animate-[scan_2s_ease-in-out_infinite]" style="box-shadow: 0 0 8px #006132;"></div>
+<style>
+                @keyframes scan {
+                    0%, 100% { top: 0; opacity: 0; }
+                    10% { opacity: 1; }
+                    90% { opacity: 1; }
+                    100% { top: 100%; opacity: 0; }
+                }
+            </style>
+</div>
+</div>
+<div class="absolute inset-0 z-20 flex flex-col h-full pointer-events-none">
+<header class="h-[56px] w-full flex items-center justify-between px-4 pt-safe pointer-events-auto bg-gradient-to-b from-black/50 to-transparent">
+<button aria-label="Go Back" class="w-10 h-10 flex items-center justify-center rounded-full active:bg-white/10 text-white">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="text-[17px] font-semibold text-white tracking-wide">Scan Package</div>
+<button aria-label="Toggle Flash" class="w-10 h-10 flex items-center justify-center rounded-full active:bg-white/10 text-white">
+<span class="material-symbols-outlined text-[24px]">flash_on</span>
+</button>
+</header>
+<main class="flex-grow flex flex-col items-center justify-end pb-[140px] px-6">
+<p class="text-center text-sm font-medium text-white drop-shadow-md">
+                Point camera at package QR code
+            </p>
+</main>
+<div class="absolute bottom-0 left-0 w-full bg-neutral-900 px-6 py-6 pb-8 rounded-t-2xl pointer-events-auto shadow-[0_-4px_20px_rgba(0,0,0,0.3)]">
+<div class="flex flex-col items-center gap-4">
+<button class="text-sm font-semibold text-primary hover:text-primary-dark underline underline-offset-4 transition-colors">
+                    Can't scan? Enter manually
+                </button>
+</div>
+</div>
+<div class="hidden absolute inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-end sm:items-center justify-center pointer-events-auto">
+<div class="bg-white w-full max-w-sm rounded-t-2xl sm:rounded-2xl p-6 shadow-2xl animate-[slideUp_0.3s_ease-out]">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-xl font-bold text-neutral-900">Manual Entry</h2>
+<button class="text-neutral-500 hover:text-neutral-900">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block text-sm font-medium text-neutral-700" for="order-id">Order ID</label>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 text-neutral-500 text-base">
+                                ORD-
+                            </span>
+<input class="block w-full rounded-lg border-neutral-300 pl-[3.25rem] focus:border-primary focus:ring-primary sm:text-sm h-12" id="order-id" placeholder="123456" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-medium text-neutral-700">Package Photo</label>
+<button class="w-full h-32 border-2 border-dashed border-neutral-300 rounded-lg flex flex-col items-center justify-center text-neutral-500 hover:border-primary hover:text-primary hover:bg-green-50 transition-colors" type="button">
+<span class="material-symbols-outlined mb-1 text-3xl">add_a_photo</span>
+<span class="text-xs font-medium">Take a photo</span>
+</button>
+</div>
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-bold py-3.5 px-4 rounded-lg shadow-md transition-colors flex items-center justify-center gap-2" type="submit">
+                        Submit Details
+                    </button>
+</form>
+</div>
+</div>
+<div class="hidden absolute top-20 left-4 right-4 z-50 animate-[fadeIn_0.3s_ease-out]">
+<div class="bg-red-50 border border-red-200 rounded-lg p-4 flex items-start shadow-lg">
+<span class="material-symbols-outlined text-red-600 mr-3">error</span>
+<div>
+<h3 class="text-sm font-bold text-red-800">Package Not Found</h3>
+<p class="text-xs text-red-600 mt-1">Make sure the QR code is clear and well-lit.</p>
+</div>
+</div>
+</div>
+</div>
+<style>
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }.pt-safe {
+            padding-top: max(16px, env(safe-area-inset-top));
+        }
+    </style>
+
+</body></html>

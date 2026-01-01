@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Camera Error</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0 blur-[2px] pointer-events-none select-none opacity-80">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-neutral-600 uppercase tracking-wider">Cash on Hand</span>
+<div class="flex items-end gap-1">
+<span class="text-2xl font-bold text-neutral-900">1,240.00</span>
+<span class="text-sm font-semibold text-neutral-600 mb-1">MAD</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-primary-light px-3 py-1.5 rounded-full border border-primary/20">
+<span class="material-symbols-outlined text-primary text-lg">verified_user</span>
+<span class="text-sm font-bold text-primary">Low Risk</span>
+</div>
+</header>
+<main class="flex-grow overflow-y-auto pb-24 no-scrollbar px-4 pt-4 blur-[2px] pointer-events-none select-none opacity-80">
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-6 border border-neutral-200">
+<div class="flex justify-between items-center mb-4">
+<h2 class="font-bold text-lg">Today's Route</h2>
+<span class="text-sm text-neutral-600 bg-neutral-100 px-2 py-0.5 rounded">Est. finish 4:30 PM</span>
+</div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium text-neutral-600">Deliveries</span>
+<span class="text-sm font-bold">12 / 45</span>
+</div>
+<div class="w-full bg-neutral-200 rounded-full h-2 mb-4">
+<div class="bg-primary h-2 rounded-full" style="width: 26%"></div>
+</div>
+</div>
+<h3 class="text-sm font-semibold text-neutral-600 mb-3 uppercase tracking-wide">Active Delivery</h3>
+<div class="bg-surface-white rounded-xl shadow-float border-2 border-primary mb-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 rounded-bl-lg z-10">
+                IN PROGRESS
+            </div>
+<div class="p-4">
+<div class="flex items-start gap-3 mb-4">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary font-bold text-lg">
+                        13
+                    </div>
+<div>
+<h4 class="text-lg font-bold text-neutral-900 leading-tight">Mohamed Amine</h4>
+<p class="text-sm text-neutral-600 mt-1 line-clamp-2">Apt 4, Imm 12, Rue des FAR, Quartier Gauthier, Casablanca</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="bg-neutral-50 p-2.5 rounded-lg border border-neutral-100">
+<span class="block text-xs text-neutral-500 mb-0.5">Collect</span>
+<span class="block font-bold text-primary text-lg">340.00 MAD</span>
+</div>
+<div class="bg-neutral-50 p-2.5 rounded-lg border border-neutral-100">
+<span class="block text-xs text-neutral-500 mb-0.5">Distance</span>
+<div class="flex items-center gap-1">
+<span class="font-bold text-neutral-900 text-lg">1.2 km</span>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-neutral-100 text-neutral-900 font-semibold py-3 px-4 rounded-lg flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                        Call
+                    </button>
+<button class="flex-1 bg-primary text-white font-semibold py-3 px-4 rounded-lg flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">navigation</span>
+                        Navigate
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<div class="absolute bottom-[5.5rem] right-4 z-30 blur-[2px] opacity-80">
+<button class="flex items-center gap-2 bg-primary text-white font-bold py-3 px-6 rounded-full shadow-float">
+<span class="material-symbols-outlined">package_2</span>
+<span>Deliver</span>
+</button>
+</div>
+<nav class="bg-surface-white border-t border-neutral-200 px-6 py-3 pb-8 fixed bottom-0 w-full z-40 flex justify-between items-center text-xs font-medium text-neutral-500 blur-[2px] opacity-80">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-2xl font-variation-settings-fill">alt_route</span>
+<span>Route</span>
+</button>
+<button class="flex flex-col items-center gap-1 hover:text-neutral-900">
+<span class="material-symbols-outlined text-2xl">payments</span>
+<span>Cash</span>
+</button>
+<button class="flex flex-col items-center gap-1 hover:text-neutral-900">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span>Profile</span>
+</button>
+</nav>
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-neutral-900/80 backdrop-blur-sm animate-in fade-in duration-200">
+<div class="bg-surface-white w-full max-w-[340px] md:max-w-[380px] rounded-2xl shadow-2xl p-6 flex flex-col items-center text-center relative overflow-y-auto max-h-[90vh]">
+<div class="mb-5 mt-2">
+<span class="material-symbols-outlined text-secondary drop-shadow-sm" style="font-size: 100px; font-variation-settings: 'FILL' 0, 'wght' 300;">no_photography</span>
+</div>
+<h2 class="text-2xl font-bold text-neutral-900 mb-2 font-display leading-tight">Camera Error</h2>
+<p class="text-neutral-600 text-sm mb-6 leading-relaxed px-2">
+                We are unable to access your camera. Proof of delivery requires a photo to complete this order.
+            </p>
+<div class="w-full bg-neutral-50 border border-neutral-100 rounded-xl p-4 mb-6 text-left">
+<h3 class="text-sm font-bold text-neutral-900 mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-neutral-500 text-lg">build_circle</span>
+                    Troubleshoot
+                </h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-3 text-xs text-neutral-600 leading-snug">
+<span class="material-symbols-outlined text-neutral-400 text-base flex-shrink-0">settings_applications</span>
+<span>Check if Camera permission is enabled in your settings.</span>
+</li>
+<li class="flex items-start gap-3 text-xs text-neutral-600 leading-snug">
+<span class="material-symbols-outlined text-neutral-400 text-base flex-shrink-0">restart_alt</span>
+<span>Restart the app and try again.</span>
+</li>
+</ul>
+</div>
+<div class="w-full flex flex-col gap-3">
+<button class="w-full h-[56px] bg-primary hover:bg-primary-dark active:bg-primary-dark text-white text-base font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">perm_camera_mic</span>
+                    Grant Camera Permission
+                </button>
+<button class="w-full h-[48px] bg-white hover:bg-neutral-50 active:bg-neutral-100 border border-neutral-200 text-neutral-700 text-sm font-bold rounded-xl flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">photo_library</span>
+                    Use Gallery
+                </button>
+<div class="pt-2 flex flex-col items-center w-full">
+<button class="w-full h-[48px] text-secondary hover:bg-red-50 active:bg-red-100 text-sm font-bold rounded-xl flex items-center justify-center gap-2 transition-colors">
+                        Skip Photo (Supervisor Alert)
+                    </button>
+<p class="text-[10px] text-secondary/80 font-medium px-1 leading-tight mt-1 text-center">
+<span class="material-symbols-outlined text-[12px] align-middle mr-0.5">warning</span>
+                        Repeatedly skipping may impact your rating.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

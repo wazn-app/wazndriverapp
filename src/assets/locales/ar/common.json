@@ -1,0 +1,228 @@
+{
+  "welcome": "أهلاً بك",
+  "login": "تسجيل الدخول",
+  "common": {
+    "error": "خطأ",
+    "loading": "جاري التحميل...",
+    "cancel": "إلغاء",
+    "retry": "إعادة المحاولة",
+    "or": "أو"
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "email": "البريد الإلكتروني",
+      "email_label": "البريد الإلكتروني أو الهاتف",
+      "email_placeholder": "أدخل معرفك",
+      "password": "كلمة المرور",
+      "password_label": "كلمة المرور",
+      "password_placeholder": "أدخل كلمة المرور",
+      "submit": "تسجيل الدخول",
+      "biometric": "استخدام Face ID / Touch ID",
+      "biometric_face_id": "استخدام Face ID",
+      "biometric_touch_id": "استخدام Touch ID",
+      "biometric_biometrics": "استخدام المصادقة البيومترية",
+      "forgot_password": "هل نسيت كلمة المرور؟",
+      "validation_error": "يرجى ملء جميع الحقول",
+      "failed": "فشلت المصادقة"
+    },
+    "biometric": {
+      "failed": "فشلت المصادقة البيومترية",
+      "not_available": "المصادقة البيومترية غير متاحة على هذا الجهاز",
+      "not_enrolled": "لم تقم بإعداد Face ID أو Touch ID على هذا الجهاز",
+      "try_password": "يرجى محاولة تسجيل الدخول بكلمة المرور",
+      "prompt_message": "صادق للدخول"
+    },
+    "errors": {
+      "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+      "network_error": "خطأ في الشبكة. تحقق من اتصالك.",
+      "unknown_error": "حدث خطأ غير معروف. يرجى المحاولة مرة أخرى.",
+      "biometric_failed": "فشلت المصادقة البيومترية",
+      "biometric_not_available": "المصادقة البيومترية غير متاحة",
+      "biometric_not_enrolled": "لم يتم إعداد Face ID أو Touch ID"
+    }
+  },
+  "forgot_password": {
+    "title": "هل نسيت كلمة المرور",
+    "coming_soon": "ستتوفر هذه الميزة قريباً."
+  },
+  "device_registration": {
+    "title": "تسجيل الجهاز",
+    "description": "لأمانك، يجب أن نسجل هذا الجهاز في حسابك",
+    "registering": "جاري تسجيل جهازك...",
+    "success_title": "تم تسجيل الجهاز بنجاح",
+    "success_message": "تم تسجيل جهازك وهو جاهز للاستخدام",
+    "error_title": "فشل التسجيل",
+    "error_message": "تعذر تسجيل جهازك. يرجى المحاولة مرة أخرى.",
+    "retry": "إعادة المحاولة",
+    "device_id_label": "معرف الجهاز",
+    "device_id_generated": "تم إنشاء معرف الجهاز",
+    "security_notice": "تضمن هذه الإجراء الأمني أن جهازك المصرح به فقط يمكنه الوصول إلى حساب السائق",
+    "continue": "متابعة",
+    "errors": {
+      "generation_failed": "تعذر إنشاء معرف الجهاز",
+      "storage_failed": "تعذر تخزين معرف الجهاز",
+      "network_error": "خطأ في الشبكة أثناء تسجيل الجهاز",
+      "unknown_error": "حدث خطأ غير معروف"
+    }
+  },
+  "biometric_setup": {
+    "title": "المصادقة البيومترية",
+    "description": "فعّل Face ID أو Touch ID للدخول بسرعة",
+    "benefits_title": "مزايا المصادقة البيومترية",
+    "benefit_1": "دخول سريع باستخدام Face ID أو Touch ID",
+    "benefit_2": "آمن - بياناتك لا تغادر جهازك أبداً",
+    "benefit_3": "لا حاجة لكلمة المرور في كل مرة",
+    "enable_toggle": "تفعيل المصادقة البيومترية",
+    "disable_toggle": "تعطيل المصادقة البيومترية",
+    "enable_prompt": "تفعيل Face ID للدخول السريع",
+    "success_message": "تم تفعيل Face ID بنجاح",
+    "not_available": "المصادقة البيومترية غير متاحة على هذا الجهاز",
+    "not_enrolled": "يرجى إعداد Face ID أو Touch ID في إعدادات جهازك",
+    "authentication_failed": "فشلت المصادقة البيومترية. يرجى المحاولة مرة أخرى.",
+    "disabled_success": "تم تعطيل المصادقة البيومترية",
+    "skip_button": "تخطى",
+    "skip_confirmation": "هل تريد حقاً تخطي المصادقة البيومترية؟",
+    "open_settings": "فتح الإعدادات",
+    "face_id": "Face ID",
+    "touch_id": "Touch ID",
+    "biometrics": "المصادقة البيومترية"
+  },
+  "offline": {
+    "banner": {
+      "offline": "أنت غير متصل. تحقق من اتصال الإنترنت الخاص بك.",
+      "syncing": "جاري المزامنة...",
+      "syncing_with_count": "جاري مزامنة {{count}} عنصر...",
+      "pending": "{{count}} عنصر(s) في انتظار المزامنة."
+    },
+    "status": {
+      "online": "متصل",
+      "offline": "غير متصل",
+      "syncing": "جاري المزامنة"
+    },
+    "sync": {
+      "syncing": "جاري المزامنة...",
+      "sync_complete": "تمت المزامنة ✓",
+      "sync_failed": "فشلت المزامنة - سيتم إعادة المحاولة لاحقاً",
+      "items_pending": "{{count}} عنصر انتظار المزامنة",
+      "retry_in": "إعادة المحاولة خلال {{seconds}} ثانية",
+      "permanent_error": "تعذر المزامنة: {{error}}"
+    }
+  },
+  "route": {
+    "title": "رحلة اليوم",
+    "date": "التاريخ",
+    "progress": "التقدم",
+    "deliveries": "التسليمات",
+    "loading": "جاري تحميل الرحلة...",
+    "retry": "إعادة المحاولة",
+    "no_route_title": "لم يتم تعيين رحلة",
+    "no_route_message": "ليس لديك أي رحلة معينة لليوم.",
+    "offline_mode": "عرض البيانات المخزنة مؤقتاً - وضع عدم الاتصال",
+    "stale_data": "عرض البيانات المخزنة مؤقتاً - فشلت المزامنة",
+    "delivery_status": {
+      "pending": "انتظار",
+      "in_progress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "failed": "فشل"
+    },
+    "errors": {
+      "no_route": "لم يتم تعيين رحلة لهذا التاريخ.",
+      "load_failed": "فشل تحميل الرحلة",
+      "refresh_failed": "فشل تحديث الرحلة"
+    },
+    "viewAllDeliveries": "عرض جميع التسليمات",
+    "tapToViewList": "اضغط لعرض قائمة التسليمات الكاملة",
+    "viewAll": "عرض {{count}} تسليمات"
+  },
+  "deliveryList": {
+    "title": "التسليمات",
+    "deliveriesCompleted": "{{completed}} من {{total}} تسليمات مكتملة",
+    "remaining": "{{count}} متبقية",
+    "progress": "التقدم",
+    "filter": {
+      "all": "الكل",
+      "pending": "في الانتظار",
+      "completed": "مكتملة"
+    },
+    "status": {
+      "pending": "انتظار",
+      "inProgress": "قيد التنفيذ",
+      "completed": "تم التسليم",
+      "failed": "فشل"
+    },
+    "empty": {
+      "title": "لا توجد تسليمات",
+      "message": "لم يتم العثور على تسليمات لهذه الجولة"
+    },
+    "nextDelivery": "التالي",
+    "deliveryNumber": "تسليم {{current}} من {{total}}",
+    "packages": "{{count}} طرود",
+    "packages_one": "{{count}} طرود",
+    "packages_other": "{{count}} طرود",
+    "packages_two": "{{count}} طرود",
+    "packages_few": "{{count}} طرود",
+    "packages_many": "{{count}} طرود",
+    "specialInstructions": "تعليمات خاصة",
+    "tapForDetails": "اضغط لتفاصيل التسليم"
+  },
+  "deliveryDetail": {
+    "title": "تفاصيل التسليم",
+    "customer": "العميل",
+    "address": "العنوان",
+    "packages": "الطرود",
+    "specialInstructions": "تعليمات خاصة",
+    "status": "الحالة",
+    "statusHistory": "سجل الحالة",
+    "navigate": "التنقل",
+    "call": "اتصال",
+    "markInProgress": "تعيين قيد التنفيذ",
+    "markComplete": "تعيين كمكتمل",
+    "reportException": "الإبلاغ عن مشكلة",
+    "addNote": "إضافة ملاحظة",
+    "completedAt": "تم التسليم في",
+    "viewOnMap": "عرض على الخريطة",
+    "copyAddress": "نسخ العنوان",
+    "addressCopied": "تم نسخ العنوان",
+    "notePlaceholder": "أضف ملاحظاتك هنا...",
+    "confirmStatusChange": "تأكيد التغيير",
+    "confirmInProgress": "تعيين هذه التسليم كقيد التنفيذ؟",
+    "confirmComplete": "تعيين هذه التسليم كمكتمل؟",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "noCoordinates": "إحداثيات GPS غير متاحة",
+    "statusUpdated": "تم تحديث الحالة",
+    "errorUpdatingStatus": "خطأ في تحديث الحالة",
+    "exceptions": {
+      "notHome": "العميل غير متواجد",
+      "wrongAddress": "عنوان خاطئ",
+      "damaged": "الطرود تالفة",
+      "refused": "مرفوض",
+      "other": "أخرى"
+    },
+    "status": {
+      "pending": "انتظار",
+      "inProgress": "قيد التنفيذ",
+      "completed": "تم التسليم",
+      "failed": "فشل"
+    },
+    "empty": {
+      "title": "التسليم غير موجود",
+      "message": "التسليم المطلوب غير موجود",
+      "back": "العودة للقائمة"
+    }
+  },
+  "navigation": {
+    "navigate": "التنقل",
+    "openingMaps": "جاري فتح تطبيق التنقل...",
+    "noCoordinates": "إحداثيات GPS غير متوفرة",
+    "navigationFailed": "فشل فتح التنقل",
+    "preferredApp": "تطبيق التنقل المفضل",
+    "apps": {
+      "auto": "تلقائي",
+      "google": "خرائط جوجل",
+      "apple": "خرائط أبل",
+      "waze": "وايز"
+    }
+  }
+}

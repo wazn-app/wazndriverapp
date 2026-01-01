@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Package Search</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(667px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex items-center gap-4 border-b border-neutral-200 sticky top-0">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-neutral-100 transition-colors -ml-2 text-neutral-900">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-neutral-900">Find Package</h1>
+</header>
+<main class="flex-grow overflow-y-auto pb-8 no-scrollbar px-4 pt-4">
+<div class="relative mb-4">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400">search</span>
+<input class="w-full bg-white border border-neutral-200 rounded-xl pl-11 pr-4 py-3.5 text-base shadow-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow placeholder-neutral-400" placeholder="Search name, ID, phone..." type="text"/>
+</div>
+<div class="flex gap-3 mb-8">
+<button class="flex-1 bg-primary text-white rounded-xl py-3 px-2 flex flex-col items-center gap-1.5 shadow-md active:bg-primary-dark transition-colors">
+<span class="material-symbols-outlined text-2xl">qr_code_scanner</span>
+<span class="text-xs font-bold tracking-wide">Scan</span>
+</button>
+<button class="flex-1 bg-surface-white border border-neutral-200 text-neutral-700 rounded-xl py-3 px-2 flex flex-col items-center gap-1.5 shadow-sm active:bg-neutral-50 transition-colors">
+<span class="material-symbols-outlined text-2xl text-neutral-600">mic</span>
+<span class="text-xs font-semibold">Voice</span>
+</button>
+<button class="flex-1 bg-surface-white border border-neutral-200 text-neutral-700 rounded-xl py-3 px-2 flex flex-col items-center gap-1.5 shadow-sm active:bg-neutral-50 transition-colors">
+<span class="material-symbols-outlined text-2xl text-neutral-600">tune</span>
+<span class="text-xs font-semibold">Filter</span>
+</button>
+</div>
+<div class="mb-8">
+<div class="flex justify-between items-center mb-3 px-1">
+<h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wider">Recent Searches</h2>
+<button class="text-xs font-bold text-secondary hover:text-red-700 transition-colors px-2 py-1 rounded">
+                    Clear All History
+                </button>
+</div>
+<div class="bg-surface-white rounded-xl shadow-card border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<button class="w-full text-left px-4 py-3.5 flex items-center justify-between group hover:bg-neutral-50 transition-colors">
+<div class="flex items-center gap-3.5 overflow-hidden">
+<span class="material-symbols-outlined text-neutral-400 text-[22px]">history</span>
+<div class="flex flex-col truncate">
+<span class="text-sm font-semibold text-neutral-900 truncate">Mohamed Amine</span>
+<span class="text-xs text-neutral-500">Customer Name</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-neutral-300 text-xl group-hover:text-secondary p-1 rounded-full hover:bg-red-50 transition-colors">close</span>
+</button>
+<button class="w-full text-left px-4 py-3.5 flex items-center justify-between group hover:bg-neutral-50 transition-colors">
+<div class="flex items-center gap-3.5 overflow-hidden">
+<span class="material-symbols-outlined text-neutral-400 text-[22px]">history</span>
+<div class="flex flex-col truncate">
+<span class="text-sm font-semibold text-neutral-900 truncate">#ORD-99281</span>
+<span class="text-xs text-neutral-500">Order ID</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-neutral-300 text-xl group-hover:text-secondary p-1 rounded-full hover:bg-red-50 transition-colors">close</span>
+</button>
+<button class="w-full text-left px-4 py-3.5 flex items-center justify-between group hover:bg-neutral-50 transition-colors">
+<div class="flex items-center gap-3.5 overflow-hidden">
+<span class="material-symbols-outlined text-neutral-400 text-[22px]">history</span>
+<div class="flex flex-col truncate">
+<span class="text-sm font-semibold text-neutral-900 truncate">+212 661 123 456</span>
+<span class="text-xs text-neutral-500">Phone Number</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-neutral-300 text-xl group-hover:text-secondary p-1 rounded-full hover:bg-red-50 transition-colors">close</span>
+</button>
+<button class="w-full text-left px-4 py-3.5 flex items-center justify-between group hover:bg-neutral-50 transition-colors">
+<div class="flex items-center gap-3.5 overflow-hidden">
+<span class="material-symbols-outlined text-neutral-400 text-[22px]">history</span>
+<div class="flex flex-col truncate">
+<span class="text-sm font-semibold text-neutral-900 truncate">Hay Riad, Rabat</span>
+<span class="text-xs text-neutral-500">Destination</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-neutral-300 text-xl group-hover:text-secondary p-1 rounded-full hover:bg-red-50 transition-colors">close</span>
+</button>
+</div>
+</div>
+<div>
+<h2 class="text-sm font-bold text-neutral-900 uppercase tracking-wider mb-3 px-1">Quick Filters</h2>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-surface-white border border-neutral-200 rounded-xl p-3.5 text-left shadow-sm hover:border-primary hover:bg-primary-light transition-all group">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform origin-left">payments</span>
+<span class="block text-sm font-bold text-neutral-900">COD Only</span>
+<span class="block text-[10px] text-neutral-500 mt-0.5">Collect on delivery</span>
+</button>
+<button class="bg-surface-white border border-neutral-200 rounded-xl p-3.5 text-left shadow-sm hover:border-warning hover:bg-orange-50 transition-all group">
+<span class="material-symbols-outlined text-warning mb-2 group-hover:scale-110 transition-transform origin-left">diamond</span>
+<span class="block text-sm font-bold text-neutral-900">High Value</span>
+<span class="block text-[10px] text-neutral-500 mt-0.5">Sensitive items</span>
+</button>
+<button class="bg-surface-white border border-neutral-200 rounded-xl p-3.5 text-left shadow-sm hover:border-blue-500 hover:bg-blue-50 transition-all group">
+<span class="material-symbols-outlined text-blue-600 mb-2 group-hover:scale-110 transition-transform origin-left">bolt</span>
+<span class="block text-sm font-bold text-neutral-900">Same Day</span>
+<span class="block text-[10px] text-neutral-500 mt-0.5">Priority express</span>
+</button>
+<button class="bg-surface-white border border-neutral-200 rounded-xl p-3.5 text-left shadow-sm hover:border-neutral-600 hover:bg-neutral-100 transition-all group">
+<span class="material-symbols-outlined text-neutral-600 mb-2 group-hover:scale-110 transition-transform origin-left">phonelink_lock</span>
+<span class="block text-sm font-bold text-neutral-900">OTP Required</span>
+<span class="block text-[10px] text-neutral-500 mt-0.5">Secure delivery</span>
+</button>
+</div>
+</div>
+</main>
+
+</body></html>

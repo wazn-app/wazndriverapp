@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Missing Package Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132", // Morocco Green
+                        "primary-hover": "#004d28",
+                        "danger": "#D72638", // Red
+                        "danger-hover": "#b01f2e",
+                        "neutral-0": "#ffffff",
+                        "neutral-50": "#f9fafb",
+                        "neutral-100": "#f3f4f6",
+                        "neutral-200": "#e5e7eb",
+                        "neutral-300": "#d1d5db",
+                        "neutral-500": "#6b7280",
+                        "neutral-600": "#4b5563",
+                        "neutral-900": "#111827",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem"
+                    },
+                    boxShadow: {
+                        "sheet": "0 -4px 6px -1px rgba(0, 0, 0, 0.1), 0 -2px 4px -1px rgba(0, 0, 0, 0.06)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-500/50 h-screen w-full flex flex-col justify-end relative overflow-hidden font-body antialiased">
+<div class="absolute inset-0 bg-neutral-900/40 backdrop-blur-sm z-0"></div>
+<div class="relative z-10 w-full bg-neutral-0 rounded-t-3xl shadow-sheet flex flex-col max-h-[90vh] overflow-hidden animate-slide-up">
+<div class="w-full flex justify-center pt-3 pb-2 flex-shrink-0 cursor-grab active:cursor-grabbing">
+<div class="w-12 h-1.5 bg-neutral-200 rounded-full"></div>
+</div>
+<div class="flex-1 overflow-y-auto no-scrollbar px-6 pb-6 pt-2">
+<div class="mb-6 text-center sm:text-left">
+<h1 class="text-[20px] font-bold text-neutral-900 leading-tight">Report Missing Package</h1>
+<p class="text-sm text-neutral-500 mt-2 leading-relaxed">
+                    Please provide details about the missing item to help us investigate immediately.
+                </p>
+</div>
+<form class="space-y-6" onsubmit="event.preventDefault(); document.getElementById('success-toast').classList.remove('hidden'); setTimeout(() =&gt; document.getElementById('success-toast').classList.add('hidden'), 3000);">
+<div class="space-y-2">
+<label class="block text-sm font-medium text-neutral-900">Select Package</label>
+<div class="relative">
+<select class="w-full h-[48px] pl-4 pr-10 bg-neutral-50 border border-neutral-200 text-neutral-900 text-sm rounded-xl focus:ring-primary focus:border-primary appearance-none outline-none">
+<option disabled="" selected="" value="">Choose a package ID...</option>
+<option value="pkg_123">#PKG-8923 - Electronics Bundle</option>
+<option value="pkg_124">#PKG-8924 - Office Supplies</option>
+<option value="pkg_125">#PKG-8925 - Urgent Documents</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-neutral-500">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-medium text-neutral-900">Reason</label>
+<div class="space-y-3">
+<label class="flex items-center p-3 border border-neutral-200 rounded-xl cursor-pointer hover:bg-neutral-50 transition-colors">
+<input checked="" class="h-5 w-5 text-primary border-neutral-300 focus:ring-primary" name="reason" type="radio"/>
+<span class="ml-3 text-sm text-neutral-700">Not found at pickup location</span>
+</label>
+<label class="flex items-center p-3 border border-neutral-200 rounded-xl cursor-pointer hover:bg-neutral-50 transition-colors">
+<input class="h-5 w-5 text-primary border-neutral-300 focus:ring-primary" name="reason" type="radio"/>
+<span class="ml-3 text-sm text-neutral-700">Package damaged/open</span>
+</label>
+<label class="flex items-center p-3 border border-neutral-200 rounded-xl cursor-pointer hover:bg-neutral-50 transition-colors">
+<input class="h-5 w-5 text-primary border-neutral-300 focus:ring-primary" name="reason" type="radio"/>
+<span class="ml-3 text-sm text-neutral-700">Wrong package provided</span>
+</label>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-medium text-neutral-900">Additional Notes <span class="text-neutral-400 font-normal">(Optional)</span></label>
+<textarea class="w-full h-[96px] p-4 bg-neutral-50 border border-neutral-200 text-neutral-900 text-sm rounded-xl focus:ring-primary focus:border-primary resize-none outline-none placeholder-neutral-400" placeholder="Describe the situation..."></textarea>
+</div>
+<div>
+<button class="w-full h-[48px] flex items-center justify-center gap-2 border border-neutral-300 rounded-xl bg-white text-neutral-700 text-sm font-semibold hover:bg-neutral-50 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add_a_photo</span>
+                        Add Photo Evidence
+                    </button>
+</div>
+</form>
+</div>
+<div class="w-full p-6 bg-white border-t border-neutral-100 flex flex-col gap-3 pb-safe">
+<button class="w-full h-[56px] bg-danger text-white rounded-xl text-base font-bold shadow-sm hover:bg-danger-hover active:scale-[0.98] transition-all flex items-center justify-center gap-2" onclick="document.getElementById('success-toast').classList.remove('translate-y-24', 'opacity-0'); setTimeout(() =&gt; document.getElementById('success-toast').classList.add('translate-y-24', 'opacity-0'), 3000);">
+<span class="material-symbols-outlined text-[20px]">report_problem</span>
+                Report Missing
+            </button>
+<button class="w-full h-[44px] bg-transparent text-neutral-600 rounded-xl text-sm font-medium hover:bg-neutral-50 transition-colors">
+                Cancel
+            </button>
+</div>
+</div>
+<div class="fixed bottom-8 left-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-500 ease-out flex items-center gap-3 bg-neutral-900 text-white px-4 py-3 rounded-lg shadow-lg" id="success-toast">
+<div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-green-500 text-sm font-bold">check</span>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold">Report Submitted</h4>
+<p class="text-xs text-neutral-400">Support team has been notified.</p>
+</div>
+</div>
+<style>.pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 24px);
+        }
+    </style>
+
+</body></html>

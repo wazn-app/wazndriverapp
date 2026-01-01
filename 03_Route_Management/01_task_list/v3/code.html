@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Route List</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "error-50": "#FEF2F2",
+                        "error-100": "#FEE2E2",
+                        "error-600": "#DC2626",
+                        "error-700": "#B91C1C",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    },
+                    animation: {
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<div class="fixed inset-0 z-[100] bg-neutral-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+<div class="bg-surface-white w-full max-w-sm rounded-2xl shadow-2xl p-6 flex flex-col items-center text-center relative overflow-hidden">
+<div class="mb-4 relative">
+<div class="absolute inset-0 bg-error-100 rounded-full animate-pulse-fast opacity-75 scale-125"></div>
+<span class="material-symbols-outlined text-[80px] text-secondary relative z-10 leading-none">warning</span>
+</div>
+<h2 class="text-[20px] font-bold text-secondary mb-2 leading-tight">Break Time Exceeded</h2>
+<p class="text-neutral-600 text-sm mb-6">
+            You've been on break for <span class="font-bold text-neutral-900">1h 15m</span>
+<br/>
+<span class="text-secondary font-medium">(45 min over limit)</span>
+</p>
+<div class="bg-error-50 border border-error-100 rounded-xl p-4 w-full mb-6 text-left">
+<h3 class="text-xs font-bold text-error-700 uppercase tracking-wide mb-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">assignment_late</span> Impact
+            </h3>
+<ul class="space-y-2">
+<li class="flex items-start gap-2 text-sm text-neutral-700">
+<span class="material-symbols-outlined text-error-600 text-base mt-0.5">pending_actions</span>
+<span>3 pending deliveries delayed</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-neutral-700">
+<span class="material-symbols-outlined text-error-600 text-base mt-0.5">phone_missed</span>
+<span>2 missed customer calls</span>
+</li>
+<li class="flex items-start gap-2 text-sm text-neutral-700">
+<span class="material-symbols-outlined text-error-600 text-base mt-0.5">schedule</span>
+<span>Shift extended by 1 hour</span>
+</li>
+</ul>
+</div>
+<button class="w-full bg-secondary hover:bg-[#A31F25] active:bg-[#8A1A1F] text-white font-bold h-[56px] rounded-xl flex items-center justify-center gap-2 transition-colors shadow-lg shadow-red-900/20 mb-3 text-lg">
+<span class="material-symbols-outlined">timer_off</span>
+            End Break Now
+        </button>
+<button class="text-neutral-400 hover:text-neutral-600 text-xs font-medium underline underline-offset-2 py-2 transition-colors">
+            Extend 15 Minutes (Emergency Only)
+        </button>
+</div>
+</div>
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-neutral-600 uppercase tracking-wider">Cash on Hand</span>
+<div class="flex items-end gap-1">
+<span class="text-2xl font-bold text-neutral-900">1,240.00</span>
+<span class="text-sm font-semibold text-neutral-600 mb-1">MAD</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-primary-light px-3 py-1.5 rounded-full border border-primary/20">
+<span class="material-symbols-outlined text-primary text-lg">verified_user</span>
+<span class="text-sm font-bold text-primary">Low Risk</span>
+</div>
+</header>
+<main class="flex-grow overflow-y-auto pb-24 no-scrollbar px-4 pt-4">
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-6 border border-neutral-200">
+<div class="flex justify-between items-center mb-4">
+<h2 class="font-bold text-lg">Today's Route</h2>
+<span class="text-sm text-neutral-600 bg-neutral-100 px-2 py-0.5 rounded">Est. finish 4:30 PM</span>
+</div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium text-neutral-600">Deliveries</span>
+<span class="text-sm font-bold">12 / 45</span>
+</div>
+<div class="w-full bg-neutral-200 rounded-full h-2 mb-4">
+<div class="bg-primary h-2 rounded-full" style="width: 26%"></div>
+</div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-medium text-neutral-600">COD Collected</span>
+<span class="text-sm font-bold">1,240 / 5,400 MAD</span>
+</div>
+<div class="w-full bg-neutral-200 rounded-full h-2">
+<div class="bg-success h-2 rounded-full" style="width: 22%"></div>
+</div>
+</div>
+<h3 class="text-sm font-semibold text-neutral-600 mb-3 uppercase tracking-wide">Active Delivery</h3>
+<div class="bg-surface-white rounded-xl shadow-float border-2 border-primary mb-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 rounded-bl-lg z-10">
+                IN PROGRESS
+            </div>
+<div class="p-4">
+<div class="flex items-start gap-3 mb-4">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary font-bold text-lg">
+                        13
+                    </div>
+<div>
+<h4 class="text-lg font-bold text-neutral-900 leading-tight">Mohamed Amine</h4>
+<p class="text-sm text-neutral-600 mt-1 line-clamp-2">Apt 4, Imm 12, Rue des FAR, Quartier Gauthier, Casablanca</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="bg-neutral-50 p-2.5 rounded-lg border border-neutral-100">
+<span class="block text-xs text-neutral-500 mb-0.5">Collect</span>
+<span class="block font-bold text-primary text-lg">340.00 MAD</span>
+</div>
+<div class="bg-neutral-50 p-2.5 rounded-lg border border-neutral-100">
+<span class="block text-xs text-neutral-500 mb-0.5">Distance</span>
+<div class="flex items-center gap-1">
+<span class="font-bold text-neutral-900 text-lg">1.2 km</span>
+<span class="text-xs text-neutral-400">• 5 min</span>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-neutral-100 hover:bg-neutral-200 text-neutral-900 font-semibold py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                        Call
+                    </button>
+<button class="flex-1 bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">navigation</span>
+                        Navigate
+                    </button>
+</div>
+</div>
+</div>
+<h3 class="text-sm font-semibold text-neutral-600 mb-3 uppercase tracking-wide">Next Stops</h3>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-200 opacity-90">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-neutral-600 font-bold text-sm">
+                    14
+                </div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-neutral-900 truncate">Salma Bennani</h4>
+<span class="text-xs font-medium text-neutral-500 bg-neutral-100 px-1.5 py-0.5 rounded ml-2 whitespace-nowrap">2.4 km</span>
+</div>
+<p class="text-xs text-neutral-500 truncate">150.00 MAD • Hay Riad, Rabat</p>
+</div>
+<button class="text-neutral-400">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-200 opacity-90">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-neutral-600 font-bold text-sm">
+                    15
+                </div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-neutral-900 truncate">Youssef Idrissi</h4>
+<span class="text-xs font-medium text-neutral-500 bg-neutral-100 px-1.5 py-0.5 rounded ml-2 whitespace-nowrap">3.1 km</span>
+</div>
+<p class="text-xs text-neutral-500 truncate">Prepaid • Maarif, Casablanca</p>
+</div>
+<button class="text-neutral-400">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-3 border border-neutral-200 opacity-90">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-neutral-600 font-bold text-sm">
+                    16
+                </div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-neutral-900 truncate">Khadija El Fassi</h4>
+<span class="text-xs font-medium text-neutral-500 bg-neutral-100 px-1.5 py-0.5 rounded ml-2 whitespace-nowrap">4.5 km</span>
+</div>
+<p class="text-xs text-neutral-500 truncate">890.00 MAD • Ain Diab, Casablanca</p>
+</div>
+<button class="text-neutral-400">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-20 border border-neutral-200 opacity-90">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0 text-neutral-600 font-bold text-sm">
+                    17
+                </div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-neutral-900 truncate">Brahim Tazi</h4>
+<span class="text-xs font-medium text-neutral-500 bg-neutral-100 px-1.5 py-0.5 rounded ml-2 whitespace-nowrap">5.2 km</span>
+</div>
+<p class="text-xs text-neutral-500 truncate">120.00 MAD • California, Casablanca</p>
+</div>
+<button class="text-neutral-400">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</main>
+<div class="absolute bottom-[5.5rem] right-4 z-30">
+<button class="flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold py-3 px-6 rounded-full shadow-float transition-transform active:scale-95">
+<span class="material-symbols-outlined">package_2</span>
+<span>Deliver</span>
+</button>
+</div>
+<nav class="bg-surface-white border-t border-neutral-200 px-6 py-3 pb-8 fixed bottom-0 w-full z-40 flex justify-between items-center text-xs font-medium text-neutral-500">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-2xl font-variation-settings-fill">alt_route</span>
+<span>Route</span>
+</button>
+<button class="flex flex-col items-center gap-1 hover:text-neutral-900">
+<span class="material-symbols-outlined text-2xl">payments</span>
+<span>Cash</span>
+</button>
+<button class="flex flex-col items-center gap-1 hover:text-neutral-900">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span>Profile</span>
+</button>
+</nav>
+<div class="hidden flex-grow flex flex-col items-center justify-center text-center p-8 absolute inset-0 bg-background-light z-50 mt-20 mb-20">
+<div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-4xl text-green-600">check_circle</span>
+</div>
+<h2 class="text-xl font-bold text-neutral-900 mb-2">You're all done!</h2>
+<p class="text-neutral-600">No more deliveries for today. Great job!</p>
+</div>
+</body></html>

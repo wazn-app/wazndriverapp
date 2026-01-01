@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Return to Depot: Handover</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-500": "#6B7280",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-50": "#F9FAFB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "info-bg": "#EFF6FF", // blue-50 equivalent
+                        "info-text": "#1E40AF", // blue-800 equivalent
+                        "info-border": "#BFDBFE", // blue-200
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes pulse-dots {
+            0%, 20% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        .animate-dots span {
+            animation: pulse-dots 1.4s infinite ease-in-out both;
+        }
+        .animate-dots span:nth-child(1) { animation-delay: -0.32s; }
+        .animate-dots span:nth-child(2) { animation-delay: -0.16s; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0">
+<button class="text-neutral-600 flex items-center gap-1 hover:text-neutral-900 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+<span class="font-medium">Back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900">Return to Depot</h1>
+<span class="text-sm font-semibold text-neutral-500 bg-neutral-100 px-2 py-1 rounded">[3/3]</span>
+</header>
+<main class="flex-grow overflow-y-auto pb-24 no-scrollbar px-4 pt-4">
+<div class="mb-6">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-bold text-neutral-900">Step 3: Warehouse Handover</span>
+<span class="text-xs font-medium text-primary">100%</span>
+</div>
+<div class="w-full bg-neutral-200 rounded-full h-2">
+<div class="bg-primary h-2 rounded-full w-full"></div>
+</div>
+</div>
+<div class="bg-info-bg border border-info-border rounded-xl p-4 mb-6 flex items-start gap-3">
+<span class="material-symbols-outlined text-blue-600 mt-0.5">verified</span>
+<div>
+<h3 class="font-bold text-blue-900 text-sm mb-1">Ready for Handover</h3>
+<p class="text-xs text-blue-800 leading-relaxed">
+                    All return packages have been scanned out. Please show the QR code below to the warehouse staff to complete the transfer.
+                </p>
+</div>
+</div>
+<div class="bg-surface-white p-6 rounded-xl shadow-card mb-6 border border-neutral-200 flex flex-col items-center justify-center">
+<div class="bg-neutral-900 p-2 rounded-lg mb-4">
+<img alt="Warehouse Handover QR Code" class="w-[200px] h-[200px] bg-white rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnZIA9FsbXEglaqk7u3m3UAxrL7QEnPfBbcLj0c0Lfi_gyQkzX0Gk-vqLZh_10QPSXvPTbuB4q3ntuLifyY4Y-a52xn4FrEj42aefujTe2r0QmoHoeU0o2LNC-ZZ_xB1H1GeZR-2m87s1ar3W9ZVPd_GWl-u0oauuQIjrsCyy-wvrDSb7I51AUEjgiCfsIovPYdFG7Gjt5tn0SmZg9oPHscaQOnUVehfYAacGs7B2VdkCzELzGrUJS5zFHwzpRBUFbmMT-gNrd17w"/>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-center gap-2 text-primary font-bold animate-pulse">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+<span class="text-sm">Waiting for confirmation</span>
+<span class="animate-dots inline-flex">
+<span>.</span><span>.</span><span>.</span>
+</span>
+</div>
+<p class="text-xs text-neutral-500 text-center max-w-[260px]">
+                    Do not close this screen until the warehouse manager confirms receipt.
+                </p>
+</div>
+</div>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 overflow-hidden">
+<div class="bg-neutral-50 px-4 py-3 border-b border-neutral-200">
+<h3 class="font-bold text-sm text-neutral-900 uppercase tracking-wide">Transfer Details</h3>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-center border-b border-neutral-100 pb-2">
+<span class="text-xs text-neutral-500">From</span>
+<span class="text-sm font-semibold text-neutral-900">Driver #1042 (You)</span>
+</div>
+<div class="flex justify-between items-center border-b border-neutral-100 pb-2">
+<span class="text-xs text-neutral-500">To</span>
+<span class="text-sm font-semibold text-neutral-900">Depot: Casablanca Central</span>
+</div>
+<div class="flex justify-between items-center border-b border-neutral-100 pb-2">
+<span class="text-xs text-neutral-500">Time Scanned</span>
+<span class="text-sm font-semibold text-neutral-900">Today, 18:42</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-neutral-500">Total Packages</span>
+<span class="text-sm font-bold text-primary">3 Packages</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-white rounded-xl shadow-card mb-4 border border-neutral-200 overflow-hidden">
+<div class="bg-neutral-50 px-4 py-3 border-b border-neutral-200 flex justify-between items-center">
+<h3 class="font-bold text-sm text-neutral-900 uppercase tracking-wide">Return Manifest</h3>
+</div>
+<div class="divide-y divide-neutral-100">
+<div class="p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-neutral-400 text-xl">hourglass_empty</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-0.5">
+<span class="font-bold text-sm text-neutral-900">#PKG-8821</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-warning bg-warning/10 px-2 py-0.5 rounded-full">Waiting</span>
+</div>
+<p class="text-xs text-neutral-500">Reason: Customer Refused (Damaged)</p>
+</div>
+</div>
+<div class="p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-neutral-400 text-xl">hourglass_empty</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-0.5">
+<span class="font-bold text-sm text-neutral-900">#PKG-9002</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-warning bg-warning/10 px-2 py-0.5 rounded-full">Waiting</span>
+</div>
+<p class="text-xs text-neutral-500">Reason: Address Not Found</p>
+</div>
+</div>
+<div class="p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-neutral-100 border border-neutral-200 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-neutral-400 text-xl">hourglass_empty</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-0.5">
+<span class="font-bold text-sm text-neutral-900">#PKG-9155</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-warning bg-warning/10 px-2 py-0.5 rounded-full">Waiting</span>
+</div>
+<p class="text-xs text-neutral-500">Reason: Maximum Retries Exceeded</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 w-full bg-surface-white border-t border-neutral-200 px-4 py-4 pb-8 z-30 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<button class="w-full flex items-center justify-center gap-2 text-secondary hover:bg-red-50 font-bold py-3 px-4 rounded-lg border border-transparent transition-colors">
+<span class="material-symbols-outlined">cancel</span>
+<span>Cancel Transfer</span>
+</button>
+</div>
+
+</body></html>

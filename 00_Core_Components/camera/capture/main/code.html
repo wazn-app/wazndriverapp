@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Photo Capture</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "neutral-900": "#171717",
+                        "neutral-800": "#262626",
+                        "neutral-500": "#737373",
+                        "neutral-100": "#f5f5f5",
+                        "bg-overlay": "rgba(0,0,0,0.5)",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '120': '120px',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }.dashed-frame {
+            background-image: linear-gradient(to right, white 50%, transparent 50%), linear-gradient(to right, white 50%, transparent 50%), linear-gradient(to bottom, white 50%, transparent 50%), linear-gradient(to bottom, white 50%, transparent 50%);
+            background-position: left top, left bottom, left top, right top;
+            background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+            background-size: 20px 3px, 20px 3px, 3px 20px, 3px 20px;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-900 h-screen w-full flex flex-col relative overflow-hidden font-display antialiased text-white">
+<div class="absolute inset-0 z-0">
+<img alt="Camera Feed" class="w-full h-full object-cover opacity-80 mix-blend-overlay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBLDapNHfiUZgx5lqallSCfyHReeMJC8FkH4yz5XzUAB-y8Si47rhAvpLx1oCP-zVQ6Z3lnxUGzF2-goa9zHYW0ReUOFEJofalfcgPwdk88mBRZ_uy1TjpCV3ojdAhru5L-1kmxqn52eJ6O4kOhtrsY63nArrLE5hm2iiGrkxZ2jIBT60hIrKO2lmTBILzWw-FcId9Zy1j9OT18I-t8hJkYSYTjJ_-ITc3AGvdFYDWYmQmFh7KWg_VjPCfQBMTZFiCFUkpI7jg7Vo"/>
+<div class="absolute inset-0 bg-neutral-900/40"></div>
+</div>
+<header class="relative z-20 flex justify-between items-center px-4 pt-12 pb-4 w-full bg-gradient-to-b from-black/60 to-transparent">
+<button class="p-2 rounded-full active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-white text-3xl">arrow_back</span>
+</button>
+<div class="flex items-center gap-2 bg-black/30 backdrop-blur-sm px-4 py-1.5 rounded-full border border-white/10">
+<span class="material-symbols-outlined text-white text-xl">photo_camera</span>
+<span class="text-sm font-semibold tracking-wide">Capture</span>
+</div>
+<button class="p-2 rounded-full active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-white text-3xl">flash_off</span>
+</button>
+</header>
+<main class="relative z-10 flex-grow flex flex-col items-center justify-center w-full px-6">
+<div class="absolute top-8 left-0 w-full flex justify-center z-20 px-6">
+<div class="bg-black/60 backdrop-blur-md px-4 py-2 rounded-lg border border-white/10 text-center shadow-lg">
+<p class="text-white text-sm font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-yellow-400 text-lg">visibility</span>
+                    Ensure package label is visible
+                </p>
+</div>
+</div>
+<div class="relative w-[280px] h-[200px] rounded-2xl shadow-[0_0_0_9999px_rgba(0,0,0,0.5)] pointer-events-none">
+<div class="absolute inset-0 rounded-2xl border-[3px] border-white/70 border-dashed"></div>
+<div class="absolute top-0 left-0 w-6 h-6 border-t-4 border-l-4 border-white rounded-tl-lg -mt-1 -ml-1"></div>
+<div class="absolute top-0 right-0 w-6 h-6 border-t-4 border-r-4 border-white rounded-tr-lg -mt-1 -mr-1"></div>
+<div class="absolute bottom-0 left-0 w-6 h-6 border-b-4 border-l-4 border-white rounded-bl-lg -mb-1 -ml-1"></div>
+<div class="absolute bottom-0 right-0 w-6 h-6 border-b-4 border-r-4 border-white rounded-br-lg -mb-1 -mr-1"></div>
+</div>
+<div class="mt-8 flex items-center gap-3 bg-white/10 backdrop-blur-md px-5 py-2.5 rounded-full border border-white/20 shadow-lg animate-pulse">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-yellow-500"></span>
+</span>
+<span class="text-white font-semibold text-sm">Checking focus...</span>
+</div>
+</main>
+<footer class="relative z-20 w-full bg-gradient-to-t from-black/90 via-black/60 to-transparent pt-8 pb-8 px-6 flex flex-col gap-6">
+<div class="flex justify-center w-full overflow-hidden">
+<div class="flex items-center gap-8 px-4">
+<button class="text-neutral-400 font-medium text-sm transition-colors hover:text-white">Customer</button>
+<button class="text-white font-bold text-base bg-white/10 px-3 py-1 rounded-full border border-white/20 shadow-sm backdrop-blur-sm">Package</button>
+<button class="text-neutral-400 font-medium text-sm transition-colors hover:text-white">Door</button>
+</div>
+</div>
+<div class="flex items-center justify-between w-full mt-2">
+<button class="flex flex-col items-center gap-1 group w-16">
+<div class="w-12 h-12 rounded-lg bg-neutral-800 border border-neutral-600 overflow-hidden group-active:scale-95 transition-transform relative">
+<img class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKblnRpiNxIPxzJBhDUVxxi2eV9AIa3oK4sIbkcgSjUauX42d9PCbj0uwCSRrQ6QARV5yuzXJsqHErvscg-sq6mouHyFlNELSyHLp1z9-OcjHK_clsEgspCroUPUZi_tkAXm5gRLrK84vAQd_5tS6-xcxFD2JWxawnwTNVX60XzGk_T-vLeADG4-_fOoIrVAxqo6872B8tPTc6klcev0EjJ57seG4ekJpxBkngrsaH3vKZ0l1g2EotCkT6wzk75-D052fh6T_963E"/>
+</div>
+<span class="text-xs font-medium text-white/80">Gallery</span>
+</button>
+<div class="relative flex items-center justify-center">
+<button class="w-[80px] h-[80px] rounded-full border-[5px] border-white bg-transparent flex items-center justify-center active:scale-95 transition-all shadow-lg hover:bg-white/10">
+<div class="w-[64px] h-[64px] bg-white rounded-full"></div>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 group w-16">
+<div class="w-12 h-12 rounded-full bg-neutral-800/80 backdrop-blur border border-neutral-600 flex items-center justify-center group-active:scale-95 transition-transform hover:bg-neutral-700">
+<span class="material-symbols-outlined text-white text-2xl">lightbulb</span>
+</div>
+<span class="text-xs font-medium text-white/80">Tips</span>
+</button>
+</div>
+</footer>
+
+</body></html>

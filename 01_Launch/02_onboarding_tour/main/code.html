@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding Tour - WAZN Driver</title>
+<!-- Google Fonts: Inter and Cairo -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-hover": "#004d28",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2319",
+                        "text-main": "#101815",
+                        "text-muted": "#6b7280",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "heading": ["Cairo", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem", 
+                        "lg": "0.75rem", 
+                        "xl": "1.5rem", 
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        '4': '1rem', // 16px
+                        '8': '2rem', // 32px
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-100 dark:bg-gray-900 flex justify-center items-center min-h-screen font-display antialiased">
+<!-- Mobile Container -->
+<div class="relative flex h-full min-h-screen w-full max-w-md flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- Header: Skip Button -->
+<header class="flex w-full items-center justify-end p-4 pt-12 md:pt-6">
+<button class="flex items-center justify-center rounded-full px-2 py-1 text-primary hover:bg-primary/10 transition-colors focus:outline-none">
+<span class="text-sm font-bold leading-normal tracking-[0.015em]">Skip Tour</span>
+</button>
+</header>
+<!-- Main Content Area: Flex Grow to push Footer down -->
+<main class="flex flex-1 flex-col items-center justify-center px-6 w-full">
+<!-- Illustration Centerpiece -->
+<div class="relative mb-8 flex h-[200px] w-[200px] items-center justify-center rounded-lg bg-gradient-to-br from-[#e6f4ed] to-[#d1e8dd] dark:from-[#1a382a] dark:to-[#0f2319] shadow-inner overflow-hidden">
+<!-- Abstract Illustration using gradients/shapes instead of external image for reliability, 
+                     or using a placeholder as requested if specific image is needed. 
+                     Here using a placeholder approach with data-alt. -->
+<div class="absolute inset-0 bg-center bg-contain bg-no-repeat opacity-90" data-alt="Illustration of a delivery truck driver holding a phone with a map, representing logistics and tracking" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCoDGCV9pDl1ilhPBrY83T_6EkxEf8kKgcMISdESNe59jLjw4M-yB_EkLToYujf0CGeNwJWj1SwDi7-ZepQqE5LcJ8fHlQRWoapsri7o3oJAo2ypMUe1cAqoMSepL275UemnrogBYP0ZIfu4c0_q5WUf8trL7i9WmHQqpnKXneBqmjkS6PbPUCzzgN7iq9S_LUeg44U3ixKZK1RxGLMQ1bnEabO2eYW-9lMb3xErjLbxqhwNruYHY2fykz2mgJHiZaEB0GVxREY2eg');">
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center gap-4 text-center">
+<!-- Headline using Cairo font -->
+<h1 class="font-heading text-text-main dark:text-white text-[28px] font-bold leading-tight tracking-tight">
+                    Welcome to WAZN
+                </h1>
+<!-- Body Text with max-width constraint -->
+<p class="text-text-muted dark:text-gray-300 text-base font-normal leading-relaxed max-w-[280px]">
+                    Join the premier logistics network in Morocco. Experience enforcement-first UX designed for professional drivers.
+                </p>
+</div>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-2 mt-8 py-2">
+<!-- Active Dot (8px) -->
+<div class="h-2 w-2 rounded-full bg-primary transition-all duration-300"></div>
+<!-- Inactive Dots (6px) -->
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+</div>
+</main>
+<!-- Footer Action Area -->
+<footer class="flex w-full flex-col items-center gap-4 px-6 pb-10 pt-4">
+<!-- Primary Action Button (56px height) -->
+<button class="flex h-[56px] w-full items-center justify-center rounded-lg bg-primary hover:bg-primary-hover active:scale-[0.98] transition-all shadow-md shadow-primary/20">
+<span class="text-white text-[16px] font-bold tracking-wide">Next</span>
+</button>
+<!-- Swipe Helper Text -->
+<div class="flex items-center justify-center gap-1 opacity-60">
+<span class="text-xs text-text-muted dark:text-gray-400 font-medium">Swipe left to continue</span>
+<span class="material-symbols-outlined text-[14px] text-text-muted dark:text-gray-400">arrow_forward</span>
+</div>
+</footer>
+</div>
+</body></html>

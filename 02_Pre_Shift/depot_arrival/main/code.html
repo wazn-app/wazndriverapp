@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Depot Arrival Confirmation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-hover": "#004d28",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#0f2319",
+                        "neutral-900": "#111827",
+                        "neutral-500": "#6B7280",
+                        "blue-500": "#3B82F6",
+                        "blue-50": "#EFF6FF",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                    boxShadow: {
+                        'up': '0 -4px 6px -1px rgba(0, 0, 0, 0.1), 0 -2px 4px -1px rgba(0, 0, 0, 0.06)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+body {background-color: #e5e7eb;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD0Eh8WfNw8Lb_U7QMPVLHFo3gvRI0viCifHesgjS509hoASjA0T8Uw7wn5498WL-tiigwkAH1OxZI0uoPS4j0gXaexIDSqccZhTiJQ9e-ZIWn7gzzVDT4vVRjqK30ub7UFvC5dx3a2uqEzcY-2BE-Y4srkKKtqXM9zFJBwyok8FBbX6-4_Grw7HWEyAdm5qmLSwFp2ixtAPQVBooO8Ja8r6OsDJolznJrQIl91PsPdoL4FVk-QfI4hFw51USnNbbKL-faty8aLcFs)
+    }::-webkit-scrollbar {
+    width: 0;
+    background: transparent
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-screen w-full relative overflow-hidden font-display antialiased text-neutral-900">
+<div class="absolute top-0 w-full h-12 z-10 flex justify-between items-end px-6 pb-2">
+<span class="text-xs font-semibold">9:41</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<div class="absolute top-14 left-4 right-4 flex justify-between z-0">
+<div class="bg-white p-3 rounded-full shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-neutral-900">menu</span>
+</div>
+<div class="bg-white px-4 py-2 rounded-full shadow-md flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+<span class="text-sm font-semibold">Online</span>
+</div>
+</div>
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-0">
+<div class="relative">
+<div class="w-16 h-16 bg-blue-500/20 rounded-full animate-ping absolute top-0 left-0"></div>
+<div class="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center relative z-10">
+<div class="w-4 h-4 bg-blue-500 border-2 border-white rounded-full shadow-sm"></div>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 bg-black/40 z-20 backdrop-blur-[1px]"></div>
+<div class="absolute bottom-0 w-full z-30 transform transition-transform duration-300 ease-out">
+<div class="bg-white rounded-t-2xl shadow-up p-6 pb-8 flex flex-col gap-6">
+<div class="w-full flex justify-center -mt-2 mb-2">
+<div class="w-12 h-1.5 bg-neutral-200 rounded-full"></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center flex-shrink-0">
+<span class="text-2xl">🏢</span>
+</div>
+<div class="flex flex-col flex-grow">
+<h2 class="text-base font-bold text-neutral-900 leading-tight">Depot Detected</h2>
+<p class="text-sm font-medium text-neutral-900 mt-1">Casablanca Central Hub</p>
+<div class="flex items-center gap-1 mt-1 text-xs text-neutral-500">
+<span class="material-symbols-outlined text-[14px]">my_location</span>
+<span>Accuracy: Within 15m</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3 w-full">
+<button class="w-full bg-primary hover:bg-primary-hover text-white h-12 rounded-lg font-bold text-base shadow-sm active:scale-[0.98] transition-all flex items-center justify-center">
+                    I'm Here!
+                </button>
+<button class="w-full bg-transparent text-neutral-500 hover:text-neutral-900 h-10 rounded-lg font-medium text-sm transition-colors">
+                    Not here yet
+                </button>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center z-40 px-6 pointer-events-none opacity-0"> 
+<div class="bg-white rounded-xl shadow-2xl w-full max-w-xs p-6 flex flex-col items-center text-center transform scale-95 transition-all">
+<div class="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-blue-500 text-[32px]">check</span>
+</div>
+<h3 class="text-lg font-bold text-neutral-900 mb-1">Arrival Confirmed</h3>
+<p class="text-sm text-neutral-500 mb-6">Your arrival has been logged.</p>
+<div class="w-full bg-neutral-50 rounded-lg p-3 mb-6 text-left">
+<div class="flex justify-between text-xs mb-2">
+<span class="text-neutral-500">Time</span>
+<span class="font-medium text-neutral-900">09:42 AM</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-neutral-500">Coordinates</span>
+<span class="font-medium text-neutral-900">33.5731° N, 7.5898° W</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white h-12 rounded-lg font-bold text-sm shadow-sm">
+                Continue
+            </button>
+</div>
+</div>
+
+</body></html>

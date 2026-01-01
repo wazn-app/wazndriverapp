@@ -1,0 +1,39 @@
+{
+  "sync_error": {
+    "auth": {
+      "expired": "Votre session a expiré. Veuillez vous reconnecter pour synchroniser vos données.",
+      "forbidden": "Vous n'avez pas la permission de synchroniser ces données. Veuillez contacter le support."
+    },
+    "server": {
+      "failed": "Le serveur rencontre des problèmes temporaires. Vos données seront synchronisées ultérieurement.",
+      "timeout": "La connexion a expiré après plusieurs tentatives. Les données resteront en file d'attente."
+    },
+    "validation": {
+      "failed": "Erreur de validation : {{message}}",
+      "corrupted": "Certaines données sont corrompues et ne peuvent pas être synchronisées."
+    },
+    "conflict": {
+      "resolved": "Conflit de synchronisation résolu. Les données du serveur étaient plus récentes.",
+      "local_wins": "Vos modifications locales étaient plus récentes et ont été appliquées."
+    },
+    "timeout": {
+      "failed": "Délai d'attente expiré après plusieurs tentatives.",
+      "retry": "Réessayer maintenant"
+    },
+    "server_timeout": {
+      "partial": "Réponse du serveur incomplète. Vérification de l'état...",
+      "resolved": "Les données ont été trouvées sur le serveur et synchronisées."
+    },
+    "review": {
+      "title": "Problèmes de synchronisation",
+      "count": "{{count}} éléments n'ont pas pu être synchronisés",
+      "count_one": "{{count}} élément n'a pas pu être synchronisé",
+      "retry_all": "Réessayer tout",
+      "retry_selected": "Réessayer la sélection",
+      "discard": "Ignorer",
+      "discard_confirm": "Êtes-vous sûr de vouloir ignorer ces données ?",
+      "support": "Contacter le support",
+      "close": "Fermer"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Dispute Variance</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "secondary-light": "#FEF2F2",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "action-blue": "#2563EB", 
+                        "action-blue-dark": "#1D4ED8",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        input[type="checkbox"] {
+            accent-color: #006233;
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 0.25rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(800px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex items-center gap-4 border-b border-neutral-200 sticky top-0">
+<button class="text-neutral-600 p-1 -ml-1 rounded-full hover:bg-neutral-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900">Dispute Cash Variance</h1>
+</header>
+<main class="flex-grow overflow-y-auto pb-40 px-4 pt-4 no-scrollbar">
+<div class="bg-red-50 border border-red-200 rounded-xl p-4 mb-6 shadow-sm">
+<div class="flex items-center gap-2 mb-4 text-secondary">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span class="font-bold text-sm uppercase tracking-wide">Settlement Variance Detected</span>
+</div>
+<div class="grid grid-cols-3 gap-4 text-center divide-x divide-red-200/50">
+<div>
+<span class="block text-xs text-neutral-500 mb-1">Expected</span>
+<span class="block font-bold text-neutral-900">1,240</span>
+<span class="text-[10px] text-neutral-400">MAD</span>
+</div>
+<div>
+<span class="block text-xs text-neutral-500 mb-1">Counted</span>
+<span class="block font-bold text-neutral-900">1,190</span>
+<span class="text-[10px] text-neutral-400">MAD</span>
+</div>
+<div>
+<span class="block text-xs text-neutral-500 mb-1">Variance</span>
+<span class="block font-bold text-secondary">-50.00</span>
+<span class="text-[10px] text-secondary/70">MAD</span>
+</div>
+</div>
+</div>
+<section class="mb-6">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-neutral-500 text-lg">content_paste</span>
+<h2 class="font-bold text-neutral-900">Your Records</h2>
+</div>
+<a class="text-sm font-semibold text-primary hover:text-primary-dark" href="#">View All</a>
+</div>
+<div class="bg-surface-white rounded-xl shadow-card border border-neutral-200 overflow-hidden">
+<div class="p-3 border-b border-neutral-100 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-light flex items-center justify-center text-primary font-bold text-xs">13</div>
+<div>
+<p class="text-sm font-semibold text-neutral-900">Mohamed Amine</p>
+<p class="text-xs text-neutral-500">Collected at 10:45 AM</p>
+</div>
+</div>
+<span class="font-bold text-neutral-900 text-sm">340.00 MAD</span>
+</div>
+<div class="p-3 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-light flex items-center justify-center text-primary font-bold text-xs">16</div>
+<div>
+<p class="text-sm font-semibold text-neutral-900">Khadija El Fassi</p>
+<p class="text-xs text-neutral-500">Collected at 11:30 AM</p>
+</div>
+</div>
+<span class="font-bold text-neutral-900 text-sm">890.00 MAD</span>
+</div>
+</div>
+</section>
+<section class="mb-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-neutral-500 text-lg">search</span>
+<h2 class="font-bold text-neutral-900">Possible Issues</h2>
+</div>
+<div class="bg-surface-white rounded-xl shadow-card border border-neutral-200 p-4 space-y-3">
+<label class="flex items-start gap-3 cursor-pointer">
+<input class="mt-0.5 rounded border-neutral-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-neutral-700">Gave change incorrectly</span>
+</label>
+<label class="flex items-start gap-3 cursor-pointer">
+<input class="mt-0.5 rounded border-neutral-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-neutral-700">Customer paid less than receipt</span>
+</label>
+<label class="flex items-start gap-3 cursor-pointer">
+<input class="mt-0.5 rounded border-neutral-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-neutral-700">Lost cash during route</span>
+</label>
+<label class="flex items-start gap-3 cursor-pointer">
+<input class="mt-0.5 rounded border-neutral-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-neutral-700">Counting error at hub</span>
+</label>
+</div>
+</section>
+<section class="mb-6">
+<label class="block text-sm font-bold text-neutral-900 mb-2">Explanation</label>
+<textarea class="w-full h-[120px] rounded-xl border-neutral-200 bg-surface-white p-3 text-sm focus:border-primary focus:ring-primary placeholder:text-neutral-400 shadow-sm resize-none" placeholder="Please provide details about what might have happened..."></textarea>
+</section>
+<section class="mb-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-neutral-500 text-lg">attach_file</span>
+<h2 class="font-bold text-neutral-900">Attach Evidence</h2>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex flex-col items-center justify-center p-4 bg-surface-white border border-dashed border-neutral-300 rounded-xl hover:bg-neutral-50 transition-colors group">
+<span class="material-symbols-outlined text-neutral-400 mb-1 group-hover:text-primary transition-colors">add_a_photo</span>
+<span class="text-xs font-medium text-neutral-600">Take Photo</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-white border border-dashed border-neutral-300 rounded-xl hover:bg-neutral-50 transition-colors group">
+<span class="material-symbols-outlined text-neutral-400 mb-1 group-hover:text-primary transition-colors">receipt_long</span>
+<span class="text-xs font-medium text-neutral-600">Upload Receipt</span>
+</button>
+</div>
+</section>
+<div class="bg-amber-50 border border-amber-100 rounded-lg p-3 flex gap-3 items-start mb-8">
+<span class="material-symbols-outlined text-warning text-[20px] mt-0.5">info</span>
+<p class="text-sm text-yellow-800 leading-snug">
+<strong>Manager Review Required:</strong> Because the variance exceeds 20 MAD, this dispute must be reviewed by your supervisor before settlement can close.
+        </p>
+</div>
+</main>
+<div class="fixed bottom-0 w-full bg-surface-white border-t border-neutral-200 p-4 pb-8 z-30 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col gap-3">
+<button class="w-full bg-action-blue hover:bg-action-blue-dark text-white font-bold py-3.5 px-4 rounded-xl shadow-sm transition-colors flex justify-center items-center gap-2">
+<span>Submit Dispute</span>
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+<button class="w-full bg-transparent border border-secondary/30 text-secondary hover:bg-secondary-light/50 font-semibold py-3.5 px-4 rounded-xl transition-colors flex justify-center items-center gap-2">
+<span>Accept Variance (-50.00 MAD)</span>
+</button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Step 2: Capture Proof</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "background-light": "#F9FAFB",
+                        "neutral-50": "#F9FAFB",
+                        "neutral-100": "#F3F4F6",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-500": "#6B7280",
+                        "neutral-600": "#4B5563",
+                        "neutral-700": "#374151",
+                        "neutral-800": "#1F2937",
+                        "neutral-900": "#111827",
+                        "red-600": "#DC2626",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "cairo": ["Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        'safe': 'env(safe-area-inset-bottom)'
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.pb-safe {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-display antialiased text-neutral-900 h-screen flex flex-col overflow-hidden">
+<header class="bg-white px-4 py-3 flex items-center shadow-sm z-10">
+<button class="p-2 -ml-2 text-neutral-600 hover:text-neutral-900 rounded-full hover:bg-neutral-100">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="ml-2 flex-1">
+<h1 class="text-lg font-bold leading-tight">Delivery Attempt</h1>
+<p class="text-xs text-neutral-500 font-medium">Order #MAR-8821</p>
+</div>
+<div class="text-sm font-semibold text-primary">Step 2/3</div>
+</header>
+<main class="flex-1 overflow-y-auto bg-neutral-50 relative flex flex-col">
+<div class="px-4 py-4 bg-white border-b border-neutral-200">
+<div class="flex items-center space-x-2">
+<div class="h-1.5 flex-1 bg-primary rounded-full"></div>
+<div class="h-1.5 flex-1 bg-primary rounded-full"></div>
+<div class="h-1.5 flex-1 bg-neutral-200 rounded-full"></div>
+</div>
+<h2 class="mt-4 text-xl font-bold text-neutral-900 font-cairo">Capture Proof</h2>
+<p class="text-sm text-neutral-600 mt-1">Take a clear photo of the package at the drop-off location.</p>
+</div>
+<div class="flex-1 p-4 flex flex-col gap-4">
+<div class="relative w-full aspect-[3/4] bg-neutral-800 rounded-2xl overflow-hidden shadow-inner border border-neutral-200 flex flex-col items-center justify-center group cursor-pointer">
+<div class="absolute inset-0 flex flex-col justify-between p-4 z-10 pointer-events-none">
+<div class="flex justify-between w-full">
+<div class="w-8 h-8 border-l-2 border-t-2 border-white/50 rounded-tl-lg"></div>
+<div class="w-8 h-8 border-r-2 border-t-2 border-white/50 rounded-tr-lg"></div>
+</div>
+<div class="flex justify-between w-full">
+<div class="w-8 h-8 border-l-2 border-b-2 border-white/50 rounded-bl-lg"></div>
+<div class="w-8 h-8 border-r-2 border-b-2 border-white/50 rounded-br-lg"></div>
+</div>
+</div>
+<div class="w-16 h-16 rounded-full bg-neutral-700/50 flex items-center justify-center backdrop-blur-sm mb-3">
+<span class="material-symbols-outlined text-white text-3xl">photo_camera</span>
+</div>
+<span class="text-white font-medium text-sm">Tap to activate camera</span>
+</div>
+<div class="mt-2">
+<label class="block text-sm font-medium text-neutral-700 mb-1" for="notes">Notes (optional)</label>
+<textarea class="block w-full rounded-lg border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm resize-none bg-white placeholder-neutral-400" id="notes" placeholder="E.g., Left by the front door behind the planter..." rows="2"></textarea>
+</div>
+<div class="flex justify-center mt-2">
+<button class="flex items-center text-red-600 text-sm font-semibold hover:text-red-700 transition-colors">
+<span class="material-symbols-outlined text-lg mr-1">report_problem</span>
+                    Report damage or issue
+                </button>
+</div>
+</div>
+</main>
+<div class="bg-white border-t border-neutral-200 px-4 py-4 pb-safe shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col gap-3">
+<button class="w-full flex justify-center items-center py-3.5 px-4 border border-transparent rounded-xl shadow-sm text-base font-bold text-white bg-primary hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all">
+<span class="material-symbols-outlined mr-2">camera_alt</span>
+                Take Photo
+            </button>
+<button class="w-full flex justify-center items-center py-3.5 px-4 border border-neutral-300 rounded-xl shadow-sm text-base font-semibold text-neutral-700 bg-white hover:bg-neutral-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-neutral-500 transition-all">
+<span class="material-symbols-outlined mr-2">upload_file</span>
+                Upload from Gallery
+            </button>
+</div>
+</div>
+
+</body></html>

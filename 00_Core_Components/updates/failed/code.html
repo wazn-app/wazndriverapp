@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Update Failed</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(600px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-white h-screen w-full flex flex-col font-body antialiased text-neutral-900">
+<main class="flex-grow flex flex-col items-center p-6 w-full max-w-md mx-auto h-full">
+<div class="flex-grow-[1]"></div>
+<div class="mb-6 flex justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-size: 100px;">cancel</span>
+</div>
+<h1 class="text-[24px] leading-tight font-bold text-secondary mb-3 text-center font-display">
+            Update Failed
+        </h1>
+<p class="text-neutral-600 text-center mb-8 leading-relaxed">
+            We couldn't complete the update. Please check your connection and try again to continue using the app.
+        </p>
+<div class="w-full bg-red-50 border border-red-100 rounded-xl p-4 mb-8">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-xl mt-0.5" style="font-size: 20px;">error</span>
+<div class="flex-1">
+<h3 class="font-bold text-neutral-900 text-sm mb-1">Error: Network Timeout</h3>
+<p class="text-xs text-neutral-500 mb-3 font-mono">ERR_CONNECTION_TIMED_OUT (504)</p>
+<p class="text-xs font-bold text-neutral-700 mb-1.5 uppercase tracking-wide">Troubleshooting</p>
+<ul class="text-xs text-neutral-600 space-y-1.5 list-disc list-outside ml-3 marker:text-neutral-400">
+<li>Check your Wi-Fi or mobile data signal</li>
+<li>Ensure you have sufficient storage space</li>
+<li>Try toggling Airplane mode on and off</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex-grow-[2]"></div>
+<div class="w-full space-y-3 mb-6">
+<button class="w-full h-[56px] bg-primary hover:bg-primary-dark text-white font-bold text-[16px] rounded-xl shadow-float flex items-center justify-center gap-2 transition-transform active:scale-95">
+<span class="material-symbols-outlined">sync</span>
+                Retry Update
+            </button>
+<button class="w-full h-[48px] bg-transparent border border-neutral-200 hover:bg-neutral-50 text-neutral-600 font-semibold text-[15px] rounded-xl flex items-center justify-center gap-2 transition-colors active:bg-neutral-100">
+<span class="material-symbols-outlined text-[20px]">install_mobile</span>
+                Open App Store
+            </button>
+</div>
+<div class="mb-4">
+<a class="text-neutral-500 hover:text-primary text-sm font-medium flex items-center gap-2 transition-colors py-2 px-4" href="#">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Contact Support</span>
+</a>
+</div>
+</main>
+
+</body></html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver - Connection Timeout</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            min-height: 100dvh;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 relative p-6">
+<div class="flex-grow flex flex-col items-center justify-center text-center w-full max-w-md mx-auto">
+<div class="mb-8 relative">
+<div class="absolute inset-0 bg-warning/20 blur-2xl rounded-full scale-150"></div>
+<span class="material-symbols-outlined text-warning relative z-10" style="font-size: 80px;">public</span>
+</div>
+<h1 class="text-[20px] font-bold text-neutral-900 mb-3 font-display">Connection Timeout</h1>
+<p class="text-neutral-600 leading-relaxed mb-8 px-4">
+            The request took too long. Don't worry, your data has been saved locally on this device.
+        </p>
+<div class="bg-blue-50 border border-blue-100 rounded-xl p-4 flex items-start gap-3 w-full text-left shadow-sm">
+<span class="material-symbols-outlined text-blue-600 text-xl mt-0.5 shrink-0">sync</span>
+<div>
+<p class="text-sm font-bold text-blue-900 mb-0.5">Sync Pending</p>
+<p class="text-xs text-blue-700 leading-snug font-medium">
+                    Your data will automatically sync when the connection returns.
+                </p>
+</div>
+</div>
+</div>
+<div class="w-full max-w-md mx-auto flex flex-col gap-3 pb-8 pt-4">
+<button class="w-full h-14 bg-primary hover:bg-primary-dark text-white font-bold text-[15px] rounded-xl flex items-center justify-center gap-2 shadow-float transition-all active:scale-95">
+<span class="material-symbols-outlined">refresh</span>
+<span>Retry Now</span>
+</button>
+<button class="w-full h-12 bg-transparent hover:bg-neutral-200 text-neutral-600 font-semibold text-sm rounded-lg flex items-center justify-center transition-colors">
+            Continue Offline
+        </button>
+</div>
+
+</body></html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cash Alerts</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "danger": "#DC2626",
+                        "danger-light": "#FEF2F2",
+                        "danger-border": "#FECACA",
+                        "neutral-900": "#171717",
+                        "neutral-600": "#525252",
+                        "neutral-500": "#737373",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "mono": ["Roboto Mono", "monospace"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "1rem", "full": "9999px"},
+                    spacing: {
+                        '4': '1rem',
+                        '8': '2rem',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        @keyframes pulse-red {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        .animate-pulse-icon {
+            animation: pulse-red 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-900 h-screen w-full relative overflow-hidden font-display antialiased">
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none bg-[url('https://maps.googleapis.com/maps/api/staticmap?center=31.7917, -7.0926&amp;zoom=13&amp;size=600x1200&amp;maptype=roadmap&amp;style=feature:poi|visibility:off&amp;key=YOUR_API_KEY')] bg-cover bg-center grayscale"></div>
+<div class="fixed inset-0 bg-black/70 z-40 backdrop-blur-sm flex items-center justify-center p-4">
+<div class="bg-white w-full max-w-[360px] rounded-2xl shadow-2xl overflow-hidden flex flex-col items-center p-6 text-center relative z-50 animate-fade-in-up">
+<div class="mb-4 relative">
+<div class="absolute inset-0 bg-red-100 rounded-full animate-ping opacity-75"></div>
+<div class="relative bg-red-50 text-danger rounded-full p-4 animate-pulse-icon">
+<span class="material-symbols-outlined text-[48px]">warning</span>
+</div>
+</div>
+<h2 class="text-2xl font-bold text-danger mb-2">High Cash Alert</h2>
+<div class="mt-2 mb-4">
+<span class="text-neutral-500 text-sm font-medium uppercase tracking-wider block mb-1">Current Amount Held</span>
+<div class="font-mono text-[56px] leading-none font-bold text-danger tracking-tighter">
+                    2,450
+                    <span class="text-2xl align-top relative top-2">MAD</span>
+</div>
+</div>
+<p class="text-neutral-600 mb-6 text-sm leading-relaxed px-2">
+                You have exceeded the maximum allowed cash limit. For your safety, please return to the nearest depot immediately to deposit funds.
+            </p>
+<div class="w-full bg-red-50 border border-red-100 rounded-xl p-4 mb-8">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-bold text-danger uppercase">Risk Level</span>
+<span class="text-xs font-bold bg-danger text-white px-2 py-0.5 rounded-full">HIGH</span>
+</div>
+<div class="w-full bg-red-200 rounded-full h-2.5 mb-2">
+<div class="bg-danger h-2.5 rounded-full" style="width: 95%"></div>
+</div>
+<div class="flex justify-between text-[10px] text-red-700 font-mono">
+<span>0 MAD</span>
+<span>LIMIT: 2,500 MAD</span>
+</div>
+</div>
+<div class="w-full space-y-3">
+<button class="w-full bg-danger hover:bg-red-700 active:bg-red-800 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg shadow-red-200 transition-colors duration-200 flex items-center justify-center gap-2">
+<span>I Understand</span>
+<span class="material-symbols-outlined text-lg">check_circle</span>
+</button>
+<button class="w-full text-neutral-500 hover:text-neutral-700 text-sm font-semibold py-2 transition-colors">
+                    View Remaining Deliveries
+                </button>
+</div>
+</div>
+</div>
+
+</body></html>

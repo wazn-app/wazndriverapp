@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(844px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0">
+<button class="text-neutral-900 flex items-center gap-1 active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined -ml-1 text-[28px]">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900 absolute left-1/2 transform -translate-x-1/2">Settings</h1>
+<div class="w-8"></div> 
+</header>
+<main class="flex-grow overflow-y-auto pb-8 no-scrollbar px-4 pt-6">
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">Profile</h2>
+<div class="bg-surface-white p-4 rounded-xl shadow-card mb-6 border border-neutral-200 flex items-center gap-4 active:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-14 h-14 rounded-full bg-neutral-200 overflow-hidden shrink-0 border border-neutral-200">
+<div class="w-full h-full bg-primary-light flex items-center justify-center text-primary font-bold text-xl">
+                MA
+            </div>
+</div>
+<div class="flex-grow min-w-0">
+<h3 class="text-base font-bold text-neutral-900 truncate">Mohamed Amine</h3>
+<p class="text-xs text-neutral-500 font-medium truncate">Driver ID: WZN-8832</p>
+</div>
+<div class="flex items-center text-primary text-sm font-semibold gap-1 shrink-0">
+<span>Edit Profile</span>
+<span class="material-symbols-outlined text-sm pt-0.5">arrow_forward</span>
+</div>
+</div>
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">Language &amp; Region</h2>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">language</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Language</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-neutral-500 group-hover:text-neutral-700">Français</span>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Region</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-neutral-500 group-hover:text-neutral-700">Morocco (MAD)</span>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</div>
+</button>
+</div>
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">Notifications</h2>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<div class="flex justify-between items-center p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Push Notifications</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-neutral-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex justify-between items-center p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Sound</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-neutral-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex justify-between items-center p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">vibration</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Vibration</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-neutral-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">App Preferences</h2>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<div class="flex justify-between items-center p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">navigation</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Auto-Navigate</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-neutral-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex justify-between items-center p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">record_voice_over</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Voice Guidance</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-neutral-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Camera Quality</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-neutral-500 group-hover:text-neutral-700">High</span>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</div>
+</button>
+</div>
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">Privacy &amp; Security</h2>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">lock_reset</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Change Password</span>
+</div>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">policy</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Privacy Policy</span>
+</div>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</button>
+</div>
+<h2 class="text-xs font-bold text-neutral-500 mb-2 uppercase tracking-wider px-1">About</h2>
+<div class="bg-surface-white rounded-xl shadow-card mb-6 border border-neutral-200 divide-y divide-neutral-100 overflow-hidden">
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Version</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-neutral-500 group-hover:text-neutral-700">2.4.1</span>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Help &amp; Support</span>
+</div>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-neutral-50 transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-600 shrink-0">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<span class="font-medium text-sm text-neutral-900">Terms of Service</span>
+</div>
+<span class="material-symbols-outlined text-neutral-400 text-lg">chevron_right</span>
+</button>
+</div>
+<button class="w-full bg-secondary hover:bg-[#A02025] text-white font-bold text-base py-3.5 rounded-xl shadow-card transition-colors flex items-center justify-center gap-2 mb-10 active:scale-95">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+        Sign Out
+    </button>
+</main>
+
+</body></html>

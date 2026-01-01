@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Proof Submission Failed</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "danger": "#DC2626",
+                        "danger-bg": "#FEF2F2",
+                        "warning-bg": "#FFFBEB",
+                        "warning-border": "#FCD34D",
+                        "warning-text": "#92400E",
+                        "neutral-900": "#171717",
+                        "neutral-600": "#525252",
+                        "neutral-100": "#F5F5F5",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+                    spacing: {
+                        '120': '120px',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        body {min-height: 100vh;
+            min-height: -webkit-fill-available;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white text-neutral-900 h-screen w-full flex flex-col font-display antialiased">
+<div class="flex-grow flex flex-col items-center justify-center w-full max-w-md px-6 mx-auto">
+<div class="w-20 h-20 bg-danger-bg rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-danger text-[48px]">
+                warning
+            </span>
+</div>
+<h1 class="text-[24px] font-bold text-danger leading-tight text-center mb-3">
+            Proof Submission Failed
+        </h1>
+<p class="text-neutral-600 text-center mb-8 leading-relaxed">
+            We couldn't upload your proof due to a connection error. Please check your internet settings.
+        </p>
+<div class="w-full bg-warning-bg border border-warning-border rounded-lg p-4 flex items-start gap-3 mb-8 shadow-sm">
+<span class="material-symbols-outlined text-yellow-600 text-[24px] shrink-0">
+                cloud_off
+            </span>
+<div class="flex flex-col">
+<h3 class="font-bold text-warning-text text-sm">Proof Saved Locally</h3>
+<p class="text-yellow-800 text-xs mt-1 leading-snug">
+                    Don't worry, your data is saved on this device. It will upload automatically once you're back online.
+                </p>
+</div>
+</div>
+<div class="w-full bg-neutral-100 border border-neutral-200 rounded p-3 text-neutral-500">
+<p class="font-mono text-[12px] leading-tight">Error: Network_Timeout</p>
+<p class="font-mono text-[12px] leading-tight mt-1">Status: Server Unreachable (503)</p>
+<p class="font-mono text-[12px] leading-tight mt-1">ID: #REQ-8842-XJ</p>
+</div>
+</div>
+<div class="w-full max-w-md px-6 pb-safe pt-4 mx-auto mb-8 flex flex-col gap-3">
+<button class="w-full h-12 bg-primary hover:bg-primary-dark text-white font-bold rounded-lg shadow-sm flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+            Retry Now
+        </button>
+<button class="w-full h-12 bg-white border border-neutral-200 text-neutral-900 font-bold rounded-lg hover:bg-neutral-50 transition-colors">
+            Continue Offline
+        </button>
+<div class="flex justify-center mt-2">
+<a class="text-sm font-semibold text-neutral-600 hover:text-primary transition-colors" href="#">
+                Contact Support
+            </a>
+</div>
+</div>
+
+</body></html>

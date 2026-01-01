@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Wazn Driver - Start Shift</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233",
+                        "primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D",
+                        "background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "neutral-300": "#D1D5DB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'card': '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.15)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24
+    }
+.no-scrollbar::-webkit-scrollbar {
+    display: none
+    }
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none
+    }
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+        } 100% {
+        transform: translateX(100%);
+        }
+    }
+.animate-shimmer {
+    animation: shimmer 2s infinite linear
+    }.custom-checkbox:checked {
+    background-color: #006233;
+    border-color: #006233;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD0j5N3EEskqCK7NE89F8hY6aNq52qea4jbSfpeacGPpKut-yF97SS1nCAKrIaJgIoMd33KhC5KSI2yRkfvubVvcZvAyyCyQhuIJqPdi571-Kg32RD6JXit9LgsQyXAewHuKvL-CS6T95fTjzZny0haxjrDfX8rZfr8h3cCnRxUq_nzehOFlljXM6R_jIUN-ASBsndPlY6weYBgnFSCKbp-ZKwGuvebdOd_g9uFCAvDJWXgm9w-Ow9EV2XKp6SssHkg15d__tdBeHU)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-14 pb-4 shadow-sm z-20 flex justify-between items-center border-b border-neutral-200 sticky top-0 shrink-0">
+<button class="text-neutral-600 font-medium flex items-center gap-1 active:text-neutral-900 transition-colors rounded p-1 -ml-1">
+<span class="material-symbols-outlined text-[22px]">close</span>
+<span class="text-sm font-semibold">Cancel</span>
+</button>
+<h1 class="text-lg font-bold text-neutral-900">Start Shift</h1>
+<span class="text-neutral-500 font-semibold text-sm bg-neutral-100 px-2 py-1 rounded">[1/4]</span>
+</header>
+<main class="flex-grow overflow-y-auto no-scrollbar pb-32">
+<div class="bg-surface-white px-5 py-6 border-b border-neutral-200 mb-2">
+<div class="flex justify-between items-end mb-3">
+<div>
+<span class="text-xs font-bold text-primary uppercase tracking-wider mb-1 block">Current Step</span>
+<h2 class="font-bold text-xl text-neutral-900">Vehicle Inspection</h2>
+</div>
+<span class="text-primary font-bold text-lg">25%</span>
+</div>
+<div class="w-full bg-neutral-200 rounded-full h-2.5 overflow-hidden">
+<div class="bg-primary h-full rounded-full relative overflow-hidden w-1/4">
+<div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer"></div>
+</div>
+</div>
+</div>
+<div class="px-4 py-4">
+<div class="p-4 bg-white border border-neutral-200 rounded-xl shadow-sm flex gap-4 items-start">
+<div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-neutral-900">Mandatory Safety Check</h3>
+<p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                        Please verify the condition of your vehicle before starting. This process is required for insurance compliance.
+                        <span class="font-medium text-neutral-800 block mt-1">Est. time: 2 mins</span>
+</p>
+</div>
+</div>
+</div>
+<div class="px-4 space-y-6">
+<section>
+<h3 class="text-sm font-bold text-neutral-500 uppercase tracking-wide mb-3 pl-1">Vehicle Condition</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Fuel level &gt; 50%</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Tires (Pressure &amp; Tread)</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Headlights &amp; Indicators</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Mirrors Clean &amp; Adjusted</span>
+</label>
+</div>
+</section>
+<section>
+<h3 class="text-sm font-bold text-neutral-500 uppercase tracking-wide mb-3 pl-1">Safety Equipment</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">First Aid Kit</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Reflective Vest</span>
+</label>
+</div>
+</section>
+<section>
+<h3 class="text-sm font-bold text-neutral-500 uppercase tracking-wide mb-3 pl-1">Documentation</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Driver License</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Vehicle Registration</span>
+</label>
+<label class="flex items-center gap-3.5 p-3.5 bg-surface-white border border-neutral-200 rounded-xl shadow-sm active:bg-neutral-50 transition-colors">
+<input class="custom-checkbox w-6 h-6 rounded border-neutral-300 text-primary focus:ring-primary focus:ring-offset-0 transition-all duration-200" type="checkbox"/>
+<span class="text-neutral-900 font-medium">Insurance Card</span>
+</label>
+</div>
+</section>
+<div class="pt-4 pb-8 text-center">
+<button class="inline-flex items-center justify-center gap-2 text-secondary hover:text-red-700 font-bold py-2 px-4 rounded-lg transition-colors active:scale-95 transform">
+<span class="material-symbols-outlined icon-filled">report_problem</span>
+                    Report Vehicle Problem
+                </button>
+<p class="text-xs text-neutral-400 mt-2">Failure to report defects is a violation of policy.</p>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 bg-surface-white border-t border-neutral-200 p-4 pb-8 z-30 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<div class="flex gap-4">
+<button class="flex-1 bg-white border border-neutral-300 hover:bg-neutral-50 text-neutral-700 font-bold py-3.5 px-4 rounded-xl transition-colors active:scale-95">
+                ← Back
+            </button>
+<button class="flex-1 bg-neutral-200 text-neutral-400 font-bold py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 cursor-not-allowed shadow-none" disabled="">
+<span>Next: Package Scan</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</footer>
+
+</body></html>

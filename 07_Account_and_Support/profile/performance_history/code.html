@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Performance History</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132", // Morocco Green
+                        "primary-dark": "#004d28",
+                        "secondary": "#C1272D", // Morocco Red
+                        "neutral-50": "#FAFAFA",
+                        "neutral-100": "#F5F5F5",
+                        "neutral-200": "#E5E5E5",
+                        "neutral-500": "#737373",
+                        "neutral-900": "#171717",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                        "error": "#EF4444",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"]
+                    },
+                    spacing: {
+                        '1': '4px',
+                        '2': '8px',
+                        '3': '12px',
+                        '4': '16px',
+                        '5': '20px',
+                        '6': '24px',
+                        '8': '32px',
+                    },
+                    boxShadow: {
+                        'subtle': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 text-neutral-900 font-display antialiased min-h-screen pb-safe-bottom">
+<header class="bg-white sticky top-0 z-10 border-b border-neutral-200 px-4 py-3 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-neutral-100 transition-colors">
+<span class="material-symbols-outlined text-neutral-900">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-neutral-900 font-['Cairo']">Performance</h1>
+</div>
+<button class="p-2 -mr-2 rounded-full hover:bg-neutral-100 transition-colors">
+<span class="material-symbols-outlined text-neutral-500">calendar_today</span>
+</button>
+</header>
+<div class="px-4 py-4 bg-white border-b border-neutral-200">
+<div class="flex p-1 bg-neutral-100 rounded-lg">
+<button class="flex-1 py-2 px-3 text-sm font-semibold text-primary bg-white rounded-md shadow-sm transition-all text-center">
+                This Week
+            </button>
+<button class="flex-1 py-2 px-3 text-sm font-medium text-neutral-500 hover:text-neutral-900 transition-all text-center">
+                Last Week
+            </button>
+<button class="flex-1 py-2 px-3 text-sm font-medium text-neutral-500 hover:text-neutral-900 transition-all text-center">
+                Month
+            </button>
+</div>
+</div>
+<main class="p-4 space-y-6">
+<section>
+<div class="flex justify-between items-center mb-3">
+<h2 class="text-lg font-bold font-['Cairo']">Overview: This Week</h2>
+<span class="text-xs font-medium text-neutral-500 bg-neutral-200 px-2 py-1 rounded-full">Nov 13 - Nov 19</span>
+</div>
+<div class="bg-primary text-white p-5 rounded-2xl shadow-card relative overflow-hidden mb-4">
+<div class="absolute right-0 top-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
+<span class="material-symbols-outlined" style="font-size: 160px;">local_shipping</span>
+</div>
+<div class="relative z-10">
+<p class="text-sm font-medium text-white/80 mb-1">Total Deliveries</p>
+<div class="flex items-end gap-2 mb-4">
+<span class="text-4xl font-bold font-['Cairo']">142</span>
+<span class="text-sm font-medium text-white/90 mb-1.5">/ 160 Target</span>
+</div>
+<div class="w-full bg-white/20 rounded-full h-2 mb-2">
+<div class="bg-white h-2 rounded-full" style="width: 88%"></div>
+</div>
+<p class="text-xs font-medium text-white/90 text-right">88% Achieved</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-white p-3 rounded-xl border border-neutral-200 shadow-subtle flex flex-col items-center justify-center text-center">
+<div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-green-700 text-lg">check_circle</span>
+</div>
+<span class="text-xl font-bold text-neutral-900">128</span>
+<span class="text-xs text-neutral-500 font-medium">Successful</span>
+</div>
+<div class="bg-white p-3 rounded-xl border border-neutral-200 shadow-subtle flex flex-col items-center justify-center text-center">
+<div class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-red-700 text-lg">cancel</span>
+</div>
+<span class="text-xl font-bold text-neutral-900">14</span>
+<span class="text-xs text-neutral-500 font-medium">Failed</span>
+</div>
+<div class="bg-white p-3 rounded-xl border border-neutral-200 shadow-subtle flex flex-col items-center justify-center text-center">
+<div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-blue-700 text-lg">payments</span>
+</div>
+<span class="text-xl font-bold text-neutral-900">4,250</span>
+<span class="text-xs text-neutral-500 font-medium">COD (MAD)</span>
+</div>
+<div class="bg-white p-3 rounded-xl border border-neutral-200 shadow-subtle flex flex-col items-center justify-center text-center">
+<div class="w-8 h-8 rounded-full bg-yellow-100 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-yellow-700 text-lg">star</span>
+</div>
+<span class="text-xl font-bold text-neutral-900">4.8</span>
+<span class="text-xs text-neutral-500 font-medium">Rating</span>
+</div>
+</div>
+</section>
+<section class="bg-white rounded-2xl p-5 border border-neutral-200 shadow-subtle">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-lg font-bold font-['Cairo']">Daily Breakdown</h2>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-xs text-neutral-500">Success</span>
+</div>
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-neutral-300"></div>
+<span class="text-xs text-neutral-500">Fail</span>
+</div>
+</div>
+</div>
+<div class="h-[180px] w-full flex items-end justify-between gap-2 px-1">
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 15%"></div>
+<div class="w-2/3 mx-auto bg-primary rounded-t-sm" style="height: 60%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500 group-hover:text-primary">M</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 5%"></div>
+<div class="w-2/3 mx-auto bg-primary rounded-t-sm" style="height: 75%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500 group-hover:text-primary">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 10%"></div>
+<div class="w-2/3 mx-auto bg-primary rounded-t-sm" style="height: 80%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500 group-hover:text-primary">W</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 8%"></div>
+<div class="w-2/3 mx-auto bg-primary rounded-t-sm" style="height: 55%"></div>
+</div>
+<span class="text-xs font-bold text-primary">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 0%"></div>
+<div class="w-2/3 mx-auto bg-primary/40 rounded-t-sm" style="height: 0%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500">F</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 0%"></div>
+<div class="w-2/3 mx-auto bg-primary/40 rounded-t-sm" style="height: 0%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500">S</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-full bg-neutral-100 rounded-t-sm relative flex flex-col justify-end h-full hover:bg-neutral-50 transition-colors cursor-pointer">
+<div class="w-2/3 mx-auto bg-neutral-300 rounded-t-sm mb-[1px]" style="height: 0%"></div>
+<div class="w-2/3 mx-auto bg-primary/40 rounded-t-sm" style="height: 0%"></div>
+</div>
+<span class="text-xs font-medium text-neutral-500">S</span>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-lg font-bold font-['Cairo'] mb-3">Day-by-Day Details</h2>
+<div class="space-y-3">
+<div class="bg-white rounded-xl border border-neutral-200 shadow-sm overflow-hidden">
+<div class="p-4 flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-neutral-100 p-2 rounded-lg text-center min-w-[50px]">
+<span class="block text-xs font-bold text-neutral-500 uppercase">Thu</span>
+<span class="block text-lg font-bold text-neutral-900">16</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-neutral-900">32 Deliveries</div>
+<div class="text-xs text-green-600 font-medium flex items-center mt-0.5">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span>
+                                    94% Success Rate
+                                </div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-neutral-900">1,200 MAD</div>
+<span class="text-xs text-neutral-500">COD</span>
+</div>
+</div>
+<div class="bg-neutral-50 px-4 py-3 border-t border-neutral-100 flex justify-between items-center">
+<span class="text-xs text-neutral-500">2 Failed • 30 Successful</span>
+<a class="text-xs font-bold text-primary flex items-center hover:underline" href="#">
+                            View Details <span class="material-symbols-outlined text-[16px] ml-1">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-neutral-200 shadow-sm">
+<div class="p-4 flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-neutral-100 p-2 rounded-lg text-center min-w-[50px]">
+<span class="block text-xs font-bold text-neutral-500 uppercase">Wed</span>
+<span class="block text-lg font-bold text-neutral-900">15</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-neutral-900">45 Deliveries</div>
+<div class="text-xs text-green-600 font-medium flex items-center mt-0.5">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span>
+                                    91% Success Rate
+                                </div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-neutral-900">1,850 MAD</div>
+<span class="text-xs text-neutral-500">COD</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-neutral-200 shadow-sm">
+<div class="p-4 flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-neutral-100 p-2 rounded-lg text-center min-w-[50px]">
+<span class="block text-xs font-bold text-neutral-500 uppercase">Tue</span>
+<span class="block text-lg font-bold text-neutral-900">14</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-neutral-900">38 Deliveries</div>
+<div class="text-xs text-orange-600 font-medium flex items-center mt-0.5">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_flat</span>
+                                    86% Success Rate
+                                </div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-neutral-900">1,020 MAD</div>
+<span class="text-xs text-neutral-500">COD</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-neutral-200 shadow-sm">
+<div class="p-4 flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="bg-neutral-100 p-2 rounded-lg text-center min-w-[50px]">
+<span class="block text-xs font-bold text-neutral-500 uppercase">Mon</span>
+<span class="block text-lg font-bold text-neutral-900">13</span>
+</div>
+<div>
+<div class="text-sm font-semibold text-neutral-900">27 Deliveries</div>
+<div class="text-xs text-green-600 font-medium flex items-center mt-0.5">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span>
+                                    96% Success Rate
+                                </div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-neutral-900">180 MAD</div>
+<span class="text-xs text-neutral-500">COD</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 w-full bg-white border-t border-neutral-200 px-6 py-3 flex justify-between items-center z-20 pb-safe-bottom">
+<div class="flex flex-col items-center gap-1 text-neutral-400">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-neutral-400">
+<span class="material-symbols-outlined">assignment</span>
+<span class="text-[10px] font-medium">Tasks</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined fill-current">monitoring</span>
+<span class="text-[10px] font-bold">History</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-neutral-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</div>
+</nav>
+<div class="h-20"></div>
+
+</body></html>

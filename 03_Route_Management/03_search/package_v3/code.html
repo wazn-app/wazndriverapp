@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Package Search</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white pt-12 pb-4 shadow-sm z-20 flex flex-col gap-4 border-b border-neutral-200">
+<div class="px-4 flex items-center gap-4">
+<button class="w-10 h-10 -ml-2 flex items-center justify-center text-neutral-900 rounded-full hover:bg-neutral-100 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-neutral-900">Search Results</h1>
+</div>
+<div class="px-4">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-neutral-500">search</span>
+</div>
+<input class="block w-full pl-10 pr-10 py-3 bg-neutral-100 border-none rounded-xl text-neutral-900 placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-primary focus:bg-white transition-all shadow-sm font-medium text-base" placeholder="Search packages..." type="text" value="xyz123"/>
+<button class="absolute inset-y-0 right-0 pr-3 flex items-center text-neutral-400 hover:text-neutral-600 transition-colors">
+<span class="material-symbols-outlined text-xl">cancel</span>
+</button>
+</div>
+</div>
+<div class="flex gap-3 px-4 overflow-x-auto no-scrollbar pb-1">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-white border border-neutral-200 rounded-lg text-sm font-semibold text-neutral-700 active:bg-neutral-50 whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined text-[20px]">barcode_scanner</span>
+<span>Scan</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-white border border-neutral-200 rounded-lg text-sm font-semibold text-neutral-700 active:bg-neutral-50 whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+<span>Voice</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-white border border-neutral-200 rounded-lg text-sm font-semibold text-neutral-700 active:bg-neutral-50 whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+<span>Filter</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center pt-10 px-6 overflow-y-auto">
+<div class="mb-4 text-neutral-300 opacity-60">
+<span class="material-symbols-outlined text-[100px] font-variation-settings-fill-0">search_off</span>
+</div>
+<h2 class="text-[20px] font-bold text-neutral-900 mb-2 text-center">No Results Found</h2>
+<p class="text-neutral-500 text-center text-sm leading-relaxed mb-8 max-w-[280px]">
+            We couldn't find any package matching <br/>
+<span class="text-neutral-900 font-bold bg-neutral-100 px-1 rounded">"xyz123"</span>
+</p>
+<div class="w-full bg-blue-50 border border-blue-100 rounded-xl p-5 mb-auto">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-blue-600 text-lg">lightbulb</span>
+<h3 class="font-bold text-blue-900 text-sm">Search Tips</h3>
+</div>
+<ul class="space-y-2.5">
+<li class="flex items-start gap-3 text-sm text-blue-800">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-1.5 flex-shrink-0"></span>
+<span>Check for spelling errors in the ID</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-blue-800">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-1.5 flex-shrink-0"></span>
+<span>Try scanning the package barcode</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-blue-800">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-1.5 flex-shrink-0"></span>
+<span>Search by customer phone or name</span>
+</li>
+</ul>
+</div>
+</main>
+<div class="p-4 bg-background-light pb-8">
+<button class="w-full h-12 flex items-center justify-center text-primary font-bold text-base hover:bg-primary/5 active:bg-primary/10 rounded-xl transition-colors">
+            Clear Search
+        </button>
+</div>
+
+</body></html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Payment - Exact</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006233","primary-dark": "#004d28",
+                        "primary-light": "#E6F0EA",
+                        "secondary": "#C1272D","background-light": "#F3F4F6",
+                        "surface-white": "#FFFFFF",
+                        "neutral-900": "#111827",
+                        "neutral-600": "#4B5563",
+                        "neutral-400": "#9CA3AF",
+                        "neutral-200": "#E5E7EB",
+                        "success": "#10B981",
+                        "warning": "#F59E0B",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "body": ["Inter", "Cairo", "sans-serif"],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    },
+                    boxShadow: {
+                        'card': '0 2px 8px rgba(0, 0, 0, 0.05)',
+                        'float': '0 4px 12px rgba(0, 98, 51, 0.25)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light h-screen w-full flex flex-col font-body antialiased text-neutral-900 overflow-hidden relative">
+<header class="bg-surface-white px-4 pt-12 pb-4 shadow-sm z-20 flex items-center border-b border-neutral-200 sticky top-0">
+<button class="flex items-center text-primary active:text-primary-dark transition-colors gap-1 -ml-2 px-2 py-1 rounded-lg hover:bg-neutral-50">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+<span class="font-semibold text-base">Back</span>
+</button>
+<h1 class="text-lg font-bold flex-grow text-center pr-16 text-neutral-900">Collect Payment</h1>
+</header>
+<main class="flex-grow overflow-y-auto px-4 pt-6 pb-32 no-scrollbar">
+<div class="bg-surface-white p-5 rounded-xl shadow-card mb-6 border border-neutral-200">
+<div class="flex justify-between items-center mb-2">
+<span class="text-sm font-semibold text-neutral-500 uppercase tracking-wider">Order #ORD-5678</span>
+<div class="bg-neutral-100 px-2 py-1 rounded text-xs font-bold text-neutral-600">COD</div>
+</div>
+<div class="flex justify-between items-end border-t border-neutral-100 pt-3 mt-1">
+<span class="text-base font-medium text-neutral-900">Amount Due</span>
+<span class="text-xl font-bold text-neutral-900">450 <span class="text-sm text-neutral-500 font-medium">MAD</span></span>
+</div>
+</div>
+<div class="mb-5">
+<label class="block text-sm font-bold text-neutral-700 mb-2 ml-1">Received Amount</label>
+<div class="relative shadow-sm rounded-xl">
+<input class="block w-full text-3xl font-bold p-4 pr-16 rounded-xl border-neutral-300 border focus:border-primary focus:ring-2 focus:ring-primary/20 shadow-sm h-16 text-neutral-900 bg-white transition-all outline-none" placeholder="0" type="number" value="450"/>
+<div class="absolute inset-y-0 right-0 flex items-center pr-5 pointer-events-none">
+<span class="text-neutral-400 font-bold text-lg">MAD</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-3 mb-8">
+<button class="h-11 rounded-lg border border-neutral-200 bg-white text-neutral-600 font-semibold text-sm hover:bg-neutral-50 transition-colors active:scale-95">500</button>
+<button class="h-11 rounded-lg border border-neutral-200 bg-white text-neutral-600 font-semibold text-sm hover:bg-neutral-50 transition-colors active:scale-95">600</button>
+<button class="h-11 rounded-lg border border-neutral-200 bg-white text-neutral-600 font-semibold text-sm hover:bg-neutral-50 transition-colors active:scale-95">1000</button>
+<button class="h-11 rounded-lg bg-primary text-white font-bold text-sm shadow-md ring-2 ring-primary ring-offset-2 transition-transform active:scale-95">Exact</button>
+</div>
+<div class="bg-green-50 border-2 border-primary rounded-2xl p-6 flex flex-col items-center justify-center text-center shadow-sm relative overflow-hidden transition-all duration-300 min-h-[14rem]">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[120px] text-primary opacity-5 pointer-events-none rotate-12">verified</span>
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-3 shadow-sm border-2 border-green-100 z-10">
+<span class="material-symbols-outlined text-4xl text-primary">check_circle</span>
+</div>
+<h2 class="font-bold text-primary mb-1 z-10 text-[32px] leading-tight">Perfect!</h2>
+<div class="text-neutral-500 text-xs uppercase tracking-widest font-bold mb-3 z-10">Change to Return</div>
+<div class="text-5xl font-extrabold text-neutral-900 mb-4 z-10 tracking-tight">0 <span class="text-2xl text-neutral-600 font-bold">MAD</span></div>
+<div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-green-200 shadow-sm z-10">
+<span class="material-symbols-outlined text-base text-primary font-bold">check</span>
+<span class="text-sm font-bold text-primary">No change needed</span>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 px-4 pt-4 pb-8 bg-surface-white border-t border-neutral-200 z-40 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<button class="w-full h-16 bg-primary hover:bg-primary-dark text-white font-bold text-lg rounded-xl shadow-float flex items-center justify-center gap-3 transition-colors active:bg-primary-dark active:scale-[0.99]">
+<span>Confirm Payment</span>
+<span class="material-symbols-outlined text-2xl">arrow_forward</span>
+</button>
+</div>
+</body></html>

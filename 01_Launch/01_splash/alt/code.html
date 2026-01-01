@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wazn Driver Splash Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#006132",
+                        "primary-dark": "#004d28",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0f2319",
+                        "neutral-900": "#171717",
+                        "status-good": "#16A34A",
+                        "status-medium": "#D97706",
+                        "status-poor": "#DC2626",
+                        "status-searching": "#2563EB",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Cairo", "sans-serif"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                    spacing: {
+                        '120': '120px',
+                    },
+                    animation: {
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark h-screen w-full flex flex-col items-center justify-center relative overflow-hidden font-display antialiased">
+<div class="absolute top-0 left-0 right-0 z-50 flex flex-col gap-2 pointer-events-none">
+<div class="w-full h-12 bg-status-searching text-white flex items-center justify-between px-4 shadow-md pointer-events-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined animate-spin text-xl">progress_activity</span>
+<span class="text-sm font-medium">GPS Searching<span class="animate-pulse">...</span></span>
+</div>
+<div class="font-mono text-xs opacity-90 tracking-wide ltr">
+            --°N, --°W
+        </div>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center flex-grow w-full max-w-md px-6 z-0">
+<div aria-label="Wazn Driver Logo" class="w-[120px] h-[120px] bg-primary rounded-2xl flex items-center justify-center shadow-lg transform transition-all duration-500 ease-out hover:scale-105">
+<span class="material-symbols-outlined text-white text-[64px]">
+            local_shipping
+        </span>
+</div>
+<h1 class="mt-8 text-2xl font-bold tracking-tight text-neutral-900 dark:text-white font-display">
+        Wazn Driver
+    </h1>
+</div>
+<div class="absolute bottom-16 w-full flex justify-center pb-safe">
+<div aria-label="loading" class="h-6 w-6 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" role="status">
+<span class="sr-only">Loading...</span>
+</div>
+</div>
+
+</body></html>
